@@ -1,0 +1,13 @@
+{
+	"areaName": "RestrictedAreaWarheadStorage",
+	"PRABoxes": [
+        [    
+            [2, 5.2, 2],
+            [-88.2026, 0, 0],
+			[13439.6, 6.17782, 6219.26]
+        ]
+    ],
+	"safePositions3D": [
+		[8784.39, 371.164, 9004.09]
+	]
+}

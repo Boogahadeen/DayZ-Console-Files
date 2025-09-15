@@ -1,0 +1,1364 @@
+{
+    "Objects": [
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13432.404296875,
+                -6.596013069152832,
+                2972.749755859375
+            ],
+            "ypr": [
+                -179.99989318847657,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Target_Concrete_Ramp",
+            "pos": [
+                13448.640625,
+                1.1457194089889527,
+                2969.859619140625
+            ],
+            "ypr": [
+                89.99995422363281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Target_Concrete_Ramp",
+            "pos": [
+                13448.341796875,
+                1.1457194089889527,
+                2964.854736328125
+            ],
+            "ypr": [
+                89.99995422363281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13412.400390625,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13392.37890625,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99996948242188,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13372.357421875,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.9999542236328,
+                0.0,
+                0.0
+            ],
+            "scale": 0.999999463558197,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13352.3359375,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99993896484376,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13332.314453125,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.9999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13312.29296875,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99990844726563,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13292.271484375,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99989318847657,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13272.25,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99989318847657,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13252.228515625,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99989318847657,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13232.20703125,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99989318847657,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13212.185546875,
+                -6.596010208129883,
+                2972.75
+            ],
+            "ypr": [
+                179.99989318847657,
+                0.0,
+                0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Concrete1_L",
+            "pos": [
+                13196.7998046875,
+                -21.569799423217775,
+                2963.68994140625
+            ],
+            "ypr": [
+                119.89998626708985,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999982118606567,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Concrete1_End",
+            "pos": [
+                13189.1826171875,
+                -21.354074478149415,
+                2941.90283203125
+            ],
+            "ypr": [
+                12.599996566772461,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13183.4111328125,
+                -6.596010208129883,
+                2980.655517578125
+            ],
+            "ypr": [
+                -149.5,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999940395355225,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13166.2783203125,
+                -6.596010208129883,
+                2990.765380859375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999939203262329,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13149.099609375,
+                -6.596010208129883,
+                3000.8798828125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999935030937195,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13131.900390625,
+                -6.596010208129883,
+                3010.989990234375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999931454658508,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13114.7001953125,
+                -6.596010208129883,
+                3021.10009765625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999924302101135,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13097.5673828125,
+                -6.596010208129883,
+                3031.2099609375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999923706054688,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13080.4345703125,
+                -6.596010208129883,
+                3041.31982421875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999922513961792,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13063.2021484375,
+                -6.596010208129883,
+                3051.4296875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999921917915344,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13046.0693359375,
+                -6.596010208129883,
+                3061.53955078125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999921321868897,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13028.7998046875,
+                -6.596010208129883,
+                3071.64990234375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999917149543762,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                13011.6845703125,
+                -6.596010208129883,
+                3081.754150390625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999939203262329,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12994.5517578125,
+                -6.596010208129883,
+                3091.864013671875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999938607215881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12977.373046875,
+                -6.596010208129883,
+                3101.978515625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999934434890747,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12960.173828125,
+                -6.596010208129883,
+                3112.088623046875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.999993085861206,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12942.9736328125,
+                -6.596010208129883,
+                3122.19873046875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999923706054688,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12925.8408203125,
+                -6.596010208129883,
+                3132.30859375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999922513961792,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12908.7080078125,
+                -6.596010208129883,
+                3142.41845703125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999921917915344,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12891.4755859375,
+                -6.596010208129883,
+                3152.5283203125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999921321868897,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12874.3427734375,
+                -6.596010208129883,
+                3162.63818359375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999920129776001,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12857.0732421875,
+                -6.596010208129883,
+                3172.74853515625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999916553497315,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Concrete1_End",
+            "pos": [
+                12828.015625,
+                -21.425132751464845,
+                3160.447998046875
+            ],
+            "ypr": [
+                30.599990844726564,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12824.6181640625,
+                -6.596010208129883,
+                3192.362060546875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999939203262329,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12807.4853515625,
+                -6.596010208129883,
+                3202.471923828125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999938607215881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12790.306640625,
+                -6.596010208129883,
+                3212.58642578125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999934434890747,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12773.107421875,
+                -6.596010208129883,
+                3222.696533203125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.999993085861206,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12755.9072265625,
+                -6.596010208129883,
+                3232.806640625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999923706054688,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12738.7744140625,
+                -6.596010208129883,
+                3242.91650390625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999922513961792,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12721.6416015625,
+                -6.596010208129883,
+                3253.0263671875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999921917915344,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12704.4091796875,
+                -6.596010208129883,
+                3263.13623046875
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999921321868897,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12687.2763671875,
+                -6.596010208129883,
+                3273.24609375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999920129776001,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12670.0068359375,
+                -6.596010208129883,
+                3283.3564453125
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999916553497315,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12652.8916015625,
+                -6.596010208129883,
+                3293.460693359375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999938607215881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12635.7587890625,
+                -6.596010208129883,
+                3303.570556640625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999937415122986,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12618.580078125,
+                -6.596010208129883,
+                3313.68505859375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999933838844299,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12601.380859375,
+                -6.596010208129883,
+                3323.795166015625
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999929666519165,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12584.1806640625,
+                -6.596010208129883,
+                3333.9052734375
+            ],
+            "ypr": [
+                -149.49998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999922513961792,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Concrete1_L30",
+            "pos": [
+                12568.400390625,
+                -21.6015625,
+                3331.38671875
+            ],
+            "ypr": [
+                134.9998779296875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12570.6796875,
+                -6.596010208129883,
+                3347.51904296875
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Concrete1_End",
+            "pos": [
+                12552.400390625,
+                -21.344999313354493,
+                3315.2099609375
+            ],
+            "ypr": [
+                45.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12560.91796875,
+                -6.596010208129883,
+                3364.6357421875
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12550.95703125,
+                -6.596010208129883,
+                3382.052734375
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12541.095703125,
+                -6.596010208129883,
+                3399.36962890625
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12531.134765625,
+                -6.596010208129883,
+                3416.6865234375
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12521.2734375,
+                -6.596010208129883,
+                3434.00341796875
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12511.51171875,
+                -6.596010208129883,
+                3451.22021484375
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999880790710449,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12501.5,
+                -5.696010112762451,
+                3468.739990234375
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                -4.999999046325684
+            ],
+            "scale": 0.9999842643737793,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12491.73828125,
+                -3.996011734008789,
+                3485.756591796875
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                -4.999998092651367
+            ],
+            "scale": 0.9999841451644898,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12482.099609375,
+                -2.2960100173950197,
+                3502.669921875
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                -4.999999046325684
+            ],
+            "scale": 0.9999836683273315,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dam_Concrete_20",
+            "pos": [
+                12472.900390625,
+                -1.4960099458694459,
+                3518.889892578125
+            ],
+            "ypr": [
+                -119.69998931884766,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999784827232361,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Ramp",
+            "pos": [
+                12457.1708984375,
+                4.182467937469482,
+                3535.621337890625
+            ],
+            "ypr": [
+                -120.599853515625,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partasf2_6konec",
+            "pos": [
+                12462.0,
+                6.912960052490234,
+                3527.85009765625
+            ],
+            "ypr": [
+                -30.599994659423829,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partasf2_6konec",
+            "pos": [
+                12458.900390625,
+                6.912960052490234,
+                3533.090087890625
+            ],
+            "ypr": [
+                149.60000610351563,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Guardhouse2",
+            "pos": [
+                12569.7998046875,
+                3.5999999046325685,
+                3333.330078125
+            ],
+            "ypr": [
+                135.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Guardhouse",
+            "pos": [
+                12466.5224609375,
+                7.9176249504089359,
+                3530.504150390625
+            ],
+            "ypr": [
+                61.19983673095703,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Sawmill_Illuminanttower",
+            "pos": [
+                12458.6669921875,
+                16.668251037597658,
+                3523.12841796875
+            ],
+            "ypr": [
+                -30.599994659423829,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Airfield_HQ",
+            "pos": [
+                12547.9580078125,
+                7.70643949508667,
+                3311.942138671875
+            ],
+            "ypr": [
+                -44.99999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tower_TC3_Grey",
+            "pos": [
+                12542.5,
+                2.3597700595855715,
+                3357.760009765625
+            ],
+            "ypr": [
+                -30.299997329711915,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999946355819702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ControlTower",
+            "pos": [
+                12824.1826171875,
+                9.953092575073243,
+                3178.1015625
+            ],
+            "ypr": [
+                120.59990692138672,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ControlTower",
+            "pos": [
+                13188.0,
+                10.066794395446778,
+                2964.5400390625
+            ],
+            "ypr": [
+                103.39999389648438,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999969601631165,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform2_Block",
+            "pos": [
+                13437.7607421875,
+                -1.1445060968399048,
+                2957.25830078125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ControlTower",
+            "pos": [
+                13436.6962890625,
+                9.910037994384766,
+                2958.6611328125
+            ],
+            "ypr": [
+                179.9998779296875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_FuelStation_Feed_Enoch",
+            "pos": [
+                13439.154296875,
+                2.943816661834717,
+                2961.8330078125
+            ],
+            "ypr": [
+                -89.99995422363281,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks5",
+            "pos": [
+                13182.6962890625,
+                8.403413772583008,
+                2928.71240234375
+            ],
+            "ypr": [
+                12.59998893737793,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks4",
+            "pos": [
+                13180.80859375,
+                3.969029426574707,
+                2954.904541015625
+            ],
+            "ypr": [
+                12.59998607635498,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks6",
+            "pos": [
+                12815.296875,
+                2.6663589477539064,
+                3157.525146484375
+            ],
+            "ypr": [
+                -59.39997482299805,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Shed_Open_Sawmill",
+            "pos": [
+                12834.2958984375,
+                5.74455451965332,
+                3143.29638671875
+            ],
+            "ypr": [
+                30.599977493286134,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Well_Pump_Blue",
+            "pos": [
+                12548.7275390625,
+                2.7545320987701418,
+                3337.465087890625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Well_Pump_Blue",
+            "pos": [
+                12827.3115234375,
+                2.729933500289917,
+                3173.581298828125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Well_Pump_Blue",
+            "pos": [
+                13186.76953125,
+                2.692871332168579,
+                2959.222900390625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}

@@ -1,0 +1,1636 @@
+{
+    "Objects": [
+        {
+            "name": "Land_Static_An2",
+            "pos": [
+                5176.20361328125,
+                9.582980155944825,
+                2226.7353515625
+            ],
+            "ypr": [
+                -179.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Static_An2",
+            "pos": [
+                12339.6298828125,
+                140.06051635742188,
+                12409.1533203125
+            ],
+            "ypr": [
+                -179.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Static_An2",
+            "pos": [
+                4320.7353515625,
+                338.4142150878906,
+                10449.1904296875
+            ],
+            "ypr": [
+                -176.11277770996095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                13442.6123046875,
+                7.371339321136475,
+                6225.62255859375
+            ],
+            "ypr": [
+                6.153841972351074,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999948143959045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                13446.4599609375,
+                7.371339321136475,
+                6225.03955078125
+            ],
+            "ypr": [
+                6.931703567504883,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999958872795105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                13439.6220703125,
+                7.371339321136475,
+                6219.3857421875
+            ],
+            "ypr": [
+                -85.23390197753906,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999933242797852,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                13439.876953125,
+                7.371339321136475,
+                6223.263671875
+            ],
+            "ypr": [
+                -85.23390197753906,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999933242797852,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.427734375,
+                8.346993446350098,
+                6222.58544921875
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604494333267212,
+                0.1847326010465622
+            ],
+            "scale": 0.24999575316905976,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4365234375,
+                8.3468656539917,
+                6222.98486328125
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604494333267212,
+                0.1847326010465622
+            ],
+            "scale": 0.24999575316905976,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.5087890625,
+                8.34982967376709,
+                6223.48828125
+            ],
+            "ypr": [
+                93.96479797363281,
+                2.604494094848633,
+                0.1847403347492218
+            ],
+            "scale": 0.24999718368053437,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4609375,
+                8.28564739227295,
+                6222.8935546875
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604520320892334,
+                90.1846694946289
+            ],
+            "scale": 0.24999678134918214,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.513671875,
+                8.607986450195313,
+                6223.6953125
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604520320892334,
+                90.1846694946289
+            ],
+            "scale": 0.24999678134918214,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4736328125,
+                8.286046028137207,
+                6223.302734375
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604520320892334,
+                90.1846694946289
+            ],
+            "scale": 0.24999678134918214,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.556640625,
+                8.609443664550782,
+                6224.05419921875
+            ],
+            "ypr": [
+                93.96458435058594,
+                2.604485034942627,
+                90.1846694946289
+            ],
+            "scale": 0.1899976134300232,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.40234375,
+                8.345976829528809,
+                6222.2568359375
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604494333267212,
+                0.1847326010465622
+            ],
+            "scale": 0.24999575316905976,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4150390625,
+                8.44209098815918,
+                6222.4912109375
+            ],
+            "ypr": [
+                93.96466064453125,
+                2.6044933795928957,
+                90.1846694946289
+            ],
+            "scale": 0.24999667704105378,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.43359375,
+                8.347219467163086,
+                6222.6474609375
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604494333267212,
+                0.1847326010465622
+            ],
+            "scale": 0.24999575316905976,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.5283203125,
+                8.35080337524414,
+                6223.77099609375
+            ],
+            "ypr": [
+                93.96479797363281,
+                2.604494094848633,
+                0.1847403347492218
+            ],
+            "scale": 0.24999718368053437,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4638671875,
+                8.348281860351563,
+                6223.0693359375
+            ],
+            "ypr": [
+                93.96479797363281,
+                2.604494094848633,
+                0.1847403347492218
+            ],
+            "scale": 0.24999718368053437,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4697265625,
+                8.43593692779541,
+                6223.2841796875
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604520320892334,
+                90.1846694946289
+            ],
+            "scale": 0.24999678134918214,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4658203125,
+                8.604827880859375,
+                6223.283203125
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604520320892334,
+                90.1846694946289
+            ],
+            "scale": 0.24999678134918214,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4423828125,
+                8.603856086730957,
+                6222.8779296875
+            ],
+            "ypr": [
+                93.96466064453125,
+                2.6044933795928957,
+                90.1846694946289
+            ],
+            "scale": 0.24999667704105378,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.5693359375,
+                8.474493980407715,
+                6224.04931640625
+            ],
+            "ypr": [
+                93.96458435058594,
+                2.604485034942627,
+                90.1846694946289
+            ],
+            "scale": 0.1899976134300232,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.5498046875,
+                8.351555824279786,
+                6223.8857421875
+            ],
+            "ypr": [
+                93.96479797363281,
+                2.604494094848633,
+                0.1847403347492218
+            ],
+            "scale": 0.24999718368053437,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.4765625,
+                8.348502159118653,
+                6223.3857421875
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604494333267212,
+                0.1847326010465622
+            ],
+            "scale": 0.24999575316905976,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.5224609375,
+                8.438446998596192,
+                6223.6953125
+            ],
+            "ypr": [
+                93.96446990966797,
+                2.604520320892334,
+                90.1846694946289
+            ],
+            "scale": 0.24999678134918214,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.568359375,
+                8.333924293518067,
+                6224.03857421875
+            ],
+            "ypr": [
+                93.96517944335938,
+                2.6044845581054689,
+                50.18457794189453
+            ],
+            "scale": 0.18999741971492768,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.5517578125,
+                8.479253768920899,
+                6224.1181640625
+            ],
+            "ypr": [
+                95.6480484008789,
+                2.597918748855591,
+                0.261140912771225
+            ],
+            "scale": 0.09724944829940796,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Pole",
+            "pos": [
+                13440.28125,
+                8.444015502929688,
+                6223.271484375
+            ],
+            "ypr": [
+                4.628308296203613,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.7000000476837158,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Pole",
+            "pos": [
+                13442.6005859375,
+                8.433262825012207,
+                6225.2353515625
+            ],
+            "ypr": [
+                -173.83108520507813,
+                90.0,
+                90.00001525878906
+            ],
+            "scale": 0.699999988079071,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.796875,
+                8.343936920166016,
+                6225.05224609375
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999874830245973,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.064453125,
+                8.481451988220215,
+                6225.0009765625
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.064453125,
+                8.314804077148438,
+                6225.0009765625
+            ],
+            "ypr": [
+                -173.76979064941407,
+                0.0,
+                49.999996185302737
+            ],
+            "scale": 0.24999839067459107,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.3037109375,
+                8.470049858093262,
+                6224.9638671875
+            ],
+            "ypr": [
+                -173.76979064941407,
+                0.0,
+                -59.99999237060547
+            ],
+            "scale": 0.1899992674589157,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.154296875,
+                8.47124195098877,
+                6225.02001953125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724938869476319,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.23828125,
+                8.332354545593262,
+                6225.09423828125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.23006129264831544,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.3125,
+                8.593183517456055,
+                6225.08203125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13441.90625,
+                8.286959648132325,
+                6225.1181640625
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13441.908203125,
+                8.60144329071045,
+                6225.1083984375
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.7841796875,
+                8.497668266296387,
+                6225.03076171875
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724938869476319,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13441.66796875,
+                8.49767017364502,
+                6225.13037109375
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724938869476319,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.853515625,
+                8.343934059143067,
+                6225.0205078125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999886751174928,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.4677734375,
+                8.343936920166016,
+                6225.06787109375
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999874830245973,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.6982421875,
+                8.483919143676758,
+                6225.05029296875
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.697265625,
+                8.600173950195313,
+                6225.05126953125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.064453125,
+                8.601438522338868,
+                6225.0009765625
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.236328125,
+                8.343936920166016,
+                6224.99267578125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999886751174928,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13441.9052734375,
+                8.450764656066895,
+                6225.10693359375
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999862909317017,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13441.9892578125,
+                8.32804012298584,
+                6225.08984375
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724938869476319,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13442.787109375,
+                8.343936920166016,
+                6225.041015625
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13443.1533203125,
+                8.49767017364502,
+                6224.98095703125
+            ],
+            "ypr": [
+                -173.76953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724938869476319,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Pole",
+            "pos": [
+                13446.4169921875,
+                8.433262825012207,
+                6224.6552734375
+            ],
+            "ypr": [
+                6.908566951751709,
+                90.0,
+                -89.99996185302735
+            ],
+            "scale": 0.699999988079071,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Pole",
+            "pos": [
+                13440.013671875,
+                8.444015502929688,
+                6219.375
+            ],
+            "ypr": [
+                -175.25379943847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 0.699999988079071,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.1591796875,
+                8.36371898651123,
+                6218.91259765625
+            ],
+            "ypr": [
+                95.70333099365235,
+                -0.06755643337965012,
+                -0.2701098620891571
+            ],
+            "scale": 0.2499977946281433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.14453125,
+                8.614690780639649,
+                6218.703125
+            ],
+            "ypr": [
+                95.7032699584961,
+                -0.2702289819717407,
+                89.72988891601563
+            ],
+            "scale": 0.24999761581420899,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.1337890625,
+                8.316129684448243,
+                6218.7119140625
+            ],
+            "ypr": [
+                95.7032699584961,
+                -0.06755628436803818,
+                89.72988891601563
+            ],
+            "scale": 0.2499977946281433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.1171875,
+                8.410089492797852,
+                6218.59423828125
+            ],
+            "ypr": [
+                95.7027816772461,
+                -0.01688883826136589,
+                -49.99993896484375
+            ],
+            "scale": 0.24999773502349854,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.169921875,
+                8.300126075744629,
+                6219.14013671875
+            ],
+            "ypr": [
+                95.70339965820313,
+                -0.06755630671977997,
+                89.72988891601563
+            ],
+            "scale": 0.24999766051769257,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.2578125,
+                8.61700439453125,
+                6220.02783203125
+            ],
+            "ypr": [
+                95.70333099365235,
+                -0.067556232213974,
+                89.72988891601563
+            ],
+            "scale": 0.24999767541885377,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.2490234375,
+                8.361144065856934,
+                6219.962890625
+            ],
+            "ypr": [
+                95.70333099365235,
+                -0.06755643337965012,
+                -0.2701098620891571
+            ],
+            "scale": 0.2499977946281433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.1806640625,
+                8.453282356262207,
+                6219.1484375
+            ],
+            "ypr": [
+                95.7032699584961,
+                -0.06755628436803818,
+                89.72988891601563
+            ],
+            "scale": 0.2499977946281433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.181640625,
+                8.618806838989258,
+                6219.14794921875
+            ],
+            "ypr": [
+                95.7032699584961,
+                -0.06755628436803818,
+                89.72988891601563
+            ],
+            "scale": 0.2499977946281433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.2158203125,
+                8.361144065856934,
+                6219.59765625
+            ],
+            "ypr": [
+                95.70333099365235,
+                -0.016889026388525964,
+                -0.2701098620891571
+            ],
+            "scale": 0.24999785423278809,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.189453125,
+                8.361144065856934,
+                6219.3779296875
+            ],
+            "ypr": [
+                95.70333099365235,
+                -0.004222232848405838,
+                -0.2701095938682556
+            ],
+            "scale": 0.2499975562095642,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.1982421875,
+                8.390789985656739,
+                6219.52734375
+            ],
+            "ypr": [
+                95.70384979248047,
+                -0.00026387686375528574,
+                34.999996185302737
+            ],
+            "scale": 0.24999694526195527,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.19140625,
+                8.338164329528809,
+                6219.56298828125
+            ],
+            "ypr": [
+                95.70384979248047,
+                -0.00006596884486498311,
+                35.0
+            ],
+            "scale": 0.2499970644712448,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.2333984375,
+                8.361144065856934,
+                6219.71533203125
+            ],
+            "ypr": [
+                95.70333099365235,
+                -0.004222232848405838,
+                -0.2701095938682556
+            ],
+            "scale": 0.2499975562095642,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13440.11328125,
+                8.362380981445313,
+                6218.54052734375
+            ],
+            "ypr": [
+                95.7027816772461,
+                -0.01688883826136589,
+                -49.999942779541019
+            ],
+            "scale": 0.24999767541885377,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PartyLight",
+            "pos": [
+                13449.8671875,
+                7.889146327972412,
+                6222.8349609375
+            ],
+            "ypr": [
+                -17.214738845825197,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.004999999422580004,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_wreck_sed02_aban2_police",
+            "pos": [
+                13449.8359375,
+                6.825740814208984,
+                6222.68798828125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "FlareLightRed",
+            "pos": [
+                13443.982421875,
+                6.1625800132751469,
+                6219.447265625
+            ],
+            "ypr": [
+                -143.46534729003907,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.004999998956918716,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13447.1826171875,
+                8.347938537597657,
+                6224.3779296875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13447.404296875,
+                8.285445213317871,
+                6224.35546875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13447.4111328125,
+                8.605443000793457,
+                6224.353515625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13447.5009765625,
+                8.345441818237305,
+                6224.34716796875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.3203125,
+                8.285443305969239,
+                6224.49169921875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13447.01953125,
+                8.605440139770508,
+                6224.40087890625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.1899992972612381,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13447.095703125,
+                8.347940444946289,
+                6224.384765625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.0107421875,
+                8.284178733825684,
+                6224.5341796875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724953025579453,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.015625,
+                8.284175872802735,
+                6224.521484375
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724953025579453,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13445.701171875,
+                8.347933769226075,
+                6224.56640625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13445.931640625,
+                8.386682510375977,
+                6224.54296875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13445.2958984375,
+                8.347940444946289,
+                6224.6171875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13445.525390625,
+                8.28544807434082,
+                6224.58837890625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13445.5283203125,
+                8.60544490814209,
+                6224.59228515625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.3994140625,
+                8.497687339782715,
+                6224.4677734375
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09724953025579453,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.4501953125,
+                8.347935676574707,
+                6224.47998046875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.087890625,
+                8.347938537597657,
+                6224.52783203125
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.314453125,
+                8.487920761108399,
+                6224.49072265625
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.3134765625,
+                8.604175567626954,
+                6224.49169921875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.677734375,
+                8.605440139770508,
+                6224.4365234375
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                90.0
+            ],
+            "scale": 0.24999873340129853,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin8_LowRed_Pole",
+            "pos": [
+                13446.8505859375,
+                8.347938537597657,
+                6224.42138671875
+            ],
+            "ypr": [
+                -173.36932373046876,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.24999909102916718,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                8784.5712890625,
+                372.3489685058594,
+                9004.0615234375
+            ],
+            "ypr": [
+                -47.21901321411133,
+                4.514865398406982,
+                0.962957501411438
+            ],
+            "scale": 0.9989194273948669,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                6090.328125,
+                302.2108154296875,
+                7733.40478515625
+            ],
+            "ypr": [
+                44.99998092651367,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                3813.7353515625,
+                187.6070556640625,
+                13131.6259765625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Well_Pump_Blue",
+            "pos": [
+                13443.4423828125,
+                6.600706100463867,
+                6221.31298828125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_BusStation_wall",
+            "pos": [
+                13443.7607421875,
+                6.766851425170898,
+                6226.35400390625
+            ],
+            "ypr": [
+                97.57427978515625,
+                0.0,
+                -0.0
+            ],
+            "scale": 2.5,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_BusStation_wall",
+            "pos": [
+                13438.7744140625,
+                6.766851425170898,
+                6222.41064453125
+            ],
+            "ypr": [
+                3.9689741134643556,
+                0.0,
+                -0.0
+            ],
+            "scale": 2.49997878074646,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_CBrk_Pole",
+            "pos": [
+                13439.5498046875,
+                6.73185920715332,
+                6226.9267578125
+            ],
+            "ypr": [
+                9.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 2.5,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13442.4833984375,
+                11.154962539672852,
+                6221.88330078125
+            ],
+            "ypr": [
+                7.408291816711426,
+                90.0,
+                -0.00010427405504742637
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_BusStation_wall",
+            "pos": [
+                13442.6796875,
+                6.766851425170898,
+                6217.30126953125
+            ],
+            "ypr": [
+                97.57427978515625,
+                0.0,
+                -0.0
+            ],
+            "scale": 2.499999761581421,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_CBrk_Pole",
+            "pos": [
+                13438.7021484375,
+                6.73185920715332,
+                6217.7275390625
+            ],
+            "ypr": [
+                9.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 2.499999761581421,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}

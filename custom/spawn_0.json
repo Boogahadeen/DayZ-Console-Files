@@ -1,0 +1,260 @@
+{
+    "Objects": [
+        {
+            "name": "StaticObj_Platform1_Block",
+            "pos": [
+                0.0,
+                -7.082502365112305,
+                49.49981689453125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 2.739995002746582,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Statue_Enoch1",
+            "pos": [
+                -10.11327838897705,
+                3.4791154861450197,
+                49.16169738769531
+            ],
+            "ypr": [
+                -85.3438720703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 4.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Table_Large",
+            "pos": [
+                -7.769711494445801,
+                2.656877040863037,
+                49.10884094238281
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30",
+            "pos": [
+                -0.011705605313181878,
+                -0.2157583236694336,
+                30.884641647338868
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30",
+            "pos": [
+                18.575923919677736,
+                -0.07575887441635132,
+                48.634403228759769
+            ],
+            "ypr": [
+                -90.8143310546875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999945163726807,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30",
+            "pos": [
+                -0.03362475708127022,
+                -0.1582593321800232,
+                68.22271728515625
+            ],
+            "ypr": [
+                179.37445068359376,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30",
+            "pos": [
+                -18.477169036865236,
+                -0.018260955810546876,
+                49.388057708740237
+            ],
+            "ypr": [
+                89.7057113647461,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999936819076538,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                -13.535286903381348,
+                3.1045472621917726,
+                41.6870231628418
+            ],
+            "ypr": [
+                89.99995422363281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099973440170289,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                -13.402809143066407,
+                3.1045472621917726,
+                57.26430130004883
+            ],
+            "ypr": [
+                89.99995422363281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099973440170289,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                -7.877790451049805,
+                3.1045455932617189,
+                63.22928237915039
+            ],
+            "ypr": [
+                -0.24129784107208253,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099979400634766,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                7.979714870452881,
+                3.1045455932617189,
+                63.22928237915039
+            ],
+            "ypr": [
+                -0.24129781126976014,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099979400634766,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                13.492085456848145,
+                3.1045472621917726,
+                41.6870231628418
+            ],
+            "ypr": [
+                89.99995422363281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099973440170289,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                13.624563217163086,
+                3.1045472621917726,
+                57.26430130004883
+            ],
+            "ypr": [
+                89.99995422363281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099973440170289,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                -7.985295295715332,
+                3.1045455932617189,
+                35.982261657714847
+            ],
+            "ypr": [
+                -0.24129781126976014,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099979400634766,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc3_2_4",
+            "pos": [
+                7.872224807739258,
+                3.1045455932617189,
+                35.982261657714847
+            ],
+            "ypr": [
+                -0.24129779636859895,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.9099979400634766,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PumpkinHelmet",
+            "pos": [
+                -10.212709426879883,
+                8.880293846130371,
+                48.83955764770508
+            ],
+            "ypr": [
+                95.71698760986328,
+                0.0,
+                19.999998092651368
+            ],
+            "scale": 6.499997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}

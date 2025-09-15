@@ -1,0 +1,5108 @@
+{
+    "Objects": [
+        {
+            "name": "Land_Underground_Tunnel_Single_Right",
+            "pos": [
+                13297.3505859375,
+                79.07473754882813,
+                12116.5029296875
+            ],
+            "ypr": [
+                -5.0345306396484379,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Rail_Track_25",
+            "pos": [
+                13297.8681640625,
+                78.75752258300781,
+                12110.595703125
+            ],
+            "ypr": [
+                -4.999992370605469,
+                0.0,
+                0.0
+            ],
+            "scale": 0.47999995946884158,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_ConcretePipe",
+            "pos": [
+                13297.8828125,
+                80.75489807128906,
+                12108.9541015625
+            ],
+            "ypr": [
+                -5.999996185302734,
+                0.0,
+                0.0
+            ],
+            "scale": 3.0000011920928957,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13297.7001953125,
+                78.12061309814453,
+                12110.201171875
+            ],
+            "ypr": [
+                -95.98090362548828,
+                0.0,
+                -0.14999988675117494
+            ],
+            "scale": 1.9999995231628419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_ConcretePipe",
+            "pos": [
+                13297.4814453125,
+                80.75489807128906,
+                12112.765625
+            ],
+            "ypr": [
+                -5.999996185302734,
+                0.0,
+                0.0
+            ],
+            "scale": 3.0000011920928957,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_WaterMaintenance",
+            "pos": [
+                13323.2177734375,
+                79.09634399414063,
+                12126.6669921875
+            ],
+            "ypr": [
+                172.84091186523438,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_WaterReservoir",
+            "pos": [
+                13308.0634765625,
+                79.09044647216797,
+                12134.8759765625
+            ],
+            "ypr": [
+                -97.63963317871094,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999949932098389,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Battery9V",
+            "pos": [
+                13324.341796875,
+                69.68327331542969,
+                12099.349609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Battery9V",
+            "pos": [
+                13324.341796875,
+                69.68327331542969,
+                12099.314453125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Roadflare",
+            "pos": [
+                13323.666015625,
+                69.71224975585938,
+                12099.345703125
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Roadflare",
+            "pos": [
+                13323.607421875,
+                69.71224975585938,
+                12099.3193359375
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Roadflare",
+            "pos": [
+                13323.5634765625,
+                69.71224975585938,
+                12099.3369140625
+            ],
+            "ypr": [
+                179.99989318847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                13310.3720703125,
+                69.266357421875,
+                12097.4951171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                13310.3720703125,
+                69.246337890625,
+                12100.4833984375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets3",
+            "pos": [
+                13311.587890625,
+                69.75337982177735,
+                12092.4951171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_PalletTrolley_01_yellow_F",
+            "pos": [
+                13312.7041015625,
+                69.68340301513672,
+                12096.203125
+            ],
+            "ypr": [
+                86.63819122314453,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets2",
+            "pos": [
+                13317.1357421875,
+                69.46006774902344,
+                12094.9755859375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Curve",
+            "pos": [
+                13299.4443359375,
+                69.63123321533203,
+                12096.9150390625
+            ],
+            "ypr": [
+                72.48475646972656,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999967813491821,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Roadblock_WoodenCrate",
+            "pos": [
+                13300.69140625,
+                69.29641723632813,
+                12093.81640625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Roadblock_WoodenCrate",
+            "pos": [
+                13301.6845703125,
+                69.29641723632813,
+                12093.7548828125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Roadblock_WoodenCrate",
+            "pos": [
+                13301.171875,
+                69.93144226074219,
+                12093.7548828125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile4",
+            "pos": [
+                13293.8916015625,
+                69.12726593017578,
+                12092.98828125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container2_Closed",
+            "pos": [
+                13293.0947265625,
+                69.76988983154297,
+                12097.0810546875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile4",
+            "pos": [
+                13291.1962890625,
+                69.22844696044922,
+                12120.462890625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile3",
+            "pos": [
+                13293.228515625,
+                69.29252624511719,
+                12119.619140625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile2",
+            "pos": [
+                13293.1669921875,
+                69.07376861572266,
+                12121.8173828125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile5",
+            "pos": [
+                13284.53125,
+                69.09211730957031,
+                12102.0361328125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile5",
+            "pos": [
+                13285.2197265625,
+                68.94071197509766,
+                12096.166015625
+            ],
+            "ypr": [
+                -102.85860443115235,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999982118606567,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets2",
+            "pos": [
+                13276.47265625,
+                69.26998138427735,
+                12094.3828125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallet",
+            "pos": [
+                13276.74609375,
+                69.14315032958985,
+                12092.24609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets3",
+            "pos": [
+                13280.3701171875,
+                69.36000061035156,
+                12091.1103515625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Stretcher_Green",
+            "pos": [
+                13291.421875,
+                69.23385620117188,
+                12082.27734375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_hospital_transport_bed",
+            "pos": [
+                13287.2080078125,
+                69.13694763183594,
+                12081.0693359375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ZmbM_PatientSkinny",
+            "pos": [
+                13287.1689453125,
+                69.94242095947266,
+                12080.0146484375
+            ],
+            "ypr": [
+                -0.13800550997257234,
+                89.79345703125,
+                179.99989318847657
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Medical_Tarp_Large_Yellow",
+            "pos": [
+                13289.1259765625,
+                69.0370864868164,
+                12092.2431640625
+            ],
+            "ypr": [
+                -1.863743782043457,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999994158744812,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_medical_table",
+            "pos": [
+                13289.697265625,
+                68.98528289794922,
+                12092.611328125
+            ],
+            "ypr": [
+                -1.863743782043457,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999994158744812,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_hospital_transport_bed",
+            "pos": [
+                13288.31640625,
+                68.98235321044922,
+                12091.5712890625
+            ],
+            "ypr": [
+                -1.863743782043457,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999994158744812,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_patient_monitor",
+            "pos": [
+                13289.1884765625,
+                68.98332214355469,
+                12091.21875
+            ],
+            "ypr": [
+                -178.39369201660157,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999978542327881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "GasMask",
+            "pos": [
+                13285.5,
+                70.00336456298828,
+                12087.3984375
+            ],
+            "ypr": [
+                -97.34950256347656,
+                0.0,
+                49.99999237060547
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "GasMask",
+            "pos": [
+                13285.798828125,
+                70.00336456298828,
+                12087.3984375
+            ],
+            "ypr": [
+                -97.34950256347656,
+                0.0,
+                49.99999237060547
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCGlovesGray",
+            "pos": [
+                13286.9814453125,
+                70.01513671875,
+                12087.4326171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCGlovesGray",
+            "pos": [
+                13286.7470703125,
+                70.01513671875,
+                12087.4912109375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCBootsGray",
+            "pos": [
+                13286.5693359375,
+                68.99099731445313,
+                12084.6240234375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCBootsGray",
+            "pos": [
+                13285.86328125,
+                68.99099731445313,
+                12084.5654296875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCPantsGray",
+            "pos": [
+                13286.1943359375,
+                70.02243041992188,
+                12084.1044921875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCPantsGray",
+            "pos": [
+                13286.1943359375,
+                70.07498168945313,
+                12084.1044921875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCJacketGray",
+            "pos": [
+                13285.595703125,
+                70.13970947265625,
+                12084.0908203125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCJacketGray",
+            "pos": [
+                13285.595703125,
+                70.21478271484375,
+                12084.0908203125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCHoodGray",
+            "pos": [
+                13284.90234375,
+                70.02297973632813,
+                12084.052734375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NBCHoodGray",
+            "pos": [
+                13284.90234375,
+                70.07553100585938,
+                12084.052734375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AntiChemInjector",
+            "pos": [
+                13285.900390625,
+                70.03711700439453,
+                12079.890625
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AntiChemInjector",
+            "pos": [
+                13290.5,
+                70.06759643554688,
+                12069.224609375
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BandageDressing",
+            "pos": [
+                13289.3935546875,
+                70.09750366210938,
+                12069.1865234375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BandageDressing",
+            "pos": [
+                13289.3203125,
+                70.09750366210938,
+                12069.171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BandageDressing",
+            "pos": [
+                13289.4375,
+                70.09750366210938,
+                12069.1279296875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BandageDressing",
+            "pos": [
+                13289.3642578125,
+                70.09750366210938,
+                12069.11328125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "SalineBagIV",
+            "pos": [
+                13290.2001953125,
+                70.0293960571289,
+                12069.2001953125
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "SalineBagIV",
+            "pos": [
+                13290.021484375,
+                70.0293960571289,
+                12069.1826171875
+            ],
+            "ypr": [
+                179.99989318847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_radar_panel_flat",
+            "pos": [
+                13266.375,
+                69.0034408569336,
+                12092.2001953125
+            ],
+            "ypr": [
+                -94.50511932373047,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_radar_rack_quad",
+            "pos": [
+                13266.1171875,
+                68.9922866821289,
+                12094.4150390625
+            ],
+            "ypr": [
+                -86.22718048095703,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986886978149,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_radar_panel",
+            "pos": [
+                13268.017578125,
+                68.9084243774414,
+                12096.4697265625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Power_Transformer_Small",
+            "pos": [
+                13267.2998046875,
+                70.57825469970703,
+                12098.099609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.49999988079071047,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Power_Transformer_Small",
+            "pos": [
+                13268.4951171875,
+                70.57825469970703,
+                12098.087890625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.49999988079071047,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Power_Transformer_Small",
+            "pos": [
+                13269.6904296875,
+                70.57825469970703,
+                12098.087890625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.49999988079071047,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Power_TransformerStation_Big",
+            "pos": [
+                13273.4560546875,
+                69.77111053466797,
+                12091.103515625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.2999999225139618,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13279.939453125,
+                88.18659210205078,
+                12147.7958984375
+            ],
+            "ypr": [
+                174.7849884033203,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2999998331069947,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13277.509765625,
+                88.3071060180664,
+                12152.5908203125
+            ],
+            "ypr": [
+                -95.85865020751953,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13302.7685546875,
+                76.42941284179688,
+                12147.7021484375
+            ],
+            "ypr": [
+                172.1219940185547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.30000022053718569,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13310.0869140625,
+                74.24535369873047,
+                12148.89453125
+            ],
+            "ypr": [
+                172.1219940185547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.30000022053718569,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13310.88671875,
+                76.41769409179688,
+                12147.80078125
+            ],
+            "ypr": [
+                80.55790710449219,
+                0.0,
+                0.0
+            ],
+            "scale": 0.19999995827674867,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform2_Stairs_30_WallR",
+            "pos": [
+                13275.009765625,
+                86.71869659423828,
+                12160.6416015625
+            ],
+            "ypr": [
+                174.6043701171875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform2_Stairs_30_WallR",
+            "pos": [
+                13277.6083984375,
+                86.71869659423828,
+                12160.908203125
+            ],
+            "ypr": [
+                174.6043701171875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_CncBlocks_short",
+            "pos": [
+                13279.466796875,
+                89.7309341430664,
+                12156.2001953125
+            ],
+            "ypr": [
+                -41.96919631958008,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4999868869781495,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_CncBlocks_short",
+            "pos": [
+                13289.5625,
+                89.7309341430664,
+                12152.2158203125
+            ],
+            "ypr": [
+                -96.11417388916016,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4999995231628419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_CncBlocks_short",
+            "pos": [
+                13285.677734375,
+                89.7309341430664,
+                12151.9169921875
+            ],
+            "ypr": [
+                -96.11417388916016,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4999995231628419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_CncBlocks_short",
+            "pos": [
+                13281.892578125,
+                89.7309341430664,
+                12151.6181640625
+            ],
+            "ypr": [
+                -96.11417388916016,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4999995231628419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_CncBlocks_short",
+            "pos": [
+                13280.298828125,
+                89.7309341430664,
+                12154.0087890625
+            ],
+            "ypr": [
+                172.7202911376953,
+                0.0,
+                0.0
+            ],
+            "scale": 1.5000001192092896,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13300.5185546875,
+                82.13671875,
+                12142.1689453125
+            ],
+            "ypr": [
+                -4.999992370605469,
+                0.0,
+                -90.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container_Plastic",
+            "pos": [
+                13266.171875,
+                69.83483123779297,
+                12086.20703125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile5",
+            "pos": [
+                13273.19921875,
+                69.14234924316406,
+                12086.2021484375
+            ],
+            "ypr": [
+                9.462817192077637,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999982118606567,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Chips",
+            "pos": [
+                13291.7001953125,
+                69.83908081054688,
+                12103.400390625
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                -90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wall_BackAlley_01_l_gate_F",
+            "pos": [
+                13299.482421875,
+                70.86544036865235,
+                12089.056640625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_ammoboxes_big",
+            "pos": [
+                13305.08203125,
+                69.99602508544922,
+                12074.4287109375
+            ],
+            "ypr": [
+                -177.29241943359376,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999984502792358,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_ammoboxes_stacked",
+            "pos": [
+                13297.884765625,
+                69.81101989746094,
+                12075.4541015625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_ammoboxes_stacked",
+            "pos": [
+                13297.78515625,
+                69.81101989746094,
+                12073.2626953125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                13297.57421875,
+                70.33226013183594,
+                12062.8154296875
+            ],
+            "ypr": [
+                -91.21897888183594,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999966621398926,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                13297.474609375,
+                70.33226013183594,
+                12064.1103515625
+            ],
+            "ypr": [
+                -91.21897888183594,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999966621398926,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Stretcher_Green",
+            "pos": [
+                13304.70703125,
+                69.2898178100586,
+                12070.1943359375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Stretcher_Green",
+            "pos": [
+                13302.5,
+                69.28980255126953,
+                12068.900390625
+            ],
+            "ypr": [
+                147.5049285888672,
+                0.0,
+                90.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_SofaCorner",
+            "pos": [
+                13306.1298828125,
+                69.3911361694336,
+                12064.5205078125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile6",
+            "pos": [
+                13300.3740234375,
+                68.72586059570313,
+                12059.232421875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile8",
+            "pos": [
+                13306.734375,
+                69.55949401855469,
+                12058.5263671875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container2_Open",
+            "pos": [
+                13306.884765625,
+                69.7483901977539,
+                12062.240234375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "SodaCan_Kvass",
+            "pos": [
+                13278.7705078125,
+                70.40394592285156,
+                12057.7119140625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "SodaCan_Kvass",
+            "pos": [
+                13278.9638671875,
+                70.40394592285156,
+                12057.7412109375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13281.099609375,
+                70.08280944824219,
+                12061.5
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13281.298828125,
+                70.08280944824219,
+                12060.802734375
+            ],
+            "ypr": [
+                179.99989318847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile2",
+            "pos": [
+                13324.134765625,
+                69.2605972290039,
+                12095.7431640625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile4",
+            "pos": [
+                13323.4970703125,
+                69.2508316040039,
+                12096.99609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile2",
+            "pos": [
+                13322.2841796875,
+                69.21924591064453,
+                12096.8818359375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                13308.6787109375,
+                69.266357421875,
+                12091.9169921875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_ammoboxes_big",
+            "pos": [
+                13306.3173828125,
+                69.87591552734375,
+                12098.4501953125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_556x45Tracer_20Rnd",
+            "pos": [
+                13304.0,
+                69.64945220947266,
+                12098.099609375
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_556x45Tracer_20Rnd",
+            "pos": [
+                13304.0,
+                69.64945220947266,
+                12097.900390625
+            ],
+            "ypr": [
+                179.99989318847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_556x45Tracer_20Rnd",
+            "pos": [
+                13304.0908203125,
+                69.64945220947266,
+                12098.0234375
+            ],
+            "ypr": [
+                179.99989318847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_556x45Tracer_20Rnd",
+            "pos": [
+                13304.0908203125,
+                69.64945220947266,
+                12097.82421875
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_AKM_Drum_TEST",
+            "pos": [
+                13297.7939453125,
+                69.13445281982422,
+                12096.3896484375
+            ],
+            "ypr": [
+                27.733808517456056,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PistolSuppressor",
+            "pos": [
+                13299.8056640625,
+                69.04290771484375,
+                12095.5625
+            ],
+            "ypr": [
+                61.10249328613281,
+                89.47923278808594,
+                179.99989318847657
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_SupplyBox2_DE",
+            "pos": [
+                13306.1201171875,
+                69.89546966552735,
+                12091.8408203125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AK_Suppressor",
+            "pos": [
+                13300.4892578125,
+                69.65399932861328,
+                12093.533203125
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NVGHeadstrap",
+            "pos": [
+                13306.361328125,
+                69.00172424316406,
+                12090.9716796875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NVGoggles",
+            "pos": [
+                13305.587890625,
+                70.44732666015625,
+                12092.0751953125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets3",
+            "pos": [
+                13313.3837890625,
+                69.74468994140625,
+                12097.87109375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_762x39Tracer_20Rnd",
+            "pos": [
+                13301.880859375,
+                69.6841812133789,
+                12094.158203125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_762x39Tracer_20Rnd",
+            "pos": [
+                13301.880859375,
+                69.6841812133789,
+                12094.0849609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_762x39Tracer_20Rnd",
+            "pos": [
+                13301.79296875,
+                69.6841812133789,
+                12094.158203125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AmmoBox_762x39Tracer_20Rnd",
+            "pos": [
+                13301.79296875,
+                69.6841812133789,
+                12094.0849609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BoxCerealCrunchin",
+            "pos": [
+                13299.251953125,
+                69.17118835449219,
+                12097.474609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_SupplyBox3_DE",
+            "pos": [
+                13300.4404296875,
+                69.87732696533203,
+                12096.63671875
+            ],
+            "ypr": [
+                -108.21866607666016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13263.041015625,
+                81.28447723388672,
+                12086.484375
+            ],
+            "ypr": [
+                86.1637954711914,
+                0.0,
+                90.0
+            ],
+            "scale": 0.9999974966049194,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Entrance",
+            "pos": [
+                13322.2626953125,
+                69.03104400634766,
+                12096.400390625
+            ],
+            "ypr": [
+                -92.73692321777344,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Corridor_Connector",
+            "pos": [
+                13308.25,
+                68.9944839477539,
+                12095.796875
+            ],
+            "ypr": [
+                -1.9999992847442628,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Corridor_Main_Both",
+            "pos": [
+                13289.958984375,
+                68.9986343383789,
+                12095.1171875
+            ],
+            "ypr": [
+                -92.85665893554688,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986886978149,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Corridor_Main_Right",
+            "pos": [
+                13267.8154296875,
+                69.00651550292969,
+                12093.9189453125
+            ],
+            "ypr": [
+                86.88539123535156,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999969005584717,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Block_Corridor",
+            "pos": [
+                13259.1826171875,
+                68.66554260253906,
+                12080.544921875
+            ],
+            "ypr": [
+                177.2420654296875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999901056289673,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13256.517578125,
+                70.95694732666016,
+                12092.021484375
+            ],
+            "ypr": [
+                86.71890258789063,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.6000001430511475,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13258.4384765625,
+                68.39645385742188,
+                12081.37890625
+            ],
+            "ypr": [
+                87.49002838134766,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998152256012,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Block",
+            "pos": [
+                13259.2109375,
+                73.70696258544922,
+                12080.552734375
+            ],
+            "ypr": [
+                176.87551879882813,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Block_Terminator",
+            "pos": [
+                13259.2265625,
+                78.68305206298828,
+                12080.603515625
+            ],
+            "ypr": [
+                176.52694702148438,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999978542327881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Collapsed",
+            "pos": [
+                13298.7666015625,
+                69.10572814941406,
+                12104.8359375
+            ],
+            "ypr": [
+                -1.9999992847442628,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Storage_Hospital",
+            "pos": [
+                13289.275390625,
+                68.99537658691406,
+                12078.421875
+            ],
+            "ypr": [
+                177.31719970703126,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Storage_Laboratory",
+            "pos": [
+                13268.794921875,
+                69.00920104980469,
+                12077.58203125
+            ],
+            "ypr": [
+                176.8109588623047,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Storage_Prison",
+            "pos": [
+                13289.5302734375,
+                69.00861358642578,
+                12111.7607421875
+            ],
+            "ypr": [
+                -1.9999992847442628,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Tunnel_Single_Left",
+            "pos": [
+                13299.62109375,
+                69.05211639404297,
+                12089.0458984375
+            ],
+            "ypr": [
+                177.56991577148438,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Tunnel_Single_Right",
+            "pos": [
+                13306.630859375,
+                69.04851531982422,
+                12082.58984375
+            ],
+            "ypr": [
+                88.800537109375,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Tunnel_Single_Left",
+            "pos": [
+                13307.3193359375,
+                69.04851531982422,
+                12068.8330078125
+            ],
+            "ypr": [
+                85.57536315917969,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999979734420776,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Corridor_Main_Right",
+            "pos": [
+                13302.4697265625,
+                69.0487060546875,
+                12067.890625
+            ],
+            "ypr": [
+                -3.499995470046997,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Storage_Workshop",
+            "pos": [
+                13286.197265625,
+                69.2690658569336,
+                12060.224609375
+            ],
+            "ypr": [
+                -93.12138366699219,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13303.7001953125,
+                71.02899932861328,
+                12056.9638671875
+            ],
+            "ypr": [
+                176.20899963378907,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 1.3999993801116944,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Collapsed",
+            "pos": [
+                13312.259765625,
+                69.13284301757813,
+                12059.1494140625
+            ],
+            "ypr": [
+                87.11685180664063,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_ConcretePipe",
+            "pos": [
+                13262.6953125,
+                70.59967803955078,
+                12090.091796875
+            ],
+            "ypr": [
+                -94.28898620605469,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4999995231628419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Grenade_ChemGas",
+            "pos": [
+                13262.615234375,
+                70.58038330078125,
+                12090.1728515625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                90.0
+            ],
+            "scale": 47.99998474121094,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_Pole",
+            "pos": [
+                13265.0478515625,
+                67.53724670410156,
+                12088.2001953125
+            ],
+            "ypr": [
+                -5.999996185302734,
+                0.0,
+                0.0
+            ],
+            "scale": 3.999999523162842,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_Pole",
+            "pos": [
+                13264.947265625,
+                67.53724670410156,
+                12092.3525390625
+            ],
+            "ypr": [
+                -5.999996185302734,
+                0.0,
+                0.0
+            ],
+            "scale": 3.999999523162842,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_10",
+            "pos": [
+                13264.9140625,
+                70.11211395263672,
+                12096.5693359375
+            ],
+            "ypr": [
+                -89.99995422363281,
+                89.79728698730469,
+                179.99989318847657
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13265.2412109375,
+                74.20291900634766,
+                12090.49609375
+            ],
+            "ypr": [
+                -91.8855972290039,
+                0.00009773573401616886,
+                179.99989318847657
+            ],
+            "scale": 0.5999999046325684,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen4_D_nolc",
+            "pos": [
+                13275.00390625,
+                71.27843475341797,
+                12091.0
+            ],
+            "ypr": [
+                -92.99999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 1.399999976158142,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wall_BackAlley_01_l_gate_F",
+            "pos": [
+                13274.16796875,
+                70.76103210449219,
+                12096.791015625
+            ],
+            "ypr": [
+                90.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_BackAlley_01_l_gap_F",
+            "pos": [
+                13273.8896484375,
+                70.75788116455078,
+                12099.8486328125
+            ],
+            "ypr": [
+                90.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile5",
+            "pos": [
+                13273.9853515625,
+                69.241943359375,
+                12099.97265625
+            ],
+            "ypr": [
+                75.33821868896485,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999971985816956,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Panel",
+            "pos": [
+                13329.564453125,
+                70.5099105834961,
+                12094.0458984375
+            ],
+            "ypr": [
+                -92.48939514160156,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999979138374329,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Gate_CGry",
+            "pos": [
+                13264.83203125,
+                70.71575164794922,
+                12090.265625
+            ],
+            "ypr": [
+                85.47465515136719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wall_Gate_IndCnc4",
+            "pos": [
+                13264.7314453125,
+                70.32850646972656,
+                12094.58984375
+            ],
+            "ypr": [
+                -93.80598449707031,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4999995231628419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Tunnel_Single_Left",
+            "pos": [
+                13264.9658203125,
+                79.02690124511719,
+                12094.056640625
+            ],
+            "ypr": [
+                -96.57633209228516,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Corridor_Connector_Inv",
+            "pos": [
+                13272.5087890625,
+                79.01868438720703,
+                12094.98046875
+            ],
+            "ypr": [
+                173.07394409179688,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Corridor_Connector_Inv",
+            "pos": [
+                13285.0537109375,
+                79.01759338378906,
+                12096.2900390625
+            ],
+            "ypr": [
+                -7.102619647979736,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Tunnel_Single_Right",
+            "pos": [
+                13298.38671875,
+                79.01692962646485,
+                12104.703125
+            ],
+            "ypr": [
+                173.32562255859376,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Tunnel_Single_Left",
+            "pos": [
+                13292.7158203125,
+                79.1234359741211,
+                12152.1728515625
+            ],
+            "ypr": [
+                172.8539581298828,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Block_Corridor",
+            "pos": [
+                13291.9150390625,
+                78.77213287353516,
+                12157.470703125
+            ],
+            "ypr": [
+                -5.499999046325684,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Stairs_Exit",
+            "pos": [
+                13293.3740234375,
+                88.701416015625,
+                12157.6533203125
+            ],
+            "ypr": [
+                -3.9999985694885256,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13288.2158203125,
+                80.65969848632813,
+                12151.267578125
+            ],
+            "ypr": [
+                85.5359878540039,
+                0.0,
+                90.0
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13299.9951171875,
+                88.29920196533203,
+                12152.3115234375
+            ],
+            "ypr": [
+                85.36949920654297,
+                0.0,
+                0.0
+            ],
+            "scale": 1.299999475479126,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Panel_Lever",
+            "pos": [
+                13295.2119140625,
+                90.76776885986328,
+                12160.93359375
+            ],
+            "ypr": [
+                85.85381317138672,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999940395355225,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13291.39453125,
+                88.29920196533203,
+                12148.7919921875
+            ],
+            "ypr": [
+                174.7849884033203,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2999998331069947,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30",
+            "pos": [
+                13276.0029296875,
+                86.03334045410156,
+                12163.0029296875
+            ],
+            "ypr": [
+                172.70529174804688,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1999995708465577,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13292.6162109375,
+                78.61689758300781,
+                12157.275390625
+            ],
+            "ypr": [
+                -95.21163940429688,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999970197677612,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BloodSyringe",
+            "pos": [
+                13286.6796875,
+                69.99710083007813,
+                12081.1611328125
+            ],
+            "ypr": [
+                -50.13481903076172,
+                0.0,
+                39.999996185302737
+            ],
+            "scale": 0.9999974966049194,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BloodSyringe",
+            "pos": [
+                13287.65234375,
+                69.99209594726563,
+                12081.169921875
+            ],
+            "ypr": [
+                -143.95846557617188,
+                0.0,
+                39.999996185302737
+            ],
+            "scale": 0.999978244304657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13311.3125,
+                79.10803985595703,
+                12121.53125
+            ],
+            "ypr": [
+                -7.593276500701904,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999902248382568,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candycane_Green",
+            "pos": [
+                13322.80859375,
+                69.81867218017578,
+                12099.224609375
+            ],
+            "ypr": [
+                77.49208068847656,
+                0.0,
+                90.0
+            ],
+            "scale": 0.9999961256980896,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candycane_Red",
+            "pos": [
+                13322.6279296875,
+                69.81815338134766,
+                12099.2216796875
+            ],
+            "ypr": [
+                91.67356872558594,
+                0.0,
+                90.0
+            ],
+            "scale": 0.999997079372406,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candycane_RedGreen",
+            "pos": [
+                13322.7041015625,
+                69.81847381591797,
+                12099.115234375
+            ],
+            "ypr": [
+                84.07981872558594,
+                0.0,
+                90.0
+            ],
+            "scale": 0.9999940395355225,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M14",
+            "pos": [
+                13292.142578125,
+                69.8590316772461,
+                12103.966796875
+            ],
+            "ypr": [
+                -65.40794372558594,
+                89.32391357421875,
+                179.99989318847657
+            ],
+            "scale": 0.9999969005584717,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_20Rnd",
+            "pos": [
+                13292.5009765625,
+                69.86004638671875,
+                12104.3203125
+            ],
+            "ypr": [
+                -53.94890594482422,
+                89.05393981933594,
+                179.99989318847657
+            ],
+            "scale": 0.9999953508377075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_20Rnd",
+            "pos": [
+                13292.4716796875,
+                69.86004638671875,
+                12104.4697265625
+            ],
+            "ypr": [
+                -53.94890594482422,
+                89.03794860839844,
+                179.99989318847657
+            ],
+            "scale": 0.9999952912330627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_10Rnd",
+            "pos": [
+                13292.3984375,
+                69.8446273803711,
+                12104.1123046875
+            ],
+            "ypr": [
+                99.78556823730469,
+                -89.64556884765625,
+                179.99989318847657
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_10Rnd",
+            "pos": [
+                13292.287109375,
+                69.8446273803711,
+                12104.015625
+            ],
+            "ypr": [
+                134.16314697265626,
+                -89.54328155517578,
+                179.99989318847657
+            ],
+            "scale": 0.9999980926513672,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Vikhr",
+            "pos": [
+                13268.0732421875,
+                69.90748596191406,
+                12095.8505859375
+            ],
+            "ypr": [
+                -0.7175531387329102,
+                -29.989152908325197,
+                0.0
+            ],
+            "scale": 0.9999920129776001,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_Vikhr_30Rnd",
+            "pos": [
+                13268.05078125,
+                69.8813247680664,
+                12095.7900390625
+            ],
+            "ypr": [
+                -14.557943344116211,
+                88.94648742675781,
+                179.99989318847657
+            ],
+            "scale": 0.9999948740005493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_Vikhr_30Rnd",
+            "pos": [
+                13267.9423828125,
+                69.8813247680664,
+                12095.7548828125
+            ],
+            "ypr": [
+                -14.557943344116211,
+                88.9302749633789,
+                179.99989318847657
+            ],
+            "scale": 0.9999947547912598,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AntiChemInjector",
+            "pos": [
+                13272.505859375,
+                70.04962921142578,
+                12080.388671875
+            ],
+            "ypr": [
+                111.24463653564453,
+                89.9406509399414,
+                179.99989318847657
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13323.0966796875,
+                80.03485870361328,
+                12128.34765625
+            ],
+            "ypr": [
+                145.6223907470703,
+                89.75212097167969,
+                179.99989318847657
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13322.8828125,
+                80.03485870361328,
+                12128.3037109375
+            ],
+            "ypr": [
+                -162.8112030029297,
+                89.57987976074219,
+                179.99989318847657
+            ],
+            "scale": 0.9999978542327881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13323.193359375,
+                80.03485870361328,
+                12128.6201171875
+            ],
+            "ypr": [
+                145.6223907470703,
+                89.73384857177735,
+                179.99989318847657
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13322.9794921875,
+                80.03485870361328,
+                12128.576171875
+            ],
+            "ypr": [
+                -162.8112030029297,
+                89.56343078613281,
+                179.99989318847657
+            ],
+            "scale": 0.9999978542327881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13322.73046875,
+                80.03485870361328,
+                12128.5302734375
+            ],
+            "ypr": [
+                139.89266967773438,
+                88.37369537353516,
+                179.99989318847657
+            ],
+            "scale": 0.9999923706054688,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13322.693359375,
+                80.03485870361328,
+                12128.3115234375
+            ],
+            "ypr": [
+                174.27027893066407,
+                89.16209411621094,
+                179.99989318847657
+            ],
+            "scale": 0.999995768070221,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CannabisSeedsPack",
+            "pos": [
+                13323.296875,
+                80.03485870361328,
+                12128.373046875
+            ],
+            "ypr": [
+                174.27027893066407,
+                89.14590454101563,
+                179.99989318847657
+            ],
+            "scale": 0.9999957084655762,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PowderedMilk",
+            "pos": [
+                13321.7490234375,
+                80.30257415771485,
+                12128.3603515625
+            ],
+            "ypr": [
+                16.743160247802736,
+                87.28429412841797,
+                179.99989318847657
+            ],
+            "scale": 0.9999823570251465,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PowderedMilk",
+            "pos": [
+                13321.8681640625,
+                80.30257415771485,
+                12128.302734375
+            ],
+            "ypr": [
+                16.7431583404541,
+                87.24578857421875,
+                179.99989318847657
+            ],
+            "scale": 0.999980628490448,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PowderedMilk",
+            "pos": [
+                13321.7490234375,
+                80.3200912475586,
+                12128.3603515625
+            ],
+            "ypr": [
+                16.743160247802736,
+                87.26311492919922,
+                179.99989318847657
+            ],
+            "scale": 0.9999820590019226,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PowderedMilk",
+            "pos": [
+                13321.8681640625,
+                80.3200912475586,
+                12128.302734375
+            ],
+            "ypr": [
+                16.743160247802736,
+                87.22412872314453,
+                179.99989318847657
+            ],
+            "scale": 0.9999799728393555,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PowderedMilk",
+            "pos": [
+                13321.796875,
+                80.3351058959961,
+                12128.3125
+            ],
+            "ypr": [
+                -30.29413414001465,
+                87.25682067871094,
+                179.99989318847657
+            ],
+            "scale": 0.9999791979789734,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Plastic_Explosive",
+            "pos": [
+                13316.8740234375,
+                79.74922180175781,
+                12131.36328125
+            ],
+            "ypr": [
+                103.13298797607422,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Plastic_Explosive",
+            "pos": [
+                13316.7451171875,
+                79.74922180175781,
+                12131.33984375
+            ],
+            "ypr": [
+                103.13298797607422,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Plastic_Explosive",
+            "pos": [
+                13316.8388671875,
+                80.08757019042969,
+                12131.412109375
+            ],
+            "ypr": [
+                101.87254333496094,
+                -1.5100994110107422,
+                -0.3524114191532135
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Plastic_Explosive",
+            "pos": [
+                13316.7099609375,
+                80.09114074707031,
+                12131.388671875
+            ],
+            "ypr": [
+                101.87254333496094,
+                -1.5100994110107422,
+                -0.3524114191532135
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ImprovisedExplosive",
+            "pos": [
+                13315.7607421875,
+                79.71537780761719,
+                12131.2099609375
+            ],
+            "ypr": [
+                -17.045503616333009,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ImprovisedExplosive",
+            "pos": [
+                13315.7607421875,
+                80.05320739746094,
+                12131.2099609375
+            ],
+            "ypr": [
+                -17.045503616333009,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "RemoteDetonator",
+            "pos": [
+                13315.658203125,
+                79.46041870117188,
+                12131.0654296875
+            ],
+            "ypr": [
+                22.91811752319336,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999942183494568,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "RemoteDetonator",
+            "pos": [
+                13316.9384765625,
+                79.46041870117188,
+                12131.3115234375
+            ],
+            "ypr": [
+                34.3773078918457,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999936819076538,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BloodSyringe",
+            "pos": [
+                13322.3740234375,
+                80.27603912353516,
+                12128.1396484375
+            ],
+            "ypr": [
+                112.1094970703125,
+                -89.82640838623047,
+                179.99989318847657
+            ],
+            "scale": 0.9999926090240479,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BloodSyringe",
+            "pos": [
+                13322.3232421875,
+                80.27603912353516,
+                12128.1708984375
+            ],
+            "ypr": [
+                112.1094970703125,
+                -89.78238677978516,
+                179.99989318847657
+            ],
+            "scale": 0.999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BloodSyringe",
+            "pos": [
+                13322.275390625,
+                80.27603912353516,
+                12128.205078125
+            ],
+            "ypr": [
+                112.10950469970703,
+                -89.73311614990235,
+                179.99989318847657
+            ],
+            "scale": 0.9999939799308777,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BloodSyringe",
+            "pos": [
+                13322.3427734375,
+                80.29605865478516,
+                12128.1640625
+            ],
+            "ypr": [
+                57.82318115234375,
+                -89.79064178466797,
+                179.99989318847657
+            ],
+            "scale": 0.9999918341636658,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ZmbM_usSoldier_Heavy_Woodland",
+            "pos": [
+                13317.55859375,
+                79.22425079345703,
+                12125.48046875
+            ],
+            "ypr": [
+                -126.57096862792969,
+                89.20819854736328,
+                179.99989318847657
+            ],
+            "scale": 0.9999958872795105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "VSS",
+            "pos": [
+                13316.732421875,
+                79.3884048461914,
+                12124.87109375
+            ],
+            "ypr": [
+                179.99996948242188,
+                89.87332153320313,
+                179.99996948242188
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_VSS_10Rnd",
+            "pos": [
+                13316.66796875,
+                79.38540649414063,
+                12124.8466796875
+            ],
+            "ypr": [
+                160.37696838378907,
+                76.33963012695313,
+                179.99989318847657
+            ],
+            "scale": 0.9984903335571289,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_VSS_10Rnd",
+            "pos": [
+                13316.66796875,
+                79.38540649414063,
+                12124.8466796875
+            ],
+            "ypr": [
+                160.376953125,
+                75.98814392089844,
+                179.99989318847657
+            ],
+            "scale": 0.9984902739524841,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mich2001Helmet",
+            "pos": [
+                13316.099609375,
+                79.24466705322266,
+                12124.7001953125
+            ],
+            "ypr": [
+                31.030248641967775,
+                -0.000005008127118344419,
+                179.99989318847657
+            ],
+            "scale": 0.9999935626983643,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ZmbM_usSoldier_Officer_Desert",
+            "pos": [
+                13296.5166015625,
+                79.10641479492188,
+                12111.599609375
+            ],
+            "ypr": [
+                -31.03037452697754,
+                89.3769302368164,
+                179.99989318847657
+            ],
+            "scale": 0.9999968409538269,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Vikhr",
+            "pos": [
+                13296.640625,
+                79.01298522949219,
+                12112.689453125
+            ],
+            "ypr": [
+                -65.40789031982422,
+                88.49415588378906,
+                179.99989318847657
+            ],
+            "scale": 0.9999926686286926,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_Vikhr_30Rnd",
+            "pos": [
+                13296.37109375,
+                78.99597930908203,
+                12112.6435546875
+            ],
+            "ypr": [
+                111.24474334716797,
+                89.66897583007813,
+                179.99989318847657
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "VitaminBottle",
+            "pos": [
+                13268.3203125,
+                69.8956298828125,
+                12079.1865234375
+            ],
+            "ypr": [
+                120.32151794433594,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "TetracyclineAntibiotics",
+            "pos": [
+                13268.2451171875,
+                69.85877227783203,
+                12078.9716796875
+            ],
+            "ypr": [
+                122.70388793945313,
+                89.29611206054688,
+                179.99989318847657
+            ],
+            "scale": 0.9999966621398926,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PainkillerTablets",
+            "pos": [
+                13266.0849609375,
+                70.04953002929688,
+                12073.4814453125
+            ],
+            "ypr": [
+                -157.08160400390626,
+                89.78328704833985,
+                179.99990844726563
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CharcoalTablets",
+            "pos": [
+                13265.599609375,
+                70.03157043457031,
+                12073.5
+            ],
+            "ypr": [
+                168.5407257080078,
+                89.7577133178711,
+                179.99989318847657
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "LandMineTrap",
+            "pos": [
+                13317.833984375,
+                80.02461242675781,
+                12127.6181640625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "LandMineTrap",
+            "pos": [
+                13317.8076171875,
+                80.02461242675781,
+                12127.8056640625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "LandMineTrap",
+            "pos": [
+                13317.6435546875,
+                80.02461242675781,
+                12127.5888671875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "LandMineTrap",
+            "pos": [
+                13317.6171875,
+                80.02461242675781,
+                12127.7763671875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Grenade_ChemGas",
+            "pos": [
+                13317.7021484375,
+                80.00983428955078,
+                12131.484375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Grenade_ChemGas",
+            "pos": [
+                13317.5322265625,
+                80.00983428955078,
+                12131.484375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AliceBag_Black",
+            "pos": [
+                13319.93359375,
+                80.84759521484375,
+                12131.80859375
+            ],
+            "ypr": [
+                -6.303866386413574,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999955892562866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "FAL",
+            "pos": [
+                13318.5673828125,
+                79.2454833984375,
+                12131.84375
+            ],
+            "ypr": [
+                34.3775749206543,
+                0.0,
+                69.99999237060547
+            ],
+            "scale": 0.9999978542327881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Fal_OeBttstck",
+            "pos": [
+                13318.1064453125,
+                79.99237823486328,
+                12131.6376953125
+            ],
+            "ypr": [
+                -116.97437286376953,
+                89.65057373046875,
+                179.99989318847657
+            ],
+            "scale": 0.9999980926513672,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_FAL_20Rnd",
+            "pos": [
+                13318.1474609375,
+                79.9760513305664,
+                12131.41015625
+            ],
+            "ypr": [
+                151.3520050048828,
+                89.781494140625,
+                179.99989318847657
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_FAL_20Rnd",
+            "pos": [
+                13318.3408203125,
+                79.98999786376953,
+                12131.564453125
+            ],
+            "ypr": [
+                151.3520050048828,
+                89.76013946533203,
+                179.99989318847657
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ACOGOptic_6x",
+            "pos": [
+                13324.0048828125,
+                80.18506622314453,
+                12130.78125
+            ],
+            "ypr": [
+                -3.2927322387695314,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.999993085861206,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "ACOGOptic",
+            "pos": [
+                13323.953125,
+                80.18743133544922,
+                12131.1396484375
+            ],
+            "ypr": [
+                171.8877716064453,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999953508377075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StarlightOptic",
+            "pos": [
+                13324.0068359375,
+                79.7807388305664,
+                12131.158203125
+            ],
+            "ypr": [
+                -11.459196090698243,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "KazuarOptic",
+            "pos": [
+                13323.9326171875,
+                79.7810287475586,
+                12130.685546875
+            ],
+            "ypr": [
+                174.27041625976563,
+                -89.48641204833985,
+                89.99998474121094
+            ],
+            "scale": 0.9999955296516419,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Headtorch_Grey",
+            "pos": [
+                13324.2978515625,
+                69.69187927246094,
+                12099.16796875
+            ],
+            "ypr": [
+                93.00906372070313,
+                88.63426971435547,
+                179.99989318847657
+            ],
+            "scale": 0.9999938011169434,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Headtorch_Grey",
+            "pos": [
+                13324.119140625,
+                69.69187927246094,
+                12099.1328125
+            ],
+            "ypr": [
+                93.00906372070313,
+                88.61915588378906,
+                179.99989318847657
+            ],
+            "scale": 0.999993622303009,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Roadflare",
+            "pos": [
+                13323.7275390625,
+                69.71224975585938,
+                12099.333984375
+            ],
+            "ypr": [
+                179.99989318847657,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13329.50390625,
+                69.91929626464844,
+                12135.44921875
+            ],
+            "ypr": [
+                85.94232940673828,
+                0.0,
+                0.0
+            ],
+            "scale": 5.999991416931152,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13304.244140625,
+                69.91929626464844,
+                12164.3974609375
+            ],
+            "ypr": [
+                -1.8620949983596802,
+                0.0,
+                0.0
+            ],
+            "scale": 5.999969482421875,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13274.4169921875,
+                69.91929626464844,
+                12137.0341796875
+            ],
+            "ypr": [
+                -95.68647003173828,
+                0.0,
+                0.0
+            ],
+            "scale": 5.999953746795654,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13251.1025390625,
+                69.91929626464844,
+                12079.2314453125
+            ],
+            "ypr": [
+                -92.96625518798828,
+                0.0,
+                0.0
+            ],
+            "scale": 5.999930381774902,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13276.3037109375,
+                69.91929626464844,
+                12050.7431640625
+            ],
+            "ypr": [
+                176.36705017089845,
+                0.0,
+                0.0
+            ],
+            "scale": 5.999910354614258,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13306.55859375,
+                69.91929626464844,
+                12052.111328125
+            ],
+            "ypr": [
+                176.36705017089845,
+                0.0,
+                0.0
+            ],
+            "scale": 5.9999098777771,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13334.08984375,
+                79.78180694580078,
+                12068.4404296875
+            ],
+            "ypr": [
+                85.98347473144531,
+                0.0,
+                0.0
+            ],
+            "scale": 3.9999992847442629,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13264.3193359375,
+                79.88180541992188,
+                12107.8505859375
+            ],
+            "ypr": [
+                -5.690120697021484,
+                0.0,
+                0.0
+            ],
+            "scale": 3.999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Dam_Concrete_20_Floodgate",
+            "pos": [
+                13318.2666015625,
+                88.59553527832031,
+                12096.4111328125
+            ],
+            "ypr": [
+                86.98259735107422,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1999897956848145,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13280.82421875,
+                91.60588073730469,
+                12144.3447265625
+            ],
+            "ypr": [
+                -5.730787754058838,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999959468841553,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13289.58984375,
+                91.60588073730469,
+                12145.2412109375
+            ],
+            "ypr": [
+                -5.730787754058838,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999958276748657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13298.525390625,
+                91.60588073730469,
+                12146.15234375
+            ],
+            "ypr": [
+                -5.730787754058838,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999957084655762,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13303.1630859375,
+                91.60588073730469,
+                12150.7490234375
+            ],
+            "ypr": [
+                -94.39400482177735,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999904632568359,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc_10",
+            "pos": [
+                13302.873046875,
+                91.60588073730469,
+                12154.9326171875
+            ],
+            "ypr": [
+                -94.39400482177735,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999903440475464,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13310.88671875,
+                73.27780151367188,
+                12147.80078125
+            ],
+            "ypr": [
+                80.55790710449219,
+                0.0,
+                0.0
+            ],
+            "scale": 0.19999995827674867,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13310.3857421875,
+                72.09273529052735,
+                12146.205078125
+            ],
+            "ypr": [
+                172.1219940185547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.3000001907348633,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13310.2939453125,
+                76.19267272949219,
+                12146.5419921875
+            ],
+            "ypr": [
+                172.1219940185547,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.3000001907348633,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13312.9462890625,
+                82.13671875,
+                12147.9697265625
+            ],
+            "ypr": [
+                -7.864827632904053,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Underground_Panel_Lever",
+            "pos": [
+                13325.6484375,
+                70.284912109375,
+                12100.0556640625
+            ],
+            "ypr": [
+                176.61376953125,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999910593032837,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13303.1123046875,
+                90.84147644042969,
+                12157.9501953125
+            ],
+            "ypr": [
+                177.1417999267578,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "MK4Optic_Black",
+            "pos": [
+                13324.0087890625,
+                80.68594360351563,
+                12131.2568359375
+            ],
+            "ypr": [
+                153.22084045410157,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "MK4Optic_Tan",
+            "pos": [
+                13323.943359375,
+                80.68903350830078,
+                12130.927734375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "MK4Optic_Green",
+            "pos": [
+                13324.0029296875,
+                80.68647766113281,
+                12130.6669921875
+            ],
+            "ypr": [
+                20.147846221923829,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13307.6650390625,
+                76.19267272949219,
+                12146.1796875
+            ],
+            "ypr": [
+                172.1219940185547,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.3000001907348633,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCncH_5",
+            "pos": [
+                13305.0126953125,
+                76.19267272949219,
+                12145.806640625
+            ],
+            "ypr": [
+                172.1219940185547,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.3000001907348633,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_gym_ladder",
+            "pos": [
+                13303.6845703125,
+                76.44835662841797,
+                12147.529296875
+            ],
+            "ypr": [
+                166.9718475341797,
+                80.00164031982422,
+                179.99989318847657
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Furniture_scale",
+            "pos": [
+                13322.025390625,
+                80.51010131835938,
+                12128.24609375
+            ],
+            "ypr": [
+                -76.61688232421875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999954104423523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "TripwireTrap",
+            "pos": [
+                13316.927734375,
+                80.02394104003906,
+                12127.640625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M67Grenade",
+            "pos": [
+                13317.0693359375,
+                80.05231475830078,
+                12127.5087890625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M67Grenade",
+            "pos": [
+                13317.0830078125,
+                80.05231475830078,
+                12127.609375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M67Grenade",
+            "pos": [
+                13317.1591796875,
+                80.05231475830078,
+                12127.5576171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4A1",
+            "pos": [
+                13322.8798828125,
+                79.70034790039063,
+                12132.01171875
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4A1_Black",
+            "pos": [
+                13322.9052734375,
+                80.20004272460938,
+                12132.0009765625
+            ],
+            "ypr": [
+                -0.0001042740695993416,
+                -90.0,
+                -0.0001042740695993416
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_RISHndgrd_Green",
+            "pos": [
+                13322.693359375,
+                79.71212005615235,
+                12131.9326171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_MPHndgrd_Green",
+            "pos": [
+                13322.6708984375,
+                79.70880126953125,
+                12131.833984375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_CQBBttstck_Green",
+            "pos": [
+                13323.1962890625,
+                79.70265197753906,
+                12131.810546875
+            ],
+            "ypr": [
+                82.53500366210938,
+                -90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.9999973177909851,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_RISHndgrd_Black",
+            "pos": [
+                13322.693359375,
+                80.21302795410156,
+                12131.919921875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                90.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_MPBttstck_Black",
+            "pos": [
+                13323.2548828125,
+                80.2001953125,
+                12131.8115234375
+            ],
+            "ypr": [
+                71.71800994873047,
+                -90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_MPHndgrd_Black",
+            "pos": [
+                13322.654296875,
+                80.20909118652344,
+                12131.8125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -90.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_CQBBttstck_Black",
+            "pos": [
+                13323.3447265625,
+                80.20072937011719,
+                12132.060546875
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M4_MPBttstck_Green",
+            "pos": [
+                13323.3466796875,
+                79.69943237304688,
+                12132.01171875
+            ],
+            "ypr": [
+                -0.0001042740695993416,
+                -90.0,
+                -0.0001042740695993416
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "BalaclavaMask_Chain",
+            "pos": [
+                13321.314453125,
+                80.02401733398438,
+                12128.541015625
+            ],
+            "ypr": [
+                -123.52213287353516,
+                -80.00189208984375,
+                179.99989318847657
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierVest_Black",
+            "pos": [
+                13322.607421875,
+                79.18071746826172,
+                12131.9560546875
+            ],
+            "ypr": [
+                -107.99996185302735,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierVest_Green",
+            "pos": [
+                13323.1396484375,
+                79.18071746826172,
+                12131.970703125
+            ],
+            "ypr": [
+                -71.9999771118164,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierVest_Camo",
+            "pos": [
+                13323.9453125,
+                79.17991638183594,
+                12131.2451171875
+            ],
+            "ypr": [
+                -44.99999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierVest_Winter",
+            "pos": [
+                13324.0390625,
+                79.17991638183594,
+                12130.69921875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierHolster_Black",
+            "pos": [
+                13322.640625,
+                79.33444213867188,
+                12131.962890625
+            ],
+            "ypr": [
+                -9.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierPouches_Black",
+            "pos": [
+                13322.67578125,
+                79.2953872680664,
+                12131.8974609375
+            ],
+            "ypr": [
+                -9.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierPouches_Green",
+            "pos": [
+                13323.099609375,
+                79.29667663574219,
+                12131.7919921875
+            ],
+            "ypr": [
+                -152.3892059326172,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierHolster_Green",
+            "pos": [
+                13323.2294921875,
+                79.2872085571289,
+                12131.9921875
+            ],
+            "ypr": [
+                -146.82876586914063,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999978542327881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierHolster_Camo",
+            "pos": [
+                13324.025390625,
+                79.28473663330078,
+                12131.2177734375
+            ],
+            "ypr": [
+                -116.99991607666016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierPouches_Camo",
+            "pos": [
+                13323.8203125,
+                79.29287719726563,
+                12131.0908203125
+            ],
+            "ypr": [
+                -125.99987030029297,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierPouches_Winter",
+            "pos": [
+                13323.845703125,
+                79.28961944580078,
+                12130.6708984375
+            ],
+            "ypr": [
+                -80.99992370605469,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "PlateCarrierHolster_Winter",
+            "pos": [
+                13324.0732421875,
+                79.28350830078125,
+                12130.5966796875
+            ],
+            "ypr": [
+                -71.9999771118164,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AliceBag_Camo",
+            "pos": [
+                13320.7177734375,
+                80.81688690185547,
+                12131.9755859375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_FAL_20Rnd",
+            "pos": [
+                13318.2373046875,
+                79.9760513305664,
+                12131.4931640625
+            ],
+            "ypr": [
+                151.3520050048828,
+                89.78419494628906,
+                179.99989318847657
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.53515625,
+                80.70503997802735,
+                12131.9775390625
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.6259765625,
+                80.70503997802735,
+                12131.9501953125
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.53515625,
+                80.70503997802735,
+                12132.240234375
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.6259765625,
+                80.70503997802735,
+                12132.212890625
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.734375,
+                80.70503997802735,
+                12131.9541015625
+            ],
+            "ypr": [
+                -0.0001042740695993416,
+                -90.0,
+                -0.0001042740695993416
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.734375,
+                80.70503997802735,
+                12132.216796875
+            ],
+            "ypr": [
+                -0.0001042740695993416,
+                -90.0,
+                -0.0001042740695993416
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.853515625,
+                80.70503997802735,
+                12131.9541015625
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_STANAG_60Rnd",
+            "pos": [
+                13322.853515625,
+                80.70503997802735,
+                12132.216796875
+            ],
+            "ypr": [
+                179.99989318847657,
+                -90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999992251396179,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_AKM_Drum_TEST",
+            "pos": [
+                13323.0712890625,
+                80.72785949707031,
+                12131.99609375
+            ],
+            "ypr": [
+                -82.94046783447266,
+                0.0,
+                104.9999771118164
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_AKM_Drum_TEST",
+            "pos": [
+                13323.291015625,
+                80.72785949707031,
+                12131.99609375
+            ],
+            "ypr": [
+                -82.94046783447266,
+                0.0,
+                104.9999771118164
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mich2001Helmet",
+            "pos": [
+                13295.80078125,
+                79.13678741455078,
+                12113.2197265625
+            ],
+            "ypr": [
+                -57.46377944946289,
+                0.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999925494194031,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13281.3017578125,
+                70.08280944824219,
+                12059.939453125
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AntiChemInjector",
+            "pos": [
+                13285.84375,
+                70.03711700439453,
+                12079.8740234375
+            ],
+            "ypr": [
+                -0.00010427406232338399,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "AntiChemInjector",
+            "pos": [
+                13285.9482421875,
+                70.03711700439453,
+                12079.8857421875
+            ],
+            "ypr": [
+                -0.0001042740695993416,
+                90.0,
+                -0.0001042740695993416
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M67Grenade",
+            "pos": [
+                13317.1669921875,
+                80.02394104003906,
+                12127.6435546875
+            ],
+            "ypr": [
+                -48.53264236450195,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999973177909851,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "M67Grenade",
+            "pos": [
+                13317.091796875,
+                80.05231475830078,
+                12127.70703125
+            ],
+            "ypr": [
+                -48.53264236450195,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999973177909851,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NVGHeadstrap",
+            "pos": [
+                13323.869140625,
+                81.10738372802735,
+                12131.2509765625
+            ],
+            "ypr": [
+                -99.00003814697266,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NVGHeadstrap",
+            "pos": [
+                13323.91796875,
+                81.10738372802735,
+                12130.59375
+            ],
+            "ypr": [
+                -77.09811401367188,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NVGoggles",
+            "pos": [
+                13323.8173828125,
+                81.20018768310547,
+                12130.8388671875
+            ],
+            "ypr": [
+                81.0,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "NVGoggles",
+            "pos": [
+                13323.794921875,
+                81.20018768310547,
+                12131.0126953125
+            ],
+            "ypr": [
+                81.0,
+                90.0,
+                -0.00010427406232338399
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13316.517578125,
+                80.66523742675781,
+                12127.4658203125
+            ],
+            "ypr": [
+                -148.04466247558595,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999980926513672,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13316.517578125,
+                80.66523742675781,
+                12127.4658203125
+            ],
+            "ypr": [
+                -148.04466247558595,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999980926513672,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13316.375,
+                80.66523742675781,
+                12127.716796875
+            ],
+            "ypr": [
+                -148.04466247558595,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999979138374329,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "WeaponCleaningKit",
+            "pos": [
+                13316.216796875,
+                80.66523742675781,
+                12127.919921875
+            ],
+            "ypr": [
+                -148.04466247558595,
+                90.0,
+                179.99989318847657
+            ],
+            "scale": 0.9999977946281433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_20Rnd",
+            "pos": [
+                13292.5009765625,
+                69.86004638671875,
+                12104.3203125
+            ],
+            "ypr": [
+                -53.94890594482422,
+                89.05393981933594,
+                179.99989318847657
+            ],
+            "scale": 0.9999953508377075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_20Rnd",
+            "pos": [
+                13292.5009765625,
+                69.86004638671875,
+                12104.3203125
+            ],
+            "ypr": [
+                -53.94890594482422,
+                89.05393981933594,
+                179.99989318847657
+            ],
+            "scale": 0.9999953508377075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_10Rnd",
+            "pos": [
+                13292.3984375,
+                69.8446273803711,
+                12104.1123046875
+            ],
+            "ypr": [
+                99.78556823730469,
+                -89.64556884765625,
+                179.99989318847657
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Mag_M14_10Rnd",
+            "pos": [
+                13292.3984375,
+                69.8446273803711,
+                12104.1123046875
+            ],
+            "ypr": [
+                99.78556823730469,
+                -89.64556884765625,
+                179.99989318847657
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}

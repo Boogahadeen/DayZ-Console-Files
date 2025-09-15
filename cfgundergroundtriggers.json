@@ -1,0 +1,161 @@
+{
+    "Triggers":
+	[
+		{
+            "_comments1": "Bunker Black Lake Main",
+            "_comments2": "coords",
+            "Position": [ 13298, 78.976, 12095 ],
+            "Orientation": [ -2, 0, 0 ],
+            "Size": [ 60, 100, 60 ],
+            "EyeAccommodation": 0,
+            "Breadcrumbs": [],
+			"InterpolationSpeed": 3 
+        },
+        {
+            "_comments1": "Bunker Black Lake North",
+            "_comments2": "coords",
+            "Position": [ 13305, 78.976, 12125 ],
+            "Orientation": [ -2, 0, 0 ],
+            "Size": [ 50, 50, 50 ],
+            "EyeAccommodation": 0,
+            "Breadcrumbs": [],
+			"InterpolationSpeed": 3
+        },
+        {
+            "_comments1": "Bunker Black Lake South",
+            "_comments2": "coords",
+            "Position": [ 13281, 78.976, 12077 ],
+            "Orientation": [ -2, 0, 0 ],
+            "Size": [ 50, 50, 50 ],
+            "EyeAccommodation": 0,
+            "Breadcrumbs": [],
+			"InterpolationSpeed": 3
+        },
+		{
+			"_comments1": "Kamarovo_PD",
+			"Position": [3573.09, 9.40981, 2431.52],
+			"Orientation": [ 70, 0, 0 ],
+			"Size": [ 10, 10, 12 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 
+			"_comments1": "Berenzino_PD",
+			"Position": [12925.4, 9.23304, 10181],
+			"Orientation": [ 22.1285, 0, 0 ],
+			"Size": [ 10, 10, 12 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 		
+     		"_comments1": "Grishino_PD",	
+			"Position": [6006.77, 270.191, 10351.2],
+			"Orientation": [ 35.9084, 0, 0 ],
+			"Size": [ 10, 10, 12 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{      	
+    		"_comments1": "Hobar_PD",	
+			"Position": [3422.88, 195.988, 13017.4],
+			"Orientation": [ -46.4906, 0, 0 ],
+			"Size": [ 10, 10, 12 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	     
+    		"_comments1": "HobinCobop_PD",
+			"Position": [7172.53, 296.365, 7669.81],
+			"Orientation": [ -75.4256, 0, 0 ],
+			"Size": [ 10, 10, 12 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Gorka_PD",
+			"Position": [9532.57, 305.932, 8797.54],
+			"Orientation": [ -79.6306, 0, 0 ],
+			"Size": [ 10, 10, 12 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Dolina_PD",
+			"Position": [11188.8, 79.4231, 6592.88],
+			"Orientation": [ 32.5089, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Kamyshovo_PD",
+			"Position": [12054.7, 8.99594, 3607.96],
+			"Orientation": [ 80.5752, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Novoselki_PD",
+			"Position": [6198.9, 29.00275, 2920.93],
+			"Orientation": [ 72.9654, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Novoselki_PD",
+			"Position": [6198.9, 29.00275, 2920.93],
+			"Orientation": [ 72.9654, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Vybor_PD",
+			"Position": [3723.7, 314.22280, 8925.08],
+			"Orientation": [ -64.3779, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Novaya_PD",
+			"Position": [3423.0, 195.97282, 13017.03],
+			"Orientation": [ 133.4511, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Krasno_PD",
+			"Position": [11066.7, 230.11305, 12489.51],
+			"Orientation": [ -60.1687, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		},
+		{ 	    
+     		"_comments1": "Ctapoe_PD",
+			"Position": [10154.9, 246.80122, 5529.79],
+			"Orientation": [ 73.9027, 0, 0 ],
+			"Size": [ 10, 10, 14 ],
+			"EyeAccommodation": 0.0,
+			"Breadcrumbs": [],
+			"InterpolationSpeed": 3
+		}
+	]
+}

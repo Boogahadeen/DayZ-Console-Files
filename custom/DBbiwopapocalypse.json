@@ -1,0 +1,5268 @@
+{
+"Objects": [
+{
+"name": "StaticObj_Misc_Pallets3",
+"pos": [
+6553.91552734375,
+321.59344482421877,
+6045.84765625
+],
+"ypr": [
+-3.1673943996429445,
+0.0,
+-0.0
+],
+"scale": 0.9994203448295593,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallets3",
+"pos": [
+6553.015625,
+321.92169189453127,
+6047.240234375
+],
+"ypr": [
+-4.198852062225342,
+0.0,
+-0.0
+],
+"scale": 0.9994462132453919,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallets1",
+"pos": [
+6551.6796875,
+321.7052001953125,
+6047.2236328125
+],
+"ypr": [
+-104.7540283203125,
+0.0,
+-0.0
+],
+"scale": 0.999417781829834,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile8",
+"pos": [
+6552.97705078125,
+321.87847900390627,
+6048.271484375
+],
+"ypr": [
+-17.18162727355957,
+0.0,
+-0.0
+],
+"scale": 0.9996134638786316,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile7",
+"pos": [
+6555.7236328125,
+321.95367431640627,
+6046.76513671875
+],
+"ypr": [
+-149.16839599609376,
+0.0,
+-0.0
+],
+"scale": 0.9992381930351257,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallets3",
+"pos": [
+6556.25927734375,
+321.31182861328127,
+6044.96337890625
+],
+"ypr": [
+116.68994903564453,
+0.0,
+-0.0
+],
+"scale": 0.9996679425239563,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6589.12255859375,
+322.0377197265625,
+6005.46044921875
+],
+"ypr": [
+-131.40301513671876,
+0.0,
+-0.0
+],
+"scale": 0.9995368123054504,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6591.74951171875,
+322.02423095703127,
+6002.533203125
+],
+"ypr": [
+-131.40301513671876,
+0.0,
+-0.0
+],
+"scale": 0.9995215535163879,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6594.34619140625,
+322.0074157714844,
+5999.59619140625
+],
+"ypr": [
+-131.40301513671876,
+0.0,
+-0.0
+],
+"scale": 0.9995215535163879,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wall_Gate_FenG_Big_L",
+"pos": [
+6587.0302734375,
+322.3205261230469,
+6007.84619140625
+],
+"ypr": [
+-131.4374542236328,
+0.0,
+-0.0
+],
+"scale": 0.9995246529579163,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Shed_Open_SideRoof",
+"pos": [
+6587.72119140625,
+322.6412353515625,
+6001.47021484375
+],
+"ypr": [
+138.34136962890626,
+0.0,
+-0.0
+],
+"scale": 0.999521791934967,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wall_Gate_FenR_Big_L",
+"pos": [
+6579.65478515625,
+322.34619140625,
+6008.35400390625
+],
+"ypr": [
+-43.991554260253909,
+0.0,
+-0.0
+],
+"scale": 0.9995236396789551,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6581.9111328125,
+322.0135192871094,
+6010.533203125
+],
+"ypr": [
+135.519287109375,
+0.0,
+-0.0
+],
+"scale": 0.9995245933532715,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6594.14697265625,
+321.9335021972656,
+5996.8115234375
+],
+"ypr": [
+-40.63182830810547,
+0.0,
+-0.0
+],
+"scale": 0.999519407749176,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Garage_Small",
+"pos": [
+6574.7197265625,
+322.840576171875,
+6016.5986328125
+],
+"ypr": [
+-133.1110076904297,
+0.0,
+-0.0
+],
+"scale": 0.9995217323303223,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6584.90869140625,
+322.0196533203125,
+6010.1494140625
+],
+"ypr": [
+-131.40301513671876,
+0.0,
+-0.0
+],
+"scale": 0.9995203018188477,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6582.19775390625,
+321.9984436035156,
+6012.97802734375
+],
+"ypr": [
+-135.55792236328126,
+0.0,
+-0.0
+],
+"scale": 0.9997179508209229,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6579.3623046875,
+321.9675598144531,
+6015.74267578125
+],
+"ypr": [
+-135.55787658691407,
+0.0,
+-0.0
+],
+"scale": 0.999518632888794,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_House_1W12",
+"pos": [
+6512.044921875,
+324.544921875,
+6141.25
+],
+"ypr": [
+-43.8565673828125,
+0.0,
+-0.0
+],
+"scale": 0.9997285008430481,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W3",
+"pos": [
+6516.9755859375,
+322.84161376953127,
+6128.5078125
+],
+"ypr": [
+136.9011688232422,
+0.0,
+-0.0
+],
+"scale": 0.9996959567070007,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6521.29541015625,
+322.11053466796877,
+6129.87548828125
+],
+"ypr": [
+-40.03986740112305,
+0.0,
+-0.0
+],
+"scale": 0.9997217059135437,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6524.3427734375,
+322.1103820800781,
+6132.41455078125
+],
+"ypr": [
+-39.24474334716797,
+0.0,
+-0.0
+],
+"scale": 0.9997032284736633,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6527.421875,
+322.1103820800781,
+6134.93115234375
+],
+"ypr": [
+-39.395851135253909,
+0.0,
+-0.0
+],
+"scale": 0.9997251033782959,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6530.4873046875,
+322.0249328613281,
+6137.47021484375
+],
+"ypr": [
+-38.78150177001953,
+0.0,
+-0.0
+],
+"scale": 0.9997262954711914,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6530.7509765625,
+322.04473876953127,
+6140.05078125
+],
+"ypr": [
+-132.44580078125,
+0.0,
+-0.0
+],
+"scale": 0.9997305870056152,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W5",
+"pos": [
+6511.64453125,
+323.5868225097656,
+6156.89208984375
+],
+"ypr": [
+-43.03680419921875,
+0.0,
+-0.0
+],
+"scale": 0.9997251629829407,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Misc_Polytunnel",
+"pos": [
+6502.13818359375,
+323.28973388671877,
+6146.984375
+],
+"ypr": [
+135.63253784179688,
+0.0,
+-0.0
+],
+"scale": 0.999808132648468,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wall_Gate_FenR",
+"pos": [
+6504.45068359375,
+322.5986328125,
+6138.58642578125
+],
+"ypr": [
+47.84672164916992,
+0.0,
+-0.0
+],
+"scale": 0.999659538269043,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6502.44921875,
+322.4356384277344,
+6140.6728515625
+],
+"ypr": [
+47.16767120361328,
+0.0,
+-0.0
+],
+"scale": 0.9996975064277649,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6499.71875,
+322.4179992675781,
+6143.587890625
+],
+"ypr": [
+47.16767120361328,
+0.0,
+-0.0
+],
+"scale": 0.999722957611084,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6506.3251953125,
+322.41766357421877,
+6136.43701171875
+],
+"ypr": [
+46.39535903930664,
+0.0,
+-0.0
+],
+"scale": 0.9997236132621765,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6508.998046875,
+322.421875,
+6133.6640625
+],
+"ypr": [
+45.71410369873047,
+0.0,
+-0.0
+],
+"scale": 0.9996835589408875,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_End",
+"pos": [
+6514.8916015625,
+322.5004577636719,
+6127.376953125
+],
+"ypr": [
+46.197513580322269,
+0.0,
+-0.0
+],
+"scale": 0.9996978640556336,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wall_Gate_FenR_Big",
+"pos": [
+6511.95556640625,
+322.6868591308594,
+6130.48583984375
+],
+"ypr": [
+47.0706787109375,
+0.0,
+-0.0
+],
+"scale": 0.9996774792671204,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W6",
+"pos": [
+6510.56201171875,
+323.41033935546877,
+6113.8017578125
+],
+"ypr": [
+-117.5838851928711,
+0.0,
+-0.0
+],
+"scale": 0.9997782707214356,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Slum_House1",
+"pos": [
+6511.16064453125,
+323.0098571777344,
+6104.46875
+],
+"ypr": [
+68.1937026977539,
+0.0,
+-0.0
+],
+"scale": 0.9996042251586914,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_hb02_aban1_black",
+"pos": [
+6576.14599609375,
+322.1493835449219,
+6046.48974609375
+],
+"ypr": [
+57.51077651977539,
+0.0,
+-0.0
+],
+"scale": 0.9997606873512268,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6520.8603515625,
+321.9139404296875,
+6100.5498046875
+],
+"ypr": [
+-110.86946105957031,
+0.0,
+-0.0
+],
+"scale": 0.9996289610862732,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Barricade1_4",
+"pos": [
+6577.82470703125,
+321.5710144042969,
+6032.47802734375
+],
+"ypr": [
+-128.1641845703125,
+0.0,
+-0.0
+],
+"scale": 0.9997591376304627,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wall_Gate_FenR",
+"pos": [
+6601.966796875,
+322.43255615234377,
+6051.9892578125
+],
+"ypr": [
+80.4856185913086,
+0.0,
+-0.0
+],
+"scale": 0.8946409225463867,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6601.55810546875,
+322.0087890625,
+6054.72509765625
+],
+"ypr": [
+83.20606994628906,
+0.0,
+-0.0
+],
+"scale": 0.9996441006660461,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6601.09326171875,
+321.9982604980469,
+6058.65966796875
+],
+"ypr": [
+83.20600128173828,
+0.0,
+-0.0
+],
+"scale": 0.9996452331542969,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wall_Gate_FenR_Big",
+"pos": [
+6600.66455078125,
+322.40179443359377,
+6062.5263671875
+],
+"ypr": [
+83.20600128173828,
+0.0,
+-0.0
+],
+"scale": 0.794644296169281,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6600.287109375,
+321.9021911621094,
+6066.36376953125
+],
+"ypr": [
+83.20611572265625,
+0.0,
+-0.0
+],
+"scale": 0.9996806979179382,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile3",
+"pos": [
+6599.15869140625,
+322.2364501953125,
+6065.00244140625
+],
+"ypr": [
+108.0860595703125,
+0.0,
+-0.0
+],
+"scale": 0.9996544718742371,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile4",
+"pos": [
+6598.73095703125,
+322.0523681640625,
+6067.1767578125
+],
+"ypr": [
+96.280517578125,
+0.0,
+-0.0
+],
+"scale": 0.9996967911720276,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_racks_crushed",
+"pos": [
+6598.03955078125,
+322.1080627441406,
+6079.13232421875
+],
+"ypr": [
+164.88888549804688,
+0.0,
+-0.0
+],
+"scale": 0.9996984601020813,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_classroom_case_b_crushed",
+"pos": [
+6592.88818359375,
+321.9678955078125,
+6039.6083984375
+],
+"ypr": [
+137.9439239501953,
+0.0,
+-0.0
+],
+"scale": 0.9996955990791321,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Bin",
+"pos": [
+6592.40771484375,
+322.2615966796875,
+6041.0078125
+],
+"ypr": [
+110.74211883544922,
+-1.3677831888198853,
+65.01261901855469
+],
+"scale": 0.9994342923164368,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_classroom_case_a_broken",
+"pos": [
+6597.91552734375,
+321.8938293457031,
+6076.3671875
+],
+"ypr": [
+17.696889877319337,
+-54.934974670410159,
+-4.475681304931641
+],
+"scale": 0.999575674533844,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_chair",
+"pos": [
+6597.408203125,
+322.2050476074219,
+6077.01220703125
+],
+"ypr": [
+-124.71988677978516,
+-68.90242767333985,
+-63.51131820678711
+],
+"scale": 0.9995241165161133,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile8",
+"pos": [
+6597.89599609375,
+322.4848327636719,
+6077.64697265625
+],
+"ypr": [
+-0.9277939796447754,
+0.0,
+-0.0
+],
+"scale": 0.9995424151420593,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_racks_crushed",
+"pos": [
+6597.2421875,
+322.0687561035156,
+6076.814453125
+],
+"ypr": [
+-162.54547119140626,
+0.0,
+-0.0
+],
+"scale": 0.9996671676635742,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_washing_machine",
+"pos": [
+6572.25048828125,
+321.43408203125,
+6026.32958984375
+],
+"ypr": [
+-169.45150756835938,
+-74.09070587158203,
+-11.366695404052735
+],
+"scale": 0.9995711445808411,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_chair_crushed",
+"pos": [
+6573.21240234375,
+321.5411071777344,
+6025.62109375
+],
+"ypr": [
+30.244964599609376,
+0.0,
+-0.0
+],
+"scale": 0.9995310306549072,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_metalcrate",
+"pos": [
+6572.3955078125,
+321.3492126464844,
+6026.74951171875
+],
+"ypr": [
+91.01870727539063,
+0.0,
+-0.0
+],
+"scale": 0.9995365142822266,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_chair_leisure_crushed",
+"pos": [
+6571.87744140625,
+321.5025939941406,
+6026.81005859375
+],
+"ypr": [
+-118.51078033447266,
+-46.365013122558597,
+40.3352165222168
+],
+"scale": 0.999676525592804,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_wheel_cart_DZ",
+"pos": [
+6573.677734375,
+321.299072265625,
+6024.2666015625
+],
+"ypr": [
+-6.787825107574463,
+0.0,
+-0.0
+],
+"scale": 0.999518871307373,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile8",
+"pos": [
+6571.91357421875,
+321.7296447753906,
+6025.14453125
+],
+"ypr": [
+-129.9624481201172,
+0.0,
+-179.99998474121095
+],
+"scale": 0.9995076060295105,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6599.802734375,
+321.9712829589844,
+6070.3232421875
+],
+"ypr": [
+82.72096252441406,
+0.0,
+-0.0
+],
+"scale": 0.9996464848518372,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6599.50341796875,
+321.88287353515627,
+6074.23876953125
+],
+"ypr": [
+82.72096252441406,
+0.0,
+-0.0
+],
+"scale": 0.9996239542961121,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6598.9912109375,
+321.92669677734377,
+6078.1748046875
+],
+"ypr": [
+82.72095489501953,
+0.0,
+-0.0
+],
+"scale": 0.9996592402458191,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6598.50341796875,
+321.94989013671877,
+6082.06201171875
+],
+"ypr": [
+82.72096252441406,
+0.0,
+-0.0
+],
+"scale": 0.9996632933616638,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Misc_Polytunnel",
+"pos": [
+6567.837890625,
+322.685791015625,
+6051.34765625
+],
+"ypr": [
+136.1796112060547,
+0.0,
+-0.0
+],
+"scale": 0.9997619986534119,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6598.03759765625,
+321.9034423828125,
+6085.9501953125
+],
+"ypr": [
+82.72096252441406,
+0.0,
+-0.0
+],
+"scale": 0.9996311068534851,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Misc_Polytunnel",
+"pos": [
+6426.23828125,
+323.2390441894531,
+6175.65234375
+],
+"ypr": [
+-151.00021362304688,
+0.0,
+-0.0
+],
+"scale": 0.9995034337043762,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_Slum_House3",
+"pos": [
+6492.58251953125,
+322.9000549316406,
+6162.03759765625
+],
+"ypr": [
+-53.06336212158203,
+0.0,
+-0.0
+],
+"scale": 0.9996469616889954,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Misc_Toilet_Dry",
+"pos": [
+6422.39453125,
+323.4635925292969,
+6174.13427734375
+],
+"ypr": [
+-61.03920364379883,
+0.0,
+-0.0
+],
+"scale": 0.9994738698005676,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6420.44775390625,
+321.8855285644531,
+6173.92138671875
+],
+"ypr": [
+118.40760803222656,
+0.0,
+-0.0
+],
+"scale": 0.9994953274726868,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6422.2705078125,
+321.8466491699219,
+6177.23291015625
+],
+"ypr": [
+118.40760803222656,
+0.0,
+-0.0
+],
+"scale": 0.9994680285453796,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_sed01_aban2_black",
+"pos": [
+6440.2490234375,
+322.6754150390625,
+6173.876953125
+],
+"ypr": [
+123.04559326171875,
+0.0,
+-0.0
+],
+"scale": 0.9994521141052246,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6444.5625,
+321.864013671875,
+6170.57666015625
+],
+"ypr": [
+-155.70169067382813,
+0.0,
+-0.0
+],
+"scale": 0.9995453357696533,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6448.11474609375,
+321.83465576171877,
+6168.9638671875
+],
+"ypr": [
+-157.7628936767578,
+0.0,
+-0.0
+],
+"scale": 0.9994413256645203,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Power_Pole_Wood6_H",
+"pos": [
+6442.625,
+326.22216796875,
+6171.87255859375
+],
+"ypr": [
+113.20179748535156,
+0.0,
+-0.0
+],
+"scale": 0.9994955062866211,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W2",
+"pos": [
+6445.33203125,
+321.98687744140627,
+6167.5712890625
+],
+"ypr": [
+-64.29578399658203,
+0.0,
+-0.0
+],
+"scale": 0.9994935989379883,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W4",
+"pos": [
+6443.90673828125,
+322.6982116699219,
+6160.517578125
+],
+"ypr": [
+24.12232208251953,
+0.0,
+-0.0
+],
+"scale": 0.9994595646858215,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6447.74609375,
+322.1513671875,
+6163.02880859375
+],
+"ypr": [
+113.78211212158203,
+0.0,
+-0.0
+],
+"scale": 0.9994821548461914,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W3",
+"pos": [
+6605.75146484375,
+323.3391418457031,
+6056.861328125
+],
+"ypr": [
+174.990234375,
+0.0,
+-0.0
+],
+"scale": 0.9995999932289124,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Shed_Open_SideRoof",
+"pos": [
+6565.84912109375,
+322.90802001953127,
+6126.044921875
+],
+"ypr": [
+-15.07612419128418,
+0.0,
+-0.0
+],
+"scale": 0.9995005130767822,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile3",
+"pos": [
+6563.42626953125,
+322.3697204589844,
+6128.74853515625
+],
+"ypr": [
+73.35116577148438,
+0.0,
+-0.0
+],
+"scale": 0.9994897246360779,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_Workbench",
+"pos": [
+6566.3701171875,
+321.9866027832031,
+6121.96337890625
+],
+"ypr": [
+164.77154541015626,
+0.0,
+-0.0
+],
+"scale": 0.9994969367980957,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_ToolTrolley_02_F",
+"pos": [
+6565.20068359375,
+322.4311218261719,
+6124.859375
+],
+"ypr": [
+-62.48529052734375,
+0.0,
+-0.0
+],
+"scale": 0.999466598033905,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_canister_DZ",
+"pos": [
+6566.42529296875,
+322.9341735839844,
+6121.83984375
+],
+"ypr": [
+-43.25218963623047,
+0.0,
+-0.0
+],
+"scale": 0.5999975204467773,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_Metal_cutting_saw",
+"pos": [
+6566.6240234375,
+323.08233642578127,
+6120.8486328125
+],
+"ypr": [
+-16.33243751525879,
+0.0,
+-0.0
+],
+"scale": 0.9994645118713379,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_bag_DZ",
+"pos": [
+6567.01513671875,
+322.4103088378906,
+6118.83251953125
+],
+"ypr": [
+-15.565751075744629,
+-3.1776371002197267,
+12.39866828918457
+],
+"scale": 0.9994977116584778,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6567.291015625,
+322.3851013183594,
+6120.54150390625
+],
+"ypr": [
+-106.22440338134766,
+0.0,
+-0.0
+],
+"scale": 0.9994900822639465,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6566.24609375,
+322.3955078125,
+6124.30078125
+],
+"ypr": [
+-106.22440338134766,
+0.0,
+-0.0
+],
+"scale": 0.9994900822639465,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6565.2138671875,
+322.3890075683594,
+6128.08935546875
+],
+"ypr": [
+-106.36518096923828,
+0.0,
+-0.0
+],
+"scale": 0.999492883682251,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6564.19580078125,
+322.4002685546875,
+6131.81982421875
+],
+"ypr": [
+-103.95674133300781,
+0.0,
+-0.0
+],
+"scale": 0.9995536804199219,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Slum_Roof6",
+"pos": [
+6605.20166015625,
+323.5382995605469,
+6077.0498046875
+],
+"ypr": [
+-27.106769561767579,
+0.0,
+-0.0
+],
+"scale": 0.9995681643486023,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Misc_Table_Large_Spawn",
+"pos": [
+6604.11328125,
+322.74066162109377,
+6077.0458984375
+],
+"ypr": [
+1.1321450471878052,
+0.0,
+-0.0
+],
+"scale": 0.9995958209037781,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Chair_Plastic",
+"pos": [
+6605.349609375,
+323.10498046875,
+6076.9716796875
+],
+"ypr": [
+172.6074676513672,
+0.0,
+-0.0
+],
+"scale": 0.999653160572052,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Chair_Plastic",
+"pos": [
+6603.0576171875,
+322.95654296875,
+6077.81494140625
+],
+"ypr": [
+78.20858764648438,
+0.0,
+-0.0
+],
+"scale": 0.9995927810668945,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallets3",
+"pos": [
+6554.8779296875,
+321.9361877441406,
+6045.572265625
+],
+"ypr": [
+124.08697509765625,
+0.0,
+-0.0
+],
+"scale": 0.9998128414154053,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6591.19677734375,
+321.9335021972656,
+5994.21630859375
+],
+"ypr": [
+-40.63182830810547,
+0.0,
+-0.0
+],
+"scale": 0.9995193481445313,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6519.43505859375,
+321.9139099121094,
+6104.21240234375
+],
+"ypr": [
+-110.86944580078125,
+0.0,
+-0.0
+],
+"scale": 0.9996572136878967,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6516.625,
+321.9161071777344,
+6111.2880859375
+],
+"ypr": [
+-114.60387420654297,
+0.0,
+-0.0
+],
+"scale": 0.9996395707130432,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6528.08056640625,
+322.04473876953127,
+6142.994140625
+],
+"ypr": [
+-132.44578552246095,
+0.0,
+-0.0
+],
+"scale": 0.9997305870056152,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6525.45556640625,
+322.04473876953127,
+6145.8291015625
+],
+"ypr": [
+-132.44578552246095,
+0.0,
+-0.0
+],
+"scale": 0.9997305870056152,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6522.78515625,
+322.04473876953127,
+6148.7724609375
+],
+"ypr": [
+-132.44578552246095,
+0.0,
+-0.0
+],
+"scale": 0.9997304081916809,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6520.146484375,
+322.04473876953127,
+6151.64697265625
+],
+"ypr": [
+-132.44578552246095,
+0.0,
+-0.0
+],
+"scale": 0.9997305870056152,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6517.47607421875,
+322.04473876953127,
+6154.59033203125
+],
+"ypr": [
+-132.44577026367188,
+0.0,
+-0.0
+],
+"scale": 0.9997304081916809,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6514.85107421875,
+322.04473876953127,
+6157.42529296875
+],
+"ypr": [
+-132.44577026367188,
+0.0,
+-0.0
+],
+"scale": 0.9997304081916809,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6512.1806640625,
+322.04473876953127,
+6160.36865234375
+],
+"ypr": [
+-132.44577026367188,
+0.0,
+-0.0
+],
+"scale": 0.9997303485870361,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6509.45703125,
+322.04473876953127,
+6160.4462890625
+],
+"ypr": [
+137.8026580810547,
+0.0,
+-0.0
+],
+"scale": 0.9997332692146301,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6506.49853515625,
+322.04473876953127,
+6157.76123046875
+],
+"ypr": [
+137.8026580810547,
+0.0,
+-0.0
+],
+"scale": 0.9997332096099854,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6503.5712890625,
+322.04473876953127,
+6155.0498046875
+],
+"ypr": [
+137.0880126953125,
+0.0,
+-0.0
+],
+"scale": 0.9997333884239197,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6500.66650390625,
+322.04473876953127,
+6152.3203125
+],
+"ypr": [
+137.08799743652345,
+0.0,
+-0.0
+],
+"scale": 0.9997332096099854,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6497.7607421875,
+322.04473876953127,
+6149.57421875
+],
+"ypr": [
+137.08799743652345,
+0.0,
+-0.0
+],
+"scale": 0.9997331500053406,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Red_4_2",
+"pos": [
+6497.009765625,
+322.4234313964844,
+6146.4599609375
+],
+"ypr": [
+47.16767120361328,
+0.0,
+-0.0
+],
+"scale": 0.9996984004974365,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_bag_DZ",
+"pos": [
+6567.21923828125,
+322.4103088378906,
+6119.28466796875
+],
+"ypr": [
+80.58135223388672,
+0.0,
+-0.0
+],
+"scale": 0.9994981288909912,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_canister_DZ",
+"pos": [
+6566.341796875,
+322.882080078125,
+6122.35693359375
+],
+"ypr": [
+76.73170471191406,
+64.57268524169922,
+61.33050537109375
+],
+"scale": 0.9049990773200989,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6437.65771484375,
+321.864013671875,
+6174.06494140625
+],
+"ypr": [
+-145.9494171142578,
+-0.4743022322654724,
+0.7021210193634033
+],
+"scale": 0.9995447993278503,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6441.04443359375,
+321.83465576171877,
+6172.15771484375
+],
+"ypr": [
+-156.2961883544922,
+0.0,
+-0.0
+],
+"scale": 0.9994416236877441,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6429.8037109375,
+321.864013671875,
+6178.90087890625
+],
+"ypr": [
+-145.46322631835938,
+0.0,
+-0.0
+],
+"scale": 0.9995442032814026,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6433.0517578125,
+321.83465576171877,
+6176.806640625
+],
+"ypr": [
+-151.223388671875,
+0.0,
+-0.0
+],
+"scale": 0.9994408488273621,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6419.50927734375,
+321.211181640625,
+6168.24560546875
+],
+"ypr": [
+31.418943405151368,
+0.0,
+-0.0
+],
+"scale": 0.9994755387306213,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6418.833984375,
+321.75360107421877,
+6170.93408203125
+],
+"ypr": [
+118.40800476074219,
+0.0,
+6.19999885559082
+],
+"scale": 0.9944698810577393,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6449.23876953125,
+322.1841735839844,
+6166.45458984375
+],
+"ypr": [
+112.6332015991211,
+0.0,
+-0.0
+],
+"scale": 0.9994823336601257,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6424.0615234375,
+321.8466491699219,
+6180.501953125
+],
+"ypr": [
+118.40760803222656,
+0.0,
+-0.0
+],
+"scale": 0.9994576573371887,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Wood5_4",
+"pos": [
+6426.62109375,
+321.864013671875,
+6181.1181640625
+],
+"ypr": [
+-145.044677734375,
+0.0,
+-0.0
+],
+"scale": 0.9995432496070862,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6422.73095703125,
+321.211181640625,
+6166.23974609375
+],
+"ypr": [
+31.418869018554689,
+0.0,
+-0.0
+],
+"scale": 0.9994953274726868,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6425.91064453125,
+321.2198486328125,
+6164.22021484375
+],
+"ypr": [
+31.410737991333009,
+0.0,
+-0.0
+],
+"scale": 0.9994866847991943,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6429.13330078125,
+321.2198486328125,
+6162.21435546875
+],
+"ypr": [
+31.410703659057618,
+0.0,
+-0.0
+],
+"scale": 0.999495267868042,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6432.43017578125,
+321.25543212890627,
+6160.18896484375
+],
+"ypr": [
+31.41070556640625,
+0.0,
+-0.0
+],
+"scale": 0.9994872212409973,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6435.65283203125,
+321.25543212890627,
+6158.18310546875
+],
+"ypr": [
+31.41070556640625,
+0.0,
+-0.0
+],
+"scale": 0.9994952082633972,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6438.921875,
+321.32861328125,
+6156.197265625
+],
+"ypr": [
+31.410812377929689,
+0.0,
+-0.0
+],
+"scale": 0.9994568228721619,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4_2",
+"pos": [
+6442.14453125,
+321.32861328125,
+6154.19140625
+],
+"ypr": [
+31.41070556640625,
+0.0,
+-0.0
+],
+"scale": 0.9994950890541077,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6444.265625,
+321.4190979003906,
+6155.966796875
+],
+"ypr": [
+52.978511810302737,
+-84.17108917236328,
+-69.25463104248047
+],
+"scale": 0.9994795918464661,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_4",
+"pos": [
+6446.16943359375,
+322.0718688964844,
+6159.49658203125
+],
+"ypr": [
+116.03268432617188,
+0.0,
+-0.0
+],
+"scale": 0.9994747042655945,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6523.9375,
+321.9337463378906,
+6089.720703125
+],
+"ypr": [
+-85.57654571533203,
+0.0,
+-0.0
+],
+"scale": 0.9996120929718018,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6523.53466796875,
+321.93377685546877,
+6093.533203125
+],
+"ypr": [
+-107.39823913574219,
+0.0,
+-0.0
+],
+"scale": 0.9995915293693543,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6522.326171875,
+321.9359436035156,
+6097.04931640625
+],
+"ypr": [
+-111.13265228271485,
+0.0,
+-0.0
+],
+"scale": 0.9995970129966736,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_BlastCover2_Grass",
+"pos": [
+6606.765625,
+318.0940246582031,
+5983.75244140625
+],
+"ypr": [
+67.87916564941406,
+19.89999008178711,
+-0.0
+],
+"scale": 1.0000004768371583,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_BlastCover2_Grass",
+"pos": [
+6602.705078125,
+318.0940246582031,
+5987.234375
+],
+"ypr": [
+56.113304138183597,
+19.899995803833009,
+-0.0
+],
+"scale": 0.9999992251396179,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_BlastCover2_Grass",
+"pos": [
+6613.54296875,
+318.4685363769531,
+5969.31201171875
+],
+"ypr": [
+-99.34066009521485,
+16.117586135864259,
+0.7326205968856812
+],
+"scale": 0.9999997019767761,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_BlastCover2_Grass",
+"pos": [
+6616.76171875,
+318.6871032714844,
+5965.044921875
+],
+"ypr": [
+-110.85887145996094,
+16.333765029907228,
+1.5211896896362305
+],
+"scale": 0.9998915791511536,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wreck_Decal_Big_NoLC_DE",
+"pos": [
+6619.484375,
+324.8827819824219,
+5963.43310546875
+],
+"ypr": [
+76.47815704345703,
+0.0,
+90.0
+],
+"scale": 0.10999998450279236,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6601.46337890625,
+308.8477478027344,
+6001.3984375
+],
+"ypr": [
+-138.80929565429688,
+0.0,
+-0.0
+],
+"scale": 1.9999996423721314,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6586.02880859375,
+302.2013244628906,
+6021.4287109375
+],
+"ypr": [
+133.72459411621095,
+0.0,
+-0.0
+],
+"scale": 2.9999983310699465,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6591.9697265625,
+302.4570007324219,
+6028.08154296875
+],
+"ypr": [
+133.72459411621095,
+0.0,
+-0.0
+],
+"scale": 2.999998092651367,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6569.31201171875,
+301.8078918457031,
+6038.50927734375
+],
+"ypr": [
+133.72459411621095,
+0.0,
+-0.0
+],
+"scale": 2.999998092651367,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6577.2763671875,
+302.0508117675781,
+6051.92041015625
+],
+"ypr": [
+133.72459411621095,
+0.0,
+-0.0
+],
+"scale": 2.999998092651367,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6596.8671875,
+302.3435974121094,
+6041.9052734375
+],
+"ypr": [
+-129.29638671875,
+0.0,
+-0.0
+],
+"scale": 3.000000238418579,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6590.82470703125,
+308.97406005859377,
+6006.80419921875
+],
+"ypr": [
+-138.8092803955078,
+0.0,
+-0.0
+],
+"scale": 1.9999996423721314,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6600.8642578125,
+302.5428466796875,
+6046.51904296875
+],
+"ypr": [
+-129.29637145996095,
+0.0,
+-0.0
+],
+"scale": 3.0,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6592.11962890625,
+302.2762756347656,
+6064.45654296875
+],
+"ypr": [
+-129.29635620117188,
+0.0,
+-0.0
+],
+"scale": 3.0,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6554.23974609375,
+301.7069091796875,
+6053.4931640625
+],
+"ypr": [
+133.72459411621095,
+0.0,
+-0.0
+],
+"scale": 2.999998092651367,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6563.9052734375,
+301.6737976074219,
+6060.68603515625
+],
+"ypr": [
+133.72459411621095,
+0.0,
+-0.0
+],
+"scale": 2.99999737739563,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6544.439453125,
+302.211669921875,
+6069.31982421875
+],
+"ypr": [
+144.53758239746095,
+0.0,
+-0.0
+],
+"scale": 2.9995105266571047,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6555.283203125,
+302.22320556640627,
+6074.5712890625
+],
+"ypr": [
+144.53758239746095,
+0.0,
+-0.0
+],
+"scale": 2.9999961853027345,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6599.4140625,
+302.2137756347656,
+6061.25732421875
+],
+"ypr": [
+-74.48624420166016,
+0.0,
+-0.0
+],
+"scale": 2.9999992847442629,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6584.79296875,
+302.6460266113281,
+6073.8505859375
+],
+"ypr": [
+-74.48625183105469,
+0.0,
+-0.0
+],
+"scale": 2.9999990463256838,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6574.27001953125,
+302.4533996582031,
+6085.642578125
+],
+"ypr": [
+-74.48625183105469,
+0.0,
+-0.0
+],
+"scale": 2.9999983310699465,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6590.5546875,
+302.6082763671875,
+6094.1572265625
+],
+"ypr": [
+-2.2242555618286135,
+0.0,
+-0.0
+],
+"scale": 2.99999737739563,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6527.88818359375,
+301.9820251464844,
+6089.25244140625
+],
+"ypr": [
+144.53640747070313,
+0.0,
+-0.0
+],
+"scale": 2.9997596740722658,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6538.73193359375,
+302.23321533203127,
+6094.50390625
+],
+"ypr": [
+144.53639221191407,
+0.0,
+-0.0
+],
+"scale": 2.999758720397949,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6560.265625,
+302.00738525390627,
+6102.11669921875
+],
+"ypr": [
+-74.48625183105469,
+0.0,
+-0.0
+],
+"scale": 2.999998092651367,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6582.306640625,
+302.96722412109377,
+6112.46337890625
+],
+"ypr": [
+-2.2250406742095949,
+0.0,
+-0.0
+],
+"scale": 2.999760389328003,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6489.87744140625,
+302.73773193359377,
+6155.21240234375
+],
+"ypr": [
+-143.45774841308595,
+0.0,
+-0.0
+],
+"scale": 2.99975848197937,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6501.5126953125,
+302.5539245605469,
+6138.88916015625
+],
+"ypr": [
+169.56591796875,
+0.0,
+-0.0
+],
+"scale": 2.999762773513794,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6516.962890625,
+302.6268615722656,
+6122.67919921875
+],
+"ypr": [
+-2.48034405708313,
+0.0,
+-0.0
+],
+"scale": 2.99999737739563,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6527.31884765625,
+302.6016540527344,
+6109.24462890625
+],
+"ypr": [
+69.78079986572266,
+0.0,
+-0.0
+],
+"scale": 2.9997551441192629,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6489.033203125,
+302.3123779296875,
+6178.82763671875
+],
+"ypr": [
+-143.45773315429688,
+0.0,
+-0.0
+],
+"scale": 2.99975848197937,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6470.39794921875,
+302.4989013671875,
+6156.12890625
+],
+"ypr": [
+103.06863403320313,
+0.0,
+-0.0
+],
+"scale": 2.9997520446777345,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6480.78662109375,
+302.40814208984377,
+6154.94775390625
+],
+"ypr": [
+162.42083740234376,
+0.0,
+-0.0
+],
+"scale": 2.99975323677063,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6454.4140625,
+302.6759033203125,
+6169.6044921875
+],
+"ypr": [
+129.94398498535157,
+0.0,
+-0.0
+],
+"scale": 2.9997551441192629,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6432.12109375,
+302.5566711425781,
+6184.54443359375
+],
+"ypr": [
+42.38203430175781,
+0.0,
+-0.0
+],
+"scale": 2.9997246265411379,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6479.8935546875,
+303.0299377441406,
+6198.291015625
+],
+"ypr": [
+124.9150161743164,
+0.0,
+-0.0
+],
+"scale": 2.998990058898926,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6490.14794921875,
+302.0785827636719,
+6182.1162109375
+],
+"ypr": [
+174.0740509033203,
+0.0,
+-0.0
+],
+"scale": 2.9989919662475588,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6586.44873046875,
+310.5669860839844,
+6129.62060546875
+],
+"ypr": [
+-126.98599243164063,
+0.0,
+-0.0
+],
+"scale": 1.9999998807907105,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6587.3359375,
+311.775390625,
+6143.9482421875
+],
+"ypr": [
+-126.98596954345703,
+0.0,
+-0.0
+],
+"scale": 1.9999996423721314,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6432.35400390625,
+302.71905517578127,
+6205.6357421875
+],
+"ypr": [
+-13.789877891540528,
+0.0,
+-0.0
+],
+"scale": 2.999722719192505,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Mil_ReinforcedTank1_Grass",
+"pos": [
+6412.072265625,
+302.43194580078127,
+6198.69384765625
+],
+"ypr": [
+-19.945165634155275,
+0.0,
+-0.0
+],
+"scale": 2.999723196029663,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_Caravan_WGreen",
+"pos": [
+6606.4609375,
+323.9792175292969,
+6070.2470703125
+],
+"ypr": [
+18.09525489807129,
+0.0,
+-0.0
+],
+"scale": 0.9999968409538269,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_Lada_Green",
+"pos": [
+6612.07080078125,
+323.1304931640625,
+5965.6728515625
+],
+"ypr": [
+17.999927520751954,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_Volha_Grey",
+"pos": [
+6575.009765625,
+322.1502685546875,
+6033.970703125
+],
+"ypr": [
+125.99987030029297,
+0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_hb02_aban2_blue",
+"pos": [
+6591.830078125,
+322.4166259765625,
+6011.92138671875
+],
+"ypr": [
+72.00000762939453,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_sed02_aban2_yellow",
+"pos": [
+6592.17626953125,
+322.5096130371094,
+6036.853515625
+],
+"ypr": [
+17.999691009521486,
+-0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_wreck_truck01_aban2_green",
+"pos": [
+6586.9296875,
+322.9277038574219,
+6118.5009765625
+],
+"ypr": [
+2.5892322063446047,
+7.486658573150635,
+3.869413375854492
+],
+"scale": 0.9999988079071045,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_sed02_aban2_grey_DE",
+"pos": [
+6587.6474609375,
+322.5562438964844,
+6045.45263671875
+],
+"ypr": [
+134.99990844726563,
+0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_Trailer_Closed_DE",
+"pos": [
+6427.2734375,
+322.7816467285156,
+6198.73876953125
+],
+"ypr": [
+-89.99995422363281,
+0.0,
+0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_HouseSmall1",
+"pos": [
+6432.88232421875,
+323.7110290527344,
+6164.7333984375
+],
+"ypr": [
+-148.11534118652345,
+0.0,
+-0.0
+],
+"scale": 0.7500002980232239,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Ruin_Rubble",
+"pos": [
+6468.8935546875,
+321.87261962890627,
+6152.66748046875
+],
+"ypr": [
+62.999935150146487,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Ruin_Rubble",
+"pos": [
+6491.56591796875,
+321.6815490722656,
+6153.9306640625
+],
+"ypr": [
+44.99999237060547,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_Slum_House4",
+"pos": [
+6581.7412109375,
+321.2822265625,
+6001.79443359375
+],
+"ypr": [
+46.081138610839847,
+1.836302399635315,
+173.569091796875
+],
+"scale": 1.0000052452087403,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_BusStop_Village2",
+"pos": [
+6582.49951171875,
+322.2210693359375,
+6001.77978515625
+],
+"ypr": [
+-120.11212158203125,
+7.353384494781494,
+-10.589088439941407
+],
+"scale": 1.205000400543213,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Ruin_House_1B01_2_Proxy",
+"pos": [
+6582.0068359375,
+321.17205810546877,
+6003.265625
+],
+"ypr": [
+-34.69987106323242,
+-1.1803398132324219,
+-0.905573308467865
+],
+"scale": 0.824998140335083,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Ruin_House_1W12_Proxy",
+"pos": [
+6569.51904296875,
+322.73175048828127,
+6088.57177734375
+],
+"ypr": [
+-130.84640502929688,
+0.0,
+-0.0
+],
+"scale": 0.6350012421607971,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_HouseBig1",
+"pos": [
+6409.078125,
+325.3251953125,
+6185.7998046875
+],
+"ypr": [
+-47.56460189819336,
+0.1082296222448349,
+0.07250358909368515
+],
+"scale": 1.0000014305114747,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Decal_damage_long4",
+"pos": [
+6609.71533203125,
+322.4228515625,
+5970.85009765625
+],
+"ypr": [
+-12.312623977661133,
+0.0,
+-0.0
+],
+"scale": 5.000010967254639,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_streambed_moss_long_straight_2",
+"pos": [
+6561.24169921875,
+321.20513916015627,
+6043.46923828125
+],
+"ypr": [
+-41.0629997253418,
+0.0,
+-0.09999998658895493
+],
+"scale": 0.7200000882148743,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_streambed_moss_long_straight_2",
+"pos": [
+6580.85986328125,
+321.4840393066406,
+6020.537109375
+],
+"ypr": [
+-42.653324127197269,
+-0.21599945425987245,
+-1.2999999523162842
+],
+"scale": 0.7200004458427429,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_ForestPatch",
+"pos": [
+6611.689453125,
+324.4622802734375,
+5994.7509765625
+],
+"ypr": [
+60.01411819458008,
+-0.06471316516399384,
+90.03450012207031
+],
+"scale": 1.0000004768371583,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_ForestPatch",
+"pos": [
+6614.69189453125,
+322.72564697265627,
+5996.40625
+],
+"ypr": [
+60.01408386230469,
+0.0,
+90.03449249267578
+],
+"scale": 0.5400000214576721,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_ForestPatch",
+"pos": [
+6614.68798828125,
+324.32147216796877,
+5996.4140625
+],
+"ypr": [
+60.01408767700195,
+0.0,
+90.03449249267578
+],
+"scale": 0.5399999618530273,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\clutter\\c_grassflowersyellowtall_summer.p3d",
+"pos": [
+6611.77880859375,
+322.7373352050781,
+5964.37939453125
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\clutter\\c_grassflowersyellowtall_summer.p3d",
+"pos": [
+6612.43408203125,
+322.9350891113281,
+5966.0166015625
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999997615814209,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\clutter\\c_grassflowerspurple_summer.p3d",
+"pos": [
+6612.84521484375,
+322.62091064453127,
+5964.76904296875
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants\\tree\\b_quercusrobur_1f.p3d",
+"pos": [
+6619.15673828125,
+322.59149169921877,
+5963.18212890625
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants\\tree\\d_piceaabies_fallenb.p3d",
+"pos": [
+6606.4228515625,
+321.8047180175781,
+5986.60205078125
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\tree\\t_betulapendulae_2w_summer.p3d",
+"pos": [
+6565.1875,
+320.7490539550781,
+6045.68798828125
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_betulanana_1s_summer.p3d",
+"pos": [
+6614.216796875,
+321.8520202636719,
+5975.921875
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_phragmitesaustralis_summer.p3d",
+"pos": [
+6592.45751953125,
+319.6539306640625,
+6012.00927734375
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants\\bush\\b_sambucusnigra_1s.p3d",
+"pos": [
+6605.47119140625,
+321.43017578125,
+6012.23779296875
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_corylusheterophylla_1s_summer.p3d",
+"pos": [
+6608.431640625,
+325.88134765625,
+6015.55029296875
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_corylusheterophylla_1s_summer.p3d",
+"pos": [
+6609.451171875,
+325.10931396484377,
+6016.62646484375
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999997615814209,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_caraganaarborescens_2s_summer.p3d",
+"pos": [
+6610.1728515625,
+321.7053527832031,
+6018.06640625
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_prunusspinosa_2s_summer.p3d",
+"pos": [
+6594.09619140625,
+319.3706970214844,
+5996.7275390625
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\building\\ivy_s.p3d",
+"pos": [
+6564.2998046875,
+324.3420104980469,
+6029.93017578125
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_betulanana_1s_summer.p3d",
+"pos": [
+6600.98486328125,
+322.22442626953127,
+6058.37158203125
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_betulanana_1s_summer.p3d",
+"pos": [
+6600.92724609375,
+322.25408935546877,
+6056.96923828125
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\clutter\\c_grassflowersyellow_summer.p3d",
+"pos": [
+6572.685546875,
+321.4037780761719,
+6025.36279296875
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants\\bush\\b_rosacanina_2s.p3d",
+"pos": [
+6571.28564453125,
+320.3481140136719,
+6032.37353515625
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants\\bush\\b_corylusavellana_1f.p3d",
+"pos": [
+6586.85498046875,
+321.8916931152344,
+6038.8916015625
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_betulanana_1s_summer.p3d",
+"pos": [
+6586.99072265625,
+325.6526184082031,
+6040.16796875
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_betulanana_1s_summer.p3d",
+"pos": [
+6582.16455078125,
+326.4638977050781,
+6038.33984375
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_betulanana_1s_summer.p3d",
+"pos": [
+6582.82373046875,
+327.0125732421875,
+6040.8330078125
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999997615814209,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_prunusspinosa_2s_summer.p3d",
+"pos": [
+6590.12744140625,
+318.4792785644531,
+6053.33984375
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_fagussylvatica_1f_summer.p3d",
+"pos": [
+6577.6201171875,
+321.7627868652344,
+6017.4326171875
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\clutter\\c_ferntall_summer.p3d",
+"pos": [
+6546.56640625,
+321.2284851074219,
+6048.84326171875
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "DZ\\plants_bliss\\bush\\b_rosacanina_1s_summer.p3d",
+"pos": [
+6543.8095703125,
+321.8517761230469,
+6053.2490234375
+],
+"ypr": [
+0.0,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6617.11767578125,
+324.41241455078127,
+5997.7421875
+],
+"ypr": [
+61.1934700012207,
+0.0,
+90.0
+],
+"scale": 0.5649996399879456,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6617.11767578125,
+322.7418518066406,
+5997.7421875
+],
+"ypr": [
+61.1934700012207,
+0.0,
+90.0
+],
+"scale": 0.5649995803833008,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6609.970703125,
+324.00201416015627,
+5994.97802734375
+],
+"ypr": [
+149.00587463378907,
+-1.0944415512748052e-11,
+90.0
+],
+"scale": 0.5649999976158142,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6609.970703125,
+322.53875732421877,
+5994.97802734375
+],
+"ypr": [
+149.00596618652345,
+1.8679603003279867e-11,
+90.0
+],
+"scale": 0.56499183177948,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6608.39501953125,
+324.40789794921877,
+5997.72607421875
+],
+"ypr": [
+150.84747314453126,
+0.0,
+90.0
+],
+"scale": 0.5649995803833008,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6608.39501953125,
+322.94464111328127,
+5997.72607421875
+],
+"ypr": [
+150.8474578857422,
+1.0553819970726686e-11,
+90.0
+],
+"scale": 0.5649917125701904,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6569.017578125,
+323.0985107421875,
+6023.17138671875
+],
+"ypr": [
+138.67054748535157,
+0.0,
+90.0
+],
+"scale": 0.5649995803833008,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6569.9931640625,
+322.23663330078127,
+6022.05029296875
+],
+"ypr": [
+136.7638397216797,
+0.0,
+90.0
+],
+"scale": 0.5649997591972351,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6566.390625,
+322.86187744140627,
+6026.1123046875
+],
+"ypr": [
+138.6705322265625,
+0.0,
+90.0
+],
+"scale": 0.5649995803833008,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6567.41064453125,
+322.4256591796875,
+6024.9658203125
+],
+"ypr": [
+136.7638397216797,
+0.0,
+90.0
+],
+"scale": 0.5649995803833008,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6564.6796875,
+322.86187744140627,
+6027.9208984375
+],
+"ypr": [
+138.03494262695313,
+0.0,
+90.0
+],
+"scale": 0.5649997591972351,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6579.2392578125,
+324.35601806640627,
+6040.61572265625
+],
+"ypr": [
+137.57940673828126,
+0.0,
+90.0
+],
+"scale": 0.440000057220459,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6578.9462890625,
+322.96160888671877,
+6040.533203125
+],
+"ypr": [
+135.9578857421875,
+0.0,
+90.0
+],
+"scale": 0.5649998188018799,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6581.67626953125,
+324.35601806640627,
+6038.0927734375
+],
+"ypr": [
+136.9601287841797,
+0.0,
+90.0
+],
+"scale": 0.43999993801116946,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6580.72412109375,
+324.0411071777344,
+6039.0439453125
+],
+"ypr": [
+136.96011352539063,
+0.0,
+90.0
+],
+"scale": 0.43999993801116946,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6580.708984375,
+325.6431579589844,
+6039.02734375
+],
+"ypr": [
+136.96011352539063,
+0.0,
+90.0
+],
+"scale": 0.43999990820884707,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6579.2919921875,
+325.9760437011719,
+6040.57373046875
+],
+"ypr": [
+136.96011352539063,
+0.0,
+90.0
+],
+"scale": 0.4399998188018799,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6580.708984375,
+327.59130859375,
+6039.02734375
+],
+"ypr": [
+136.96011352539063,
+0.0,
+90.0
+],
+"scale": 0.4399998188018799,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6579.40234375,
+327.2117919921875,
+6040.4599609375
+],
+"ypr": [
+136.96011352539063,
+0.0,
+90.0
+],
+"scale": 0.4399997889995575,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6580.482421875,
+322.5951232910156,
+6038.8046875
+],
+"ypr": [
+136.96011352539063,
+0.0,
+90.0
+],
+"scale": 0.43999990820884707,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6583.3212890625,
+325.7738952636719,
+6038.69140625
+],
+"ypr": [
+47.019622802734378,
+0.0,
+90.0
+],
+"scale": 0.5649997591972351,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6583.3212890625,
+324.10333251953127,
+6038.69140625
+],
+"ypr": [
+47.019622802734378,
+5.088886777249169e-12,
+90.0
+],
+"scale": 0.5649965405464172,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6584.58544921875,
+325.7738952636719,
+6039.869140625
+],
+"ypr": [
+47.019622802734378,
+0.0,
+90.0
+],
+"scale": 0.5649998188018799,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6584.58544921875,
+324.10333251953127,
+6039.869140625
+],
+"ypr": [
+47.019622802734378,
+2.875203547469951e-12,
+90.0
+],
+"scale": 0.5649965405464172,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6587.45751953125,
+325.7738952636719,
+6042.5810546875
+],
+"ypr": [
+47.019622802734378,
+0.0,
+90.0
+],
+"scale": 0.5649998188018799,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6587.45751953125,
+324.10333251953127,
+6042.5810546875
+],
+"ypr": [
+47.01962661743164,
+1.6244803896156568e-12,
+90.0
+],
+"scale": 0.564996600151062,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6587.77392578125,
+322.8442077636719,
+6042.13671875
+],
+"ypr": [
+47.01962661743164,
+9.178258196865241e-13,
+90.0
+],
+"scale": 0.5649965405464172,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6584.728515625,
+322.8442077636719,
+6039.400390625
+],
+"ypr": [
+44.83586502075195,
+5.185683696687371e-13,
+90.0
+],
+"scale": 0.5649966597557068,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6583.2607421875,
+322.3697509765625,
+6037.857421875
+],
+"ypr": [
+46.57960891723633,
+2.929893740816203e-13,
+90.0
+],
+"scale": 0.5649965405464172,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6545.42578125,
+322.99981689453127,
+6051.0380859375
+],
+"ypr": [
+-40.38683319091797,
+-0.0304105281829834,
+89.8882827758789
+],
+"scale": 0.3199959993362427,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Terrain_Livonia_GrassPatch",
+"pos": [
+6545.892578125,
+323.8183288574219,
+6050.48486328125
+],
+"ypr": [
+-39.018001556396487,
+0.0,
+90.0
+],
+"scale": 0.3199959993362427,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Wreck_sed01_aban2_black",
+"pos": [
+6569.71484375,
+322.2501525878906,
+6038.671875
+],
+"ypr": [
+134.99998474121095,
+0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "CivSedanDoors_Driver_Wine",
+"pos": [
+6568.7236328125,
+321.763427734375,
+6038.48583984375
+],
+"ypr": [
+-50.61827087402344,
+15.899726867675782,
+17.747539520263673
+],
+"scale": 1.0000044107437134,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallets3",
+"pos": [
+6523.46875,
+322.003173828125,
+6116.79052734375
+],
+"ypr": [
+-33.600765228271487,
+0.002535444451496005,
+0.00010244318400509655
+],
+"scale": 0.9994387626647949,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_TirePile",
+"pos": [
+6524.41455078125,
+326.3087463378906,
+6116.04248046875
+],
+"ypr": [
+153.430419921875,
+-0.002501858863979578,
+-0.000987224280834198
+],
+"scale": 0.9995660781860352,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Tire",
+"pos": [
+6523.482421875,
+322.8152770996094,
+6116.83740234375
+],
+"ypr": [
+-178.7546844482422,
+-0.0017980140401050449,
+-0.0011242205509915948
+],
+"scale": 0.9994440078735352,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_box_c",
+"pos": [
+6519.14501953125,
+322.3470458984375,
+6122.13671875
+],
+"ypr": [
+42.79059982299805,
+0.0,
+-0.0
+],
+"scale": 0.9994892477989197,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile8",
+"pos": [
+6520.783203125,
+322.602294921875,
+6121.91845703125
+],
+"ypr": [
+-127.2239990234375,
+0.0,
+0.0
+],
+"scale": 0.9994898438453674,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_CinderBlocks",
+"pos": [
+6517.49658203125,
+322.60223388671877,
+6125.50244140625
+],
+"ypr": [
+-152.52828979492188,
+-0.000028959044357179665,
+0.002536834916099906
+],
+"scale": 0.9994825720787048,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_CinderBlocks",
+"pos": [
+6518.33544921875,
+322.635009765625,
+6124.9375
+],
+"ypr": [
+116.77710723876953,
+0.0025679972022771837,
+0.000044361306208884346
+],
+"scale": 0.9995779991149902,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_TirePile_Large",
+"pos": [
+6518.96142578125,
+322.1307373046875,
+6124.01416015625
+],
+"ypr": [
+-90.56082153320313,
+0.00001818041710066609,
+0.002450669649988413
+],
+"scale": 0.9995982646942139,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_House_1W02",
+"pos": [
+6576.875,
+322.8623352050781,
+6114.68310546875
+],
+"ypr": [
+-101.91373443603516,
+-6.171133995056152,
+1.362310767173767
+],
+"scale": 0.9996605515480042,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Ruin_House_1W03",
+"pos": [
+6579.92822265625,
+322.507568359375,
+6102.453125
+],
+"ypr": [
+169.81256103515626,
+-6.62822961807251,
+2.9398508071899416
+],
+"scale": 0.9996353983879089,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile6",
+"pos": [
+6552.0107421875,
+321.35504150390627,
+6058.9794921875
+],
+"ypr": [
+-123.11781311035156,
+-4.062524795532227,
+-8.24222469329834
+],
+"scale": 0.9995723366737366,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Rubble_Metal3",
+"pos": [
+6551.560546875,
+321.98468017578127,
+6060.20166015625
+],
+"ypr": [
+-146.0348663330078,
+-0.1286817193031311,
+5.008042335510254
+],
+"scale": 0.49980780482292178,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile6",
+"pos": [
+6553.708984375,
+321.365234375,
+6059.203125
+],
+"ypr": [
+68.99772644042969,
+-27.60051727294922,
+10.599434852600098
+],
+"scale": 0.9995794892311096,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_Kitchenstove_Elec",
+"pos": [
+6551.7978515625,
+321.8199768066406,
+6059.84814453125
+],
+"ypr": [
+169.11659240722657,
+0.0024882331490516664,
+0.000023060500097926707
+],
+"scale": 0.9996199607849121,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile2",
+"pos": [
+6552.0927734375,
+321.94873046875,
+6060.28173828125
+],
+"ypr": [
+136.88035583496095,
+0.0013433463172987104,
+-0.0007893794099800289
+],
+"scale": 0.9996969699859619,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_radiator",
+"pos": [
+6553.1171875,
+322.40789794921877,
+6059.34521484375
+],
+"ypr": [
+123.37603759765625,
+74.09394073486328,
+36.4870719909668
+],
+"scale": 0.9998404383659363,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_almara",
+"pos": [
+6604.05517578125,
+321.38116455078127,
+6068.4033203125
+],
+"ypr": [
+-79.4756088256836,
+0.00004008100586361252,
+-0.0025632570032030346
+],
+"scale": 0.9996061325073242,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_class_case_b_open",
+"pos": [
+6603.99169921875,
+321.72332763671877,
+6069.7724609375
+],
+"ypr": [
+104.9618911743164,
+-0.0010806958889588714,
+0.0024040217977017166
+],
+"scale": 0.999492347240448,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_WoodenCrate",
+"pos": [
+6602.99951171875,
+322.3849182128906,
+6068.662109375
+],
+"ypr": [
+-0.02487119473516941,
+0.0025737006217241289,
+0.000004270329100108938
+],
+"scale": 0.9996679425239563,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile6",
+"pos": [
+6580.9228515625,
+322.71600341796877,
+6115.421875
+],
+"ypr": [
+-129.39166259765626,
+0.00015640919446013868,
+-0.0025119774509221317
+],
+"scale": 0.9996941685676575,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile3",
+"pos": [
+6517.935546875,
+322.1283874511719,
+6124.62255859375
+],
+"ypr": [
+117.941162109375,
+-1.8937711715698243,
+-3.6916708946228029
+],
+"scale": 0.999304473400116,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallets2",
+"pos": [
+6609.90869140625,
+322.3177795410156,
+5990.27392578125
+],
+"ypr": [
+-137.7943115234375,
+0.0025538839399814607,
+0.000008375865036214237
+],
+"scale": 0.9991731643676758,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile8",
+"pos": [
+6610.99609375,
+322.0433654785156,
+5991.15869140625
+],
+"ypr": [
+107.77362823486328,
+87.50691223144531,
+-149.85983276367188
+],
+"scale": 0.9991413950920105,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_racks_crushed",
+"pos": [
+6555.828125,
+321.7062683105469,
+6056.37548828125
+],
+"ypr": [
+117.02778625488281,
+0.0012904132017865778,
+-0.0022562439553439619
+],
+"scale": 0.9993383884429932,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pallet",
+"pos": [
+6610.25927734375,
+321.9866943359375,
+5991.39013671875
+],
+"ypr": [
+78.5450668334961,
+0.0014620872680097819,
+0.002027160720899701
+],
+"scale": 0.9993656277656555,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Timbers_Log2",
+"pos": [
+6612.67822265625,
+321.79608154296877,
+5987.6064453125
+],
+"ypr": [
+-29.700761795043947,
+3.5485527515411379,
+6.193413257598877
+],
+"scale": 0.9994497299194336,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Rubble_DirtPile_Large",
+"pos": [
+6527.236328125,
+321.6926574707031,
+6082.265625
+],
+"ypr": [
+-49.08039093017578,
+0.0,
+0.0
+],
+"scale": 0.9996165633201599,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Rubble_DirtPile_Medium2",
+"pos": [
+6528.0029296875,
+321.9084167480469,
+6082.5556640625
+],
+"ypr": [
+-94.28463745117188,
+0.00001102276746678399,
+-0.0025418181903660299
+],
+"scale": 0.999605655670166,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_table_broken",
+"pos": [
+6528.25439453125,
+321.98193359375,
+6082.42578125
+],
+"ypr": [
+72.75139617919922,
+0.00006245314580155537,
+0.002492267871275544
+],
+"scale": 0.9995908141136169,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_racks_crushed",
+"pos": [
+6527.82421875,
+321.7059326171875,
+6081.01708984375
+],
+"ypr": [
+45.61090087890625,
+0.0,
+-0.0
+],
+"scale": 0.9995107054710388,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile3",
+"pos": [
+6525.42138671875,
+321.9802551269531,
+6087.02978515625
+],
+"ypr": [
+60.15790557861328,
+0.0,
+0.0
+],
+"scale": 0.9995787143707275,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_classroom_case_b_crushed",
+"pos": [
+6583.4873046875,
+322.55047607421877,
+6105.72900390625
+],
+"ypr": [
+107.88621520996094,
+-0.002351748524233699,
+0.000007359258688666159
+],
+"scale": 0.9996897578239441,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Pipes_2",
+"pos": [
+6578.60595703125,
+323.3587951660156,
+6109.9365234375
+],
+"ypr": [
+-140.9369659423828,
+-0.000013422754818748217,
+-0.0025624786503612997
+],
+"scale": 0.9996762275695801,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Pile2",
+"pos": [
+6525.32373046875,
+321.9691162109375,
+6085.4951171875
+],
+"ypr": [
+-130.7604217529297,
+0.0,
+-0.0
+],
+"scale": 0.9996039867401123,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_shelfs_small_crushed",
+"pos": [
+6526.69482421875,
+322.1803283691406,
+6082.8876953125
+],
+"ypr": [
+38.20463943481445,
+-22.441057205200197,
+1.8469775915145875
+],
+"scale": 0.9994896054267883,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_GContainer_Big",
+"pos": [
+6440.9541015625,
+322.1892395019531,
+6187.1455078125
+],
+"ypr": [
+114.87799835205078,
+0.0,
+0.0
+],
+"scale": 0.9996583461761475,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Barricade",
+"pos": [
+6443.83642578125,
+322.4262390136719,
+6180.85498046875
+],
+"ypr": [
+26.218324661254884,
+-0.00009989151294576004,
+0.002522275550290942
+],
+"scale": 0.9996772408485413,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6543.66845703125,
+321.7299499511719,
+6104.8955078125
+],
+"ypr": [
+-20.20826530456543,
+0.0,
+-0.0
+],
+"scale": 0.9999420046806336,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6536.13427734375,
+321.7299499511719,
+6102.24853515625
+],
+"ypr": [
+-20.20826530456543,
+0.0,
+-0.0
+],
+"scale": 0.9999418258666992,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6532.33544921875,
+321.7299499511719,
+6100.89599609375
+],
+"ypr": [
+-18.741498947143556,
+0.0,
+-0.0
+],
+"scale": 0.9999423027038574,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6529.75,
+321.5472717285156,
+6102.07666015625
+],
+"ypr": [
+66.11377716064453,
+0.0,
+-0.0
+],
+"scale": 0.9999334216117859,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6528.19091796875,
+321.54730224609377,
+6105.74951171875
+],
+"ypr": [
+67.5805892944336,
+0.0,
+-0.0
+],
+"scale": 1.0000015497207642,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6526.6162109375,
+321.5472717285156,
+6109.439453125
+],
+"ypr": [
+66.11377716064453,
+0.0,
+-0.0
+],
+"scale": 0.9999330043792725,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4",
+"pos": [
+6525.025390625,
+321.5472717285156,
+6113.1357421875
+],
+"ypr": [
+67.58058166503906,
+0.0,
+-0.0
+],
+"scale": 0.9999299645423889,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_4_End",
+"pos": [
+6542.423828125,
+321.77191162109377,
+6104.47216796875
+],
+"ypr": [
+-20.004497528076173,
+0.0,
+-0.0
+],
+"scale": 1.0,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_VilVar2_Green_Pole",
+"pos": [
+6538.6064453125,
+322.1187438964844,
+6102.94873046875
+],
+"ypr": [
+-157.31021118164063,
+45.25031280517578,
+-92.47654724121094
+],
+"scale": 1.0000046491622925,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Container_Glass",
+"pos": [
+6525.7099609375,
+321.7228698730469,
+6083.18359375
+],
+"ypr": [
+170.2089385986328,
+14.024456024169922,
+-8.308499336242676
+],
+"scale": 1.0000081062316895,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_Ground_6m_NoLC",
+"pos": [
+6527.8076171875,
+322.0999450683594,
+6088.19482421875
+],
+"ypr": [
+-19.9186954498291,
+0.0,
+-0.0
+],
+"scale": 0.9999990463256836,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_GroundSq_5m",
+"pos": [
+6530.1669921875,
+321.7503356933594,
+6078.61865234375
+],
+"ypr": [
+0.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Garbage_GroundSq_3m",
+"pos": [
+6616.896484375,
+322.6910095214844,
+5963.21337890625
+],
+"ypr": [
+58.63810729980469,
+0.0,
+-0.0
+],
+"scale": 1.0000001192092896,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_dirtpile_small_house",
+"pos": [
+6597.37353515625,
+321.88421630859377,
+6017.07080078125
+],
+"ypr": [
+98.99996185302735,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Misc_Timbers3",
+"pos": [
+6593.83740234375,
+322.0310974121094,
+5998.322265625
+],
+"ypr": [
+-41.743614196777347,
+0.0,
+-0.0
+],
+"scale": 1.0,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Shed_Open_Small_end",
+"pos": [
+6600.68896484375,
+323.0939025878906,
+6000.05810546875
+],
+"ypr": [
+139.6043701171875,
+0.0,
+-0.0
+],
+"scale": 1.220001459121704,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Tank_Small_Gas",
+"pos": [
+6591.798828125,
+322.4751281738281,
+5993.93603515625
+],
+"ypr": [
+48.495849609375,
+0.0,
+-0.0
+],
+"scale": 1.0,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W3",
+"pos": [
+6619.34765625,
+322.9006042480469,
+5987.7998046875
+],
+"ypr": [
+67.37641143798828,
+0.0,
+-0.0
+],
+"scale": 1.0,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Shed_W2",
+"pos": [
+6617.33154296875,
+321.91375732421877,
+5993.98828125
+],
+"ypr": [
+-26.99998664855957,
+0.0,
+0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Rubble_Wood3",
+"pos": [
+6614.1767578125,
+321.65093994140627,
+6015.4375
+],
+"ypr": [
+98.99996185302735,
+0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Slum_House1",
+"pos": [
+6579.107421875,
+323.8612365722656,
+6078.46435546875
+],
+"ypr": [
+157.7784881591797,
+0.0,
+-0.0
+],
+"scale": 1.000001072883606,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Slum_House3",
+"pos": [
+6582.23876953125,
+323.8018798828125,
+6067.4326171875
+],
+"ypr": [
+68.7539291381836,
+0.0,
+-0.0
+],
+"scale": 1.0000004768371583,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_racks_broken",
+"pos": [
+6570.43115234375,
+321.44940185546877,
+6059.4384765625
+],
+"ypr": [
+-130.0558319091797,
+0.0,
+-0.0
+],
+"scale": 1.0000003576278687,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_shelfs_small_crushed",
+"pos": [
+6570.919921875,
+322.3540344238281,
+6059.56103515625
+],
+"ypr": [
+25.02688217163086,
+0.0,
+53.90000534057617
+],
+"scale": 1.0000003576278687,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Furniture_tools_racking",
+"pos": [
+6576.17626953125,
+321.94830322265627,
+6076.6396484375
+],
+"ypr": [
+71.9999771118164,
+-0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_ToolTrolley_02_F",
+"pos": [
+6576.41259765625,
+322.216552734375,
+6075.3359375
+],
+"ypr": [
+131.70411682128907,
+7.981001377105713,
+87.73845672607422
+],
+"scale": 1.0000090599060059,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_Barricade1_4",
+"pos": [
+6583.96337890625,
+321.6593322753906,
+6076.87890625
+],
+"ypr": [
+27.0,
+-0.0,
+-0.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_BackAlley_02_l_1m_F",
+"pos": [
+6579.005859375,
+322.7393493652344,
+6040.07080078125
+],
+"ypr": [
+46.336326599121097,
+-9.999998092651368,
+-0.0
+],
+"scale": 0.9999995231628418,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "Land_Power_Pole_Wood1_Amp",
+"pos": [
+6540.9189453125,
+324.9316101074219,
+6059.16845703125
+],
+"ypr": [
+-116.99996185302735,
+0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Power_Pole_Wood1_Trail_Y",
+"pos": [
+6591.72705078125,
+325.4931945800781,
+6048.27978515625
+],
+"ypr": [
+-98.99996185302735,
+0.0,
+-0.0
+],
+"scale": 0.9999999403953552,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Slum_Roof2",
+"pos": [
+6601.69091796875,
+322.6996154785156,
+6011.8564453125
+],
+"ypr": [
+45.000099182128909,
+0.0,
+-0.0
+],
+"scale": 0.999916136264801,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Slum_Roof2",
+"pos": [
+6598.8251953125,
+322.69964599609377,
+6014.82666015625
+],
+"ypr": [
+45.00010299682617,
+0.0,
+-0.0
+],
+"scale": 0.9999997615814209,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Slum_Roof4",
+"pos": [
+6540.31884765625,
+323.1238098144531,
+6092.09912109375
+],
+"ypr": [
+152.90118408203126,
+0.0,
+-0.0
+],
+"scale": 1.089999794960022,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Slum_Roof4",
+"pos": [
+6542.10546875,
+322.98065185546877,
+6088.119140625
+],
+"ypr": [
+-29.698719024658204,
+0.0,
+-0.0
+],
+"scale": 1.1299997568130494,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_BackAlley_02_l_1m_F",
+"pos": [
+6519.80810546875,
+322.46441650390627,
+6103.921875
+],
+"ypr": [
+-111.25305938720703,
+-19.999996185302736,
+90.0
+],
+"scale": 0.9999998211860657,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_TinCom_3",
+"pos": [
+6620.5400390625,
+321.8498229980469,
+5985.4482421875
+],
+"ypr": [
+-23.90522575378418,
+-9.390894889831543,
+1.723756194114685
+],
+"scale": 1.0000014305114747,
+"enableCEPersistency": 0,
+"customString": ""
+},
+{
+"name": "StaticObj_Wall_BackAlley_01_l_1m_F",
+"pos": [
+6610.4599609375,
+322.3548889160156,
+5990.29150390625
+],
+"ypr": [
+-29.807640075683595,
+-66.40335845947266,
+17.91663360595703
+],
+"scale": 0.9999989867210388,
+"enableCEPersistency": 0,
+"customString": ""
+}
+]
+}

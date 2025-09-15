@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<playerspawnpoints>
+
+    <fresh>
+        <spawn_params>
+            <min_dist_infected>30.0</min_dist_infected>
+            <max_dist_infected>70.0</max_dist_infected>
+            <min_dist_player>25.0</min_dist_player>
+            <max_dist_player>70.0</max_dist_player>
+            <min_dist_static>0.5</min_dist_static>
+            <max_dist_static>2.0</max_dist_static>
+        </spawn_params>
+
+        <generator_params>
+            <grid_density>8</grid_density>
+            <grid_width>40.0</grid_width>
+            <grid_height>40.0</grid_height>
+            <min_dist_static>0.5</min_dist_static>
+            <max_dist_static>2.0</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+
+        <generator_posbubbles>
+            <!-- Please note; these coordinates are for map: chernarus -->
+            <pos x="2136" z="2241" />
+            <pos x="3568" z="2326" />
+            <pos x="4335" z="2321" />
+            <pos x="6196" z="2381" />
+            <pos x="6717" z="2960" />
+            <pos x="10438" z="1943" />
+            <pos x="13409" z="4123" />
+            <pos x="13467" z="5183" />
+            <pos x="13390" z="6615" />
+            <pos x="13238" z="7171" />
+            <pos x="13062" z="7910" />
+            <pos x="12901" z="8693" />
+            <pos x="12923" z="9320" />
+            <pos x="13190" z="10452" />
+            <pos x="14164" z="13148" />
+            
+        </generator_posbubbles>
+    </fresh>
+    <hop></hop>
+    <travel></travel>
+</playerspawnpoints>

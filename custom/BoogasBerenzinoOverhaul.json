@@ -1,0 +1,1508 @@
+{
+    "Objects": [
+        {
+            "name": "Land_Train_742_Blue",
+            "pos": [
+                13022.822265625,
+                6.029469966888428,
+                9571.0498046875
+            ],
+            "ypr": [
+                68.99999237060547,
+                -14.000001907348633,
+                91.00000762939453
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_742_Red",
+            "pos": [
+                12992.3271484375,
+                3.8106799125671388,
+                9564.6875
+            ],
+            "ypr": [
+                -102.0,
+                -31.0,
+                90.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13026.4189453125,
+                4.769038200378418,
+                9573.0546875
+            ],
+            "ypr": [
+                65.00001525878906,
+                -9.999999046325684,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13026.0908203125,
+                4.505799770355225,
+                9571.4990234375
+            ],
+            "ypr": [
+                64.99999237060547,
+                -9.999999046325684,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13023.935546875,
+                3.343719959259033,
+                9571.0849609375
+            ],
+            "ypr": [
+                64.99999237060547,
+                -22.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                13012.849609375,
+                7.910890102386475,
+                9571.5302734375
+            ],
+            "ypr": [
+                -137.0,
+                2.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                12999.7998046875,
+                7.820529937744141,
+                9556.8095703125
+            ],
+            "ypr": [
+                -101.00003051757813,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                12993.791015625,
+                10.130000114440918,
+                9553.259765625
+            ],
+            "ypr": [
+                0.0,
+                26.00000762939453,
+                45.9999885559082
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                12993.4599609375,
+                7.659480094909668,
+                9540.814453125
+            ],
+            "ypr": [
+                -119.00004577636719,
+                66.00004577636719,
+                -77.00003051757813
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                12986.2001953125,
+                10.686699867248536,
+                9541.283203125
+            ],
+            "ypr": [
+                97.00001525878906,
+                36.9999885559082,
+                -15.000024795532227
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                12977.7998046875,
+                7.936699867248535,
+                9533.9658203125
+            ],
+            "ypr": [
+                -150.00001525878907,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                13028.263671875,
+                7.2960991859436039,
+                9586.6083984375
+            ],
+            "ypr": [
+                -147.0,
+                0.0,
+                -52.99999237060547
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                13004.134765625,
+                3.4742400646209719,
+                9592.654296875
+            ],
+            "ypr": [
+                -91.99998474121094,
+                -16.000017166137697,
+                103.99999237060547
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Train_Wagon_Box",
+            "pos": [
+                13008.0185546875,
+                4.875659942626953,
+                9581.2080078125
+            ],
+            "ypr": [
+                -0.9999998211860657,
+                -6.999999523162842,
+                -101.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13008.8349609375,
+                2.8860599994659426,
+                9592.802734375
+            ],
+            "ypr": [
+                -97.00001525878906,
+                -13.999998092651368,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13016.11328125,
+                3.931765079498291,
+                9593.73046875
+            ],
+            "ypr": [
+                -91.00000762939453,
+                -9.999999046325684,
+                6.999999523162842
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13020.849609375,
+                4.440499782562256,
+                9593.85546875
+            ],
+            "ypr": [
+                -94.00001525878906,
+                -5.000000476837158,
+                6.999999523162842
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13012.482421875,
+                4.742696762084961,
+                9574.4697265625
+            ],
+            "ypr": [
+                -1.9999998807907105,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13011.853515625,
+                4.0564470291137699,
+                9582.884765625
+            ],
+            "ypr": [
+                -59.99999237060547,
+                -8.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13007.0,
+                3.5286359786987306,
+                9577.1025390625
+            ],
+            "ypr": [
+                0.0,
+                -10.999999046325684,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13007.341796875,
+                2.996936082839966,
+                9583.7666015625
+            ],
+            "ypr": [
+                -21.0000057220459,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13006.8798828125,
+                3.121061086654663,
+                9579.6728515625
+            ],
+            "ypr": [
+                0.0,
+                -6.999999523162842,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                13008.0625,
+                3.1083149909973146,
+                9577.98046875
+            ],
+            "ypr": [
+                -4.999998569488525,
+                -21.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_sed02_aban1_red",
+            "pos": [
+                12921.841796875,
+                7.163559913635254,
+                9484.599609375
+            ],
+            "ypr": [
+                -175.00003051757813,
+                0.0,
+                -117.28399658203125
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb01_aban2_blue",
+            "pos": [
+                12931.1279296875,
+                7.050642967224121,
+                9602.1298828125
+            ],
+            "ypr": [
+                -158.00302124023438,
+                0.5347269177436829,
+                -0.3055880069732666
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban2_black",
+            "pos": [
+                13008.177734375,
+                3.540019989013672,
+                9698.98828125
+            ],
+            "ypr": [
+                3.942079782485962,
+                -16.1428279876709,
+                2.9011127948760988
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban2_red",
+            "pos": [
+                12954.3759765625,
+                6.686997890472412,
+                9812.4560546875
+            ],
+            "ypr": [
+                -0.0008149999193847179,
+                0.07638399302959442,
+                -0.611132025718689
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_sed01_aban1_white",
+            "pos": [
+                13012.6552734375,
+                6.737500190734863,
+                10084.8203125
+            ],
+            "ypr": [
+                17.997150421142579,
+                0.5347309708595276,
+                -0.3055880069732666
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban1_blue",
+            "pos": [
+                12997.0556640625,
+                6.759823799133301,
+                10093.9912109375
+            ],
+            "ypr": [
+                27.00000762939453,
+                0.0,
+                -0.07639600336551666
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_sed01_aban2_black",
+            "pos": [
+                12994.7041015625,
+                6.753316879272461,
+                10062.5185546875
+            ],
+            "ypr": [
+                137.99996948242188,
+                0.0,
+                1.9854599237442017
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb01_aban2_green",
+            "pos": [
+                12994.44921875,
+                6.930747032165527,
+                10067.498046875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban1_black",
+            "pos": [
+                13011.4296875,
+                6.869318008422852,
+                10103.439453125
+            ],
+            "ypr": [
+                52.997982025146487,
+                0.30556097626686098,
+                -0.381972998380661
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Workshop5",
+            "pos": [
+                13016.2392578125,
+                3.696150064468384,
+                9685.0703125
+            ],
+            "ypr": [
+                -91.99998474121094,
+                0.0,
+                -4.999998092651367
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Workshop1",
+            "pos": [
+                13014.3486328125,
+                3.359761953353882,
+                9704.85546875
+            ],
+            "ypr": [
+                -179.99996948242188,
+                8.0,
+                4.999998569488525
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_S1023_Beige",
+            "pos": [
+                13139.11328125,
+                7.007137775421143,
+                10328.111328125
+            ],
+            "ypr": [
+                0.00010199999087490141,
+                -0.07639600336551666,
+                -0.07639601081609726
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb01_aban1_white",
+            "pos": [
+                13149.4609375,
+                7.046498775482178,
+                10456.41796875
+            ],
+            "ypr": [
+                -0.00010199999087490141,
+                0.07639200240373612,
+                -0.0763930007815361
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban1_blue",
+            "pos": [
+                12879.21875,
+                6.739823818206787,
+                10034.91796875
+            ],
+            "ypr": [
+                -139.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban1_red",
+            "pos": [
+                12661.296875,
+                6.818479061126709,
+                9800.4658203125
+            ],
+            "ypr": [
+                0.0005089999176561832,
+                0.0763929933309555,
+                0.38196396827697756
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_sed01_aban1_black",
+            "pos": [
+                12637.7451171875,
+                6.751630783081055,
+                9661.275390625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb01_aban2_blue",
+            "pos": [
+                12624.9208984375,
+                6.920746803283691,
+                9553.271484375
+            ],
+            "ypr": [
+                -170.00003051757813,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban1_red",
+            "pos": [
+                12360.2001953125,
+                10.741494178771973,
+                9657.4140625
+            ],
+            "ypr": [
+                -174.0,
+                0.0,
+                105.54155731201172
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_sed01_aban1_white",
+            "pos": [
+                12363.599609375,
+                11.301067352294922,
+                9661.177734375
+            ],
+            "ypr": [
+                71.96339416503906,
+                31.747602462768556,
+                -171.7647705078125
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb01_aban1_white",
+            "pos": [
+                12483.5029296875,
+                8.885184288024903,
+                9527.8837890625
+            ],
+            "ypr": [
+                -47.00021743774414,
+                0.07639600336551666,
+                -0.1527879685163498
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_hb02_aban2_black",
+            "pos": [
+                11950.9482421875,
+                54.75578308105469,
+                9053.4501953125
+            ],
+            "ypr": [
+                -143.9999237060547,
+                25.229183197021486,
+                -19.92359733581543
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_sed01_aban1_white",
+            "pos": [
+                11922.7099609375,
+                54.864532470703128,
+                9030.892578125
+            ],
+            "ypr": [
+                -0.0010189999593421817,
+                -0.15278500318527223,
+                0.3819909691810608
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                11908.8935546875,
+                54.25524139404297,
+                9039.38671875
+            ],
+            "ypr": [
+                0.0,
+                16.999998092651368,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                12734.19921875,
+                6.843185901641846,
+                9439.908203125
+            ],
+            "ypr": [
+                144.9999542236328,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                11910.4384765625,
+                54.13808059692383,
+                9040.2109375
+            ],
+            "ypr": [
+                71.0,
+                9.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Trailer_Closed",
+            "pos": [
+                13060.2685546875,
+                6.0967302322387699,
+                9884.150390625
+            ],
+            "ypr": [
+                0.0,
+                9.0,
+                145.99998474121095
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_V3S",
+            "pos": [
+                12651.8154296875,
+                7.4429497718811039,
+                9443.14453125
+            ],
+            "ypr": [
+                77.0,
+                -1.9999998807907105,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_V3S",
+            "pos": [
+                12984.09375,
+                4.888599872589111,
+                9830.634765625
+            ],
+            "ypr": [
+                -138.9999542236328,
+                15.0,
+                -90.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                12601.50390625,
+                6.863185882568359,
+                9473.03125
+            ],
+            "ypr": [
+                -179.99996948242188,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_S1023_Beige",
+            "pos": [
+                12590.05078125,
+                6.806375980377197,
+                9456.60546875
+            ],
+            "ypr": [
+                -176.9999542236328,
+                0.0,
+                90.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Lada_Red",
+            "pos": [
+                12638.4794921875,
+                6.652803897857666,
+                9568.2685546875
+            ],
+            "ypr": [
+                -77.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12932.23828125,
+                5.217770099639893,
+                9815.876953125
+            ],
+            "ypr": [
+                123.9999771118164,
+                9.999999046325684,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Wood1_Lamp_Amp",
+            "pos": [
+                12548.27734375,
+                10.009037017822266,
+                9529.1416015625
+            ],
+            "ypr": [
+                -179.99996948242188,
+                0.0,
+                31.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Lada_Red",
+            "pos": [
+                12551.8330078125,
+                7.490060806274414,
+                9529.1787109375
+            ],
+            "ypr": [
+                122.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                12960.2001953125,
+                4.727019786834717,
+                9750.0595703125
+            ],
+            "ypr": [
+                -58.999996185302737,
+                24.999996185302736,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12499.5849609375,
+                8.975248336791993,
+                9533.05859375
+            ],
+            "ypr": [
+                97.99999237060547,
+                -1.9999998807907105,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12303.501953125,
+                14.508504867553711,
+                9554.1533203125
+            ],
+            "ypr": [
+                71.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12348.1435546875,
+                11.333614349365235,
+                9659.7587890625
+            ],
+            "ypr": [
+                40.99999237060547,
+                -0.8971720933914185,
+                0.333528995513916
+            ],
+            "scale": 0.9999534487724304,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12355.5234375,
+                10.071700096130371,
+                9640.95703125
+            ],
+            "ypr": [
+                -126.99998474121094,
+                12.0,
+                -117.00003051757813
+            ],
+            "scale": 0.9999998807907105,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Volha_Grey",
+            "pos": [
+                12346.9267578125,
+                10.187052726745606,
+                9591.4990234375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                12357.2607421875,
+                8.89881706237793,
+                9641.4365234375
+            ],
+            "ypr": [
+                52.0000114440918,
+                -2.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                12356.7509765625,
+                8.922368049621582,
+                9643.3447265625
+            ],
+            "ypr": [
+                52.99999237060547,
+                3.999999761581421,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12619.33203125,
+                7.498432159423828,
+                9579.6943359375
+            ],
+            "ypr": [
+                19.000003814697267,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                13041.98046875,
+                6.913186073303223,
+                9938.015625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_V3S",
+            "pos": [
+                13023.298828125,
+                7.586161136627197,
+                10003.9326171875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_V3S",
+            "pos": [
+                12357.0,
+                11.495200157165528,
+                9652.2236328125
+            ],
+            "ypr": [
+                -119.99993896484375,
+                -3.0,
+                3.999999761581421
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Volha_Grey",
+            "pos": [
+                13028.7548828125,
+                6.586942195892334,
+                10041.2548828125
+            ],
+            "ypr": [
+                -107.99999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_V3S",
+            "pos": [
+                12998.2275390625,
+                7.587769031524658,
+                10075.1611328125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                13008.08984375,
+                9.67549991607666,
+                10079.9384765625
+            ],
+            "ypr": [
+                -108.00001525878906,
+                32.00000762939453,
+                -115.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Volha_Blue",
+            "pos": [
+                12968.1669921875,
+                6.786940097808838,
+                10069.46875
+            ],
+            "ypr": [
+                111.99996948242188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Volha_Grey",
+            "pos": [
+                12640.537109375,
+                6.636940002441406,
+                9721.884765625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Construction_Crane",
+            "pos": [
+                11928.8974609375,
+                59.89929962158203,
+                9051.16015625
+            ],
+            "ypr": [
+                -15.000006675720215,
+                -27.999998092651368,
+                46.999996185302737
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                11908.7783203125,
+                54.016300201416019,
+                9046.189453125
+            ],
+            "ypr": [
+                -138.99996948242188,
+                10.99999713897705,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                12639.0859375,
+                6.817420959472656,
+                9754.6962890625
+            ],
+            "ypr": [
+                -147.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_V3S",
+            "pos": [
+                12674.0947265625,
+                7.522951126098633,
+                9772.4248046875
+            ],
+            "ypr": [
+                -111.99999237060547,
+                -0.9999999403953552,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                11911.8740234375,
+                53.683006286621097,
+                9045.1630859375
+            ],
+            "ypr": [
+                -75.99999237060547,
+                -9.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                11912.3779296875,
+                53.2315788269043,
+                9044.3818359375
+            ],
+            "ypr": [
+                13.000003814697266,
+                16.999998092651368,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "CraterLong",
+            "pos": [
+                11910.5498046875,
+                54.56709671020508,
+                9045.3046875
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12848.2470703125,
+                7.281824111938477,
+                9978.2646484375
+            ],
+            "ypr": [
+                -148.99993896484376,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Trailer_Closed",
+            "pos": [
+                12900.2548828125,
+                6.930689811706543,
+                10090.01171875
+            ],
+            "ypr": [
+                156.00003051757813,
+                -0.9999999403953552,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12922.88671875,
+                7.317523002624512,
+                10130.751953125
+            ],
+            "ypr": [
+                30.000001907348634,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Hotel_Damaged",
+            "pos": [
+                13027.57421875,
+                28.052400588989259,
+                10188.5087890625
+            ],
+            "ypr": [
+                -69.99999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tenement_Big",
+            "pos": [
+                13011.32421875,
+                25.534700393676759,
+                10160.7080078125
+            ],
+            "ypr": [
+                117.0,
+                1.0,
+                144.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                12782.6103515625,
+                6.843185901641846,
+                9759.2392578125
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Trailer_Closed",
+            "pos": [
+                12757.798828125,
+                7.0,
+                9743.287109375
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                12388.27734375,
+                11.01318645477295,
+                9684.685546875
+            ],
+            "ypr": [
+                83.99999237060547,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12934.732421875,
+                7.317523002624512,
+                10129.9931640625
+            ],
+            "ypr": [
+                -149.00001525878907,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Lada_Green",
+            "pos": [
+                12354.099609375,
+                10.68220329284668,
+                9663.939453125
+            ],
+            "ypr": [
+                66.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Lada_Red",
+            "pos": [
+                11956.7001953125,
+                54.75061798095703,
+                9020.869140625
+            ],
+            "ypr": [
+                -118.99994659423828,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Misc_TirePile_Burning_DE",
+            "pos": [
+                12995.1689453125,
+                7.437331199645996,
+                9564.8525390625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 9.999999974752428e-7,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Misc_TirePile_Burning_DE",
+            "pos": [
+                13023.1982421875,
+                7.530303001403809,
+                9572.3388671875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 9.999999974752428e-7,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}

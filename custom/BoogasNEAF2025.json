@@ -1,0 +1,5044 @@
+{
+    "Objects": [
+        {
+            "name": "StaticObj_Roadblock_Bags_Curve",
+            "pos": [
+                12208.001953125,
+                140.48863220214845,
+                12404.1630859375
+            ],
+            "ypr": [
+                42.82919692993164,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Pillbox",
+            "pos": [
+                12124.3583984375,
+                140.53839111328126,
+                12487.8798828125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_CamoNet_Tent2",
+            "pos": [
+                12260.6064453125,
+                142.4901885986328,
+                12377.7255859375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_BoxWooden",
+            "pos": [
+                12258.923828125,
+                140.4207000732422,
+                12377.9462890625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_BoxWooden",
+            "pos": [
+                12260.517578125,
+                140.4207000732422,
+                12377.7470703125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_BoxWooden",
+            "pos": [
+                12259.73828125,
+                141.39073181152345,
+                12377.796875
+            ],
+            "ypr": [
+                -51.56638717651367,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodenCrate_5x",
+            "pos": [
+                12215.0341796875,
+                140.98419189453126,
+                12407.322265625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Uaz",
+            "pos": [
+                12263.609375,
+                140.83663940429688,
+                12390.921875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_offroad02_aban2",
+            "pos": [
+                12245.43359375,
+                141.6175994873047,
+                12383.36328125
+            ],
+            "ypr": [
+                -108.86231231689453,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Wreck_Mi8_Crashed",
+            "pos": [
+                12219.47265625,
+                141.98617553710938,
+                12481.3515625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ATC_Small",
+            "pos": [
+                12164.720703125,
+                150.43299865722657,
+                12811.3564453125
+            ],
+            "ypr": [
+                58.58540344238281,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12160.81640625,
+                125.10968780517578,
+                12875.91796875
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks6",
+            "pos": [
+                12093.5927734375,
+                139.94639587402345,
+                12572.3984375
+            ],
+            "ypr": [
+                -93.10460662841797,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks6",
+            "pos": [
+                12117.5087890625,
+                140.2815399169922,
+                12595.525390625
+            ],
+            "ypr": [
+                -3.579200029373169,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks6",
+            "pos": [
+                12119.755859375,
+                140.30406188964845,
+                12548.263671875
+            ],
+            "ypr": [
+                -160.0001678466797,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Concrete2",
+            "pos": [
+                12124.583984375,
+                116.0010757446289,
+                12574.30859375
+            ],
+            "ypr": [
+                -4.298097133636475,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Statue_General",
+            "pos": [
+                12124.650390625,
+                143.1056365966797,
+                12574.3203125
+            ],
+            "ypr": [
+                -94.43384552001953,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Fountain",
+            "pos": [
+                12135.759765625,
+                140.3831329345703,
+                12575.25
+            ],
+            "ypr": [
+                -4.011552810668945,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Fountain",
+            "pos": [
+                12112.9873046875,
+                140.3831329345703,
+                12573.052734375
+            ],
+            "ypr": [
+                -4.011552810668945,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_offroad02_aban2",
+            "pos": [
+                12123.4482421875,
+                141.73422241210938,
+                12559.9521484375
+            ],
+            "ypr": [
+                125.08644104003906,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Wreck_Mi8_Crashed",
+            "pos": [
+                12143.7412109375,
+                141.8936767578125,
+                12543.5732421875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12212.1875,
+                163.97496032714845,
+                12516.1416015625
+            ],
+            "ypr": [
+                -67.89678192138672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12215.2490234375,
+                163.97496032714845,
+                12514.85546875
+            ],
+            "ypr": [
+                -67.89678192138672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12218.310546875,
+                163.97496032714845,
+                12513.58984375
+            ],
+            "ypr": [
+                -67.89678192138672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12107.837890625,
+                140.75189208984376,
+                12563.734375
+            ],
+            "ypr": [
+                -3.5809803009033205,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12113.55078125,
+                140.75189208984376,
+                12564.1328125
+            ],
+            "ypr": [
+                -3.580980062484741,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12119.3193359375,
+                140.75189208984376,
+                12564.5810546875
+            ],
+            "ypr": [
+                -3.580979824066162,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12130.671875,
+                140.75189208984376,
+                12565.4189453125
+            ],
+            "ypr": [
+                -3.580980062484741,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12136.3818359375,
+                140.75189208984376,
+                12565.8173828125
+            ],
+            "ypr": [
+                -3.580979824066162,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12142.1064453125,
+                140.75189208984376,
+                12566.265625
+            ],
+            "ypr": [
+                -3.580979585647583,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12143.5166015625,
+                140.75189208984376,
+                12581.5107421875
+            ],
+            "ypr": [
+                -92.67566680908203,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12143.9111328125,
+                140.75189208984376,
+                12570.1357421875
+            ],
+            "ypr": [
+                -92.67566680908203,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12135.6640625,
+                140.75189208984376,
+                12584.623046875
+            ],
+            "ypr": [
+                -3.7242186069488527,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12141.42578125,
+                140.75189208984376,
+                12585.0849609375
+            ],
+            "ypr": [
+                -3.7242186069488527,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12129.9228515625,
+                140.75189208984376,
+                12584.2109375
+            ],
+            "ypr": [
+                -3.7242186069488527,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12104.4873046875,
+                140.75189208984376,
+                12578.58984375
+            ],
+            "ypr": [
+                -94.39458465576172,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12105.4384765625,
+                140.75189208984376,
+                12567.2822265625
+            ],
+            "ypr": [
+                -94.39458465576172,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12106.3466796875,
+                140.75189208984376,
+                12582.525390625
+            ],
+            "ypr": [
+                -3.580980062484741,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12112.0595703125,
+                140.75189208984376,
+                12582.923828125
+            ],
+            "ypr": [
+                -3.580979824066162,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_HBarrier_6m",
+            "pos": [
+                12117.828125,
+                140.75189208984376,
+                12583.3720703125
+            ],
+            "ypr": [
+                -3.580979585647583,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Fortified_Nest_Big",
+            "pos": [
+                12054.9833984375,
+                140.7804412841797,
+                12515.5234375
+            ],
+            "ypr": [
+                22.058704376220704,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airfield_Hangar_Green",
+            "pos": [
+                11761.322265625,
+                146.6875762939453,
+                12682.599609375
+            ],
+            "ypr": [
+                -116.32471466064453,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wall_Gate_Tin6_2",
+            "pos": [
+                12153.91015625,
+                141.01625061035157,
+                12608.296875
+            ],
+            "ypr": [
+                173.6456298828125,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12147.892578125,
+                141.35372924804688,
+                12607.712890625
+            ],
+            "ypr": [
+                174.6072540283203,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12139.9619140625,
+                141.35372924804688,
+                12606.9541015625
+            ],
+            "ypr": [
+                174.6072540283203,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_4",
+            "pos": [
+                12134.2861328125,
+                141.33641052246095,
+                12605.517578125
+            ],
+            "ypr": [
+                147.82217407226563,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wall_Gate_Tin6_1",
+            "pos": [
+                12132.4541015625,
+                140.71900939941407,
+                12603.0830078125
+            ],
+            "ypr": [
+                100.69693756103516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12167.87890625,
+                141.35372924804688,
+                12609.4794921875
+            ],
+            "ypr": [
+                177.4717254638672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12159.9482421875,
+                141.35372924804688,
+                12608.896484375
+            ],
+            "ypr": [
+                174.6072540283203,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12175.765625,
+                141.35372924804688,
+                12609.8251953125
+            ],
+            "ypr": [
+                177.4717254638672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12183.693359375,
+                141.35372924804688,
+                12610.1884765625
+            ],
+            "ypr": [
+                177.4717254638672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12183.0859375,
+                141.35372924804688,
+                12599.29296875
+            ],
+            "ypr": [
+                -67.36285400390625,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12186.1640625,
+                141.35372924804688,
+                12606.64453125
+            ],
+            "ypr": [
+                -67.36288452148438,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12176.921875,
+                141.35372924804688,
+                12584.55078125
+            ],
+            "ypr": [
+                -67.36285400390625,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12180.0,
+                141.35372924804688,
+                12591.90234375
+            ],
+            "ypr": [
+                -67.36288452148438,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12171.0888671875,
+                141.35372924804688,
+                12570.611328125
+            ],
+            "ypr": [
+                -67.36286163330078,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Tin7_8",
+            "pos": [
+                12174.1669921875,
+                141.35372924804688,
+                12577.962890625
+            ],
+            "ypr": [
+                -67.36288452148438,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Shed_Open_Small_Complete",
+            "pos": [
+                12175.326171875,
+                142.64244079589845,
+                12592.26953125
+            ],
+            "ypr": [
+                -156.989013671875,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Tractor",
+            "pos": [
+                12177.0830078125,
+                141.1639404296875,
+                12600.2158203125
+            ],
+            "ypr": [
+                91.6732177734375,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Harverster",
+            "pos": [
+                12171.1279296875,
+                141.87672424316407,
+                12585.1259765625
+            ],
+            "ypr": [
+                -70.18724822998047,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Harvester_head_trailer",
+            "pos": [
+                12173.8515625,
+                141.35235595703126,
+                12593.4521484375
+            ],
+            "ypr": [
+                80.2140884399414,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Barricade",
+            "pos": [
+                12179.091796875,
+                141.33148193359376,
+                12607.3076171875
+            ],
+            "ypr": [
+                -1.4324244260787964,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Guardhouse1",
+            "pos": [
+                12350.8017578125,
+                142.9076385498047,
+                12691.033203125
+            ],
+            "ypr": [
+                -72.76558685302735,
+                -1.4063928127288819,
+                -1.6677498817443848
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen5_10",
+            "pos": [
+                12242.3876953125,
+                141.42478942871095,
+                12612.43359375
+            ],
+            "ypr": [
+                -139.3939971923828,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_BagFence_3m",
+            "pos": [
+                12168.9775390625,
+                140.4314727783203,
+                12817.0947265625
+            ],
+            "ypr": [
+                59.15802001953125,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_TirePile",
+            "pos": [
+                12165.47265625,
+                144.34115600585938,
+                12814.2392578125
+            ],
+            "ypr": [
+                99.69464111328125,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_TinCom_9",
+            "pos": [
+                12163.9560546875,
+                140.42471313476563,
+                12823.5751953125
+            ],
+            "ypr": [
+                150.15435791015626,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Shed_W3",
+            "pos": [
+                12176.2705078125,
+                141.1035919189453,
+                12465.2802734375
+            ],
+            "ypr": [
+                22.488576889038087,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Barricade",
+            "pos": [
+                12184.90234375,
+                140.68421936035157,
+                12462.3603515625
+            ],
+            "ypr": [
+                73.05193328857422,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Barricade1_4",
+            "pos": [
+                12160.8642578125,
+                139.98101806640626,
+                12576.099609375
+            ],
+            "ypr": [
+                27.071929931640626,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Barricade1_10",
+            "pos": [
+                12135.125,
+                139.96340942382813,
+                12567.3955078125
+            ],
+            "ypr": [
+                -3.1513290405273439,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Toilet_Mobile",
+            "pos": [
+                12105.857421875,
+                141.18746948242188,
+                12580.9609375
+            ],
+            "ypr": [
+                -3.724306106567383,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Scaffolding",
+            "pos": [
+                12226.6044921875,
+                142.7626953125,
+                12520.0263671875
+            ],
+            "ypr": [
+                -158.27923583984376,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets1",
+            "pos": [
+                12107.2509765625,
+                140.3585968017578,
+                12580.9189453125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12104.953125,
+                140.63754272460938,
+                12574.787109375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12105.2724609375,
+                140.65005493164063,
+                12570.8203125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Bench4",
+            "pos": [
+                12121.193359375,
+                140.3721466064453,
+                12573.865234375
+            ],
+            "ypr": [
+                85.37045288085938,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Bench4",
+            "pos": [
+                12128.3623046875,
+                140.36888122558595,
+                12574.63671875
+            ],
+            "ypr": [
+                -93.53561401367188,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Bench4",
+            "pos": [
+                12113.30078125,
+                140.3721466064453,
+                12568.9580078125
+            ],
+            "ypr": [
+                -3.7246484756469728,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Bench4",
+            "pos": [
+                12135.9912109375,
+                140.3721466064453,
+                12571.404296875
+            ],
+            "ypr": [
+                -3.7246484756469728,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Tree_Pavement1",
+            "pos": [
+                12117.5322265625,
+                140.16250610351563,
+                12573.6083984375
+            ],
+            "ypr": [
+                -4.583765506744385,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Tree_Pavement1",
+            "pos": [
+                12131.4775390625,
+                140.16250610351563,
+                12574.7041015625
+            ],
+            "ypr": [
+                -4.583765506744385,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Outdoor",
+            "pos": [
+                12140.27734375,
+                140.4625244140625,
+                12581.9697265625
+            ],
+            "ypr": [
+                -57.29572677612305,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodenCrate_5x",
+            "pos": [
+                12141.8525390625,
+                140.92433166503907,
+                12568.40625
+            ],
+            "ypr": [
+                -51.56615447998047,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12121.611328125,
+                140.63754272460938,
+                12583.7236328125
+            ],
+            "ypr": [
+                -89.23800659179688,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12126.3662109375,
+                140.65005493164063,
+                12583.994140625
+            ],
+            "ypr": [
+                -89.23800659179688,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12143.689453125,
+                140.63754272460938,
+                12573.7900390625
+            ],
+            "ypr": [
+                -179.6222381591797,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12143.47265625,
+                140.65005493164063,
+                12577.875
+            ],
+            "ypr": [
+                -179.6222381591797,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12123.0380859375,
+                140.63754272460938,
+                12564.8857421875
+            ],
+            "ypr": [
+                -89.23800659179688,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Hedgehog_Concrete",
+            "pos": [
+                12127.0693359375,
+                140.65005493164063,
+                12565.2529296875
+            ],
+            "ypr": [
+                -89.23800659179688,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Sunshade",
+            "pos": [
+                12113.296875,
+                141.39926147460938,
+                12568.427734375
+            ],
+            "ypr": [
+                -2.00504207611084,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Sunshade",
+            "pos": [
+                12136.013671875,
+                141.39926147460938,
+                12570.8505859375
+            ],
+            "ypr": [
+                -2.00504207611084,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_CementWorks_ExpeditionC",
+            "pos": [
+                12222.51171875,
+                144.75621032714845,
+                12449.0224609375
+            ],
+            "ypr": [
+                112.44253540039063,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_CementWorks_ExpeditionC",
+            "pos": [
+                12258.810546875,
+                144.6411895751953,
+                12433.9931640625
+            ],
+            "ypr": [
+                112.44253540039063,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Lamp_Decorative",
+            "pos": [
+                12131.60546875,
+                142.54568481445313,
+                12574.6943359375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Lamp_Decorative",
+            "pos": [
+                12117.6279296875,
+                142.54568481445313,
+                12573.61328125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Indoor",
+            "pos": [
+                12110.4658203125,
+                140.37680053710938,
+                12578.4306640625
+            ],
+            "ypr": [
+                -4.870244979858398,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Indoor",
+            "pos": [
+                12113.2548828125,
+                140.37680053710938,
+                12578.6298828125
+            ],
+            "ypr": [
+                -4.870244979858398,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Indoor",
+            "pos": [
+                12116.2431640625,
+                140.37680053710938,
+                12578.9287109375
+            ],
+            "ypr": [
+                -4.870244979858398,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Sunshade",
+            "pos": [
+                12111.861328125,
+                141.39926147460938,
+                12578.5615234375
+            ],
+            "ypr": [
+                -4.153681755065918,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Sunshade",
+            "pos": [
+                12114.75,
+                141.39926147460938,
+                12578.7607421875
+            ],
+            "ypr": [
+                -4.153681755065918,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Sunshade",
+            "pos": [
+                12135.26953125,
+                141.39926147460938,
+                12579.9560546875
+            ],
+            "ypr": [
+                -4.153681755065918,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Indoor",
+            "pos": [
+                12130.9853515625,
+                140.37680053710938,
+                12579.6259765625
+            ],
+            "ypr": [
+                -4.870244979858398,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Indoor",
+            "pos": [
+                12133.7744140625,
+                140.37680053710938,
+                12579.8251953125
+            ],
+            "ypr": [
+                -4.870244979858398,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Indoor",
+            "pos": [
+                12136.7626953125,
+                140.37680053710938,
+                12580.1240234375
+            ],
+            "ypr": [
+                -4.870244979858398,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Sunshade",
+            "pos": [
+                12132.380859375,
+                141.39926147460938,
+                12579.7568359375
+            ],
+            "ypr": [
+                -4.153681755065918,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen5_10",
+            "pos": [
+                12234.71484375,
+                141.42478942871095,
+                12618.8466796875
+            ],
+            "ypr": [
+                -140.68344116210938,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen5_10",
+            "pos": [
+                12228.224609375,
+                141.42489624023438,
+                12618.2236328125
+            ],
+            "ypr": [
+                -63.99469757080078,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen5_10",
+            "pos": [
+                12225.455078125,
+                141.42462158203126,
+                12612.484375
+            ],
+            "ypr": [
+                -63.99469757080078,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen5_10",
+            "pos": [
+                12235.0986328125,
+                141.4230499267578,
+                12598.08984375
+            ],
+            "ypr": [
+                -140.68344116210938,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_Fen5_10",
+            "pos": [
+                12227.3515625,
+                141.42344665527345,
+                12604.435546875
+            ],
+            "ypr": [
+                -140.68344116210938,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airfield_Hangar_Green",
+            "pos": [
+                11843.400390625,
+                146.8000030517578,
+                12631.400390625
+            ],
+            "ypr": [
+                -66.33480072021485,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_C130J",
+            "pos": [
+                11898.7001953125,
+                145.12103271484376,
+                12607.5
+            ],
+            "ypr": [
+                -66.6177978515625,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12000.7001953125,
+                140.20594787597657,
+                12489.2001953125
+            ],
+            "ypr": [
+                -158.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12047.099609375,
+                140.20516967773438,
+                12470.5
+            ],
+            "ypr": [
+                -158.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12097.099609375,
+                140.081787109375,
+                12450.2001953125
+            ],
+            "ypr": [
+                -158.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Airfield_HQ",
+            "pos": [
+                12053.6455078125,
+                145.48143005371095,
+                12574.8046875
+            ],
+            "ypr": [
+                112.39800262451172,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ATC_Big",
+            "pos": [
+                12202.13671875,
+                155.66705322265626,
+                12518.408203125
+            ],
+            "ypr": [
+                -66.9999771118164,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airfield_Hangar_Green",
+            "pos": [
+                12433.400390625,
+                146.6868133544922,
+                12390.7998046875
+            ],
+            "ypr": [
+                111.93598175048828,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ReinforcedTank2",
+            "pos": [
+                12144.60546875,
+                139.1026611328125,
+                12436.75
+            ],
+            "ypr": [
+                -155.1471710205078,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Tent_Big3",
+            "pos": [
+                12179.0341796875,
+                141.1260223388672,
+                12396.115234375
+            ],
+            "ypr": [
+                109.85665130615235,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                11837.0625,
+                159.96376037597657,
+                12719.7109375
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                11801.0732421875,
+                160.02032470703126,
+                12702.158203125
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                11908.447265625,
+                160.00982666015626,
+                12754.6240234375
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                11872.4580078125,
+                160.06639099121095,
+                12737.0712890625
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                11979.3740234375,
+                159.78257751464845,
+                12789.2724609375
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                11943.384765625,
+                159.83914184570313,
+                12771.7197265625
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12050.7587890625,
+                159.82864379882813,
+                12824.185546875
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12014.76953125,
+                159.8852081298828,
+                12806.6328125
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12121.6318359375,
+                159.8971405029297,
+                12858.7880859375
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12085.642578125,
+                159.95370483398438,
+                12841.2353515625
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12193.0166015625,
+                159.94320678710938,
+                12893.701171875
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12157.02734375,
+                159.6122589111328,
+                12876.1484375
+            ],
+            "ypr": [
+                63.88401794433594,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12202.6083984375,
+                159.99972534179688,
+                12808.1865234375
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12223.001953125,
+                159.99969482421876,
+                12775.2197265625
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12243.8291015625,
+                159.99972534179688,
+                12741.4443359375
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12326.572265625,
+                159.71456909179688,
+                12607.43359375
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12264.5244140625,
+                159.99972534179688,
+                12707.951171875
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12285.3515625,
+                159.32705688476563,
+                12674.17578125
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12305.7451171875,
+                159.71453857421876,
+                12641.208984375
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12381.671875,
+                159.7145233154297,
+                12518.087890625
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12402.314453125,
+                159.7145233154297,
+                12484.6796875
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12423.1943359375,
+                159.7145538330078,
+                12450.8193359375
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12360.8447265625,
+                159.71449279785157,
+                12551.86328125
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12105.0,
+                150.0,
+                12813.2001953125
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12093.689453125,
+                150.00003051757813,
+                12796.7080078125
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12082.611328125,
+                150.0,
+                12780.96484375
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12071.30078125,
+                150.00003051757813,
+                12764.47265625
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12026.2763671875,
+                150.0,
+                12699.181640625
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12059.9755859375,
+                149.99996948242188,
+                12747.9091796875
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12048.6650390625,
+                150.0,
+                12731.4169921875
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12037.5869140625,
+                149.99996948242188,
+                12715.673828125
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                11981.2568359375,
+                150.0,
+                12634.4833984375
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12014.9560546875,
+                149.99996948242188,
+                12683.2109375
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12003.6455078125,
+                150.0,
+                12666.71875
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                11992.5673828125,
+                149.99996948242188,
+                12650.9755859375
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                11970.171875,
+                150.00009155273438,
+                12618.5341796875
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tower_TC4_Base",
+            "pos": [
+                12035.4482421875,
+                161.35263061523438,
+                12769.060546875
+            ],
+            "ypr": [
+                -76.23381805419922,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tower_TC4_Mid",
+            "pos": [
+                12035.5986328125,
+                204.8867645263672,
+                12769.1357421875
+            ],
+            "ypr": [
+                -76.23371124267578,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tower_TC4_Top",
+            "pos": [
+                12035.501953125,
+                245.30177307128907,
+                12769.1787109375
+            ],
+            "ypr": [
+                -76.23371124267578,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12116.4130859375,
+                150.00003051757813,
+                12829.4931640625
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                12127.6328125,
+                150.00001525878907,
+                12845.9453125
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12181.59375,
+                159.9996337890625,
+                12842.291015625
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airfield_Hangar_Green",
+            "pos": [
+                12179.2001953125,
+                146.85499572753907,
+                12890.0
+            ],
+            "ypr": [
+                64.36409759521485,
+                0.4999998211860657,
+                0.999993085861206
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_poj_spoj",
+            "pos": [
+                11958.8427734375,
+                150.00001525878907,
+                12602.5390625
+            ],
+            "ypr": [
+                -55.25989532470703,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Small",
+            "pos": [
+                11917.0,
+                141.34996032714845,
+                12565.2001953125
+            ],
+            "ypr": [
+                -64.46379089355469,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Factory_Lathes",
+            "pos": [
+                12252.3828125,
+                146.300537109375,
+                12590.580078125
+            ],
+            "ypr": [
+                46.7540397644043,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tisy_HQ",
+            "pos": [
+                12249.5859375,
+                143.86965942382813,
+                12800.8740234375
+            ],
+            "ypr": [
+                147.603515625,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Office",
+            "pos": [
+                12261.751953125,
+                144.02023315429688,
+                12768.2119140625
+            ],
+            "ypr": [
+                57.04557800292969,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Row_Big",
+            "pos": [
+                12272.2666015625,
+                143.76461791992188,
+                12755.48828125
+            ],
+            "ypr": [
+                57.80263900756836,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pipes",
+            "pos": [
+                12282.4365234375,
+                140.4313507080078,
+                12729.3134765625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets3",
+            "pos": [
+                12281.52734375,
+                140.51388549804688,
+                12733.3759765625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_GContainer_Big",
+            "pos": [
+                12289.6435546875,
+                140.58726501464845,
+                12734.96875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Coil",
+            "pos": [
+                12253.244140625,
+                141.10621643066407,
+                12774.166015625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_ConcretePanels",
+            "pos": [
+                12258.1689453125,
+                140.99070739746095,
+                12787.2392578125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12125.0166015625,
+                139.91539001464845,
+                12566.4384765625
+            ],
+            "ypr": [
+                -3.7242202758789064,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12124.6884765625,
+                139.91539001464845,
+                12571.427734375
+            ],
+            "ypr": [
+                -3.7242202758789064,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12124.3603515625,
+                139.91539001464845,
+                12576.419921875
+            ],
+            "ypr": [
+                -3.7242202758789064,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12124.041015625,
+                139.91539001464845,
+                12581.41796875
+            ],
+            "ypr": [
+                -3.7242202758789064,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12107.0576171875,
+                139.9028778076172,
+                12573.021484375
+            ],
+            "ypr": [
+                -94.39469146728516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12112.0380859375,
+                139.9028778076172,
+                12573.3994140625
+            ],
+            "ypr": [
+                -94.39469146728516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12117.0244140625,
+                139.9028778076172,
+                12573.7685546875
+            ],
+            "ypr": [
+                -94.39469146728516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12122.0048828125,
+                139.9028778076172,
+                12574.146484375
+            ],
+            "ypr": [
+                -94.39469146728516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12129.96484375,
+                139.9028778076172,
+                12574.814453125
+            ],
+            "ypr": [
+                -94.39469146728516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12134.9453125,
+                139.9028778076172,
+                12575.1923828125
+            ],
+            "ypr": [
+                -94.39469146728516,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12137.486328125,
+                139.91038513183595,
+                12575.3720703125
+            ],
+            "ypr": [
+                -94.10820770263672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Sidewalk2_5m",
+            "pos": [
+                12142.46875,
+                139.91038513183595,
+                12575.7265625
+            ],
+            "ypr": [
+                -94.10820770263672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Monument_Wall",
+            "pos": [
+                12124.724609375,
+                140.9242706298828,
+                12572.115234375
+            ],
+            "ypr": [
+                -4.29727840423584,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Monument_War2",
+            "pos": [
+                12136.1181640625,
+                139.5364227294922,
+                12572.6240234375
+            ],
+            "ypr": [
+                -3.867551326751709,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Monument_War2",
+            "pos": [
+                12113.3076171875,
+                139.5364227294922,
+                12570.4326171875
+            ],
+            "ypr": [
+                -3.8675496578216554,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wreck_Bulldozer",
+            "pos": [
+                12251.3291015625,
+                141.45321655273438,
+                12493.3955078125
+            ],
+            "ypr": [
+                -126.05059051513672,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wreck_BRDM",
+            "pos": [
+                12080.103515625,
+                140.69773864746095,
+                12507.814453125
+            ],
+            "ypr": [
+                -80.21401977539063,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_TirePile_Large",
+            "pos": [
+                12180.7861328125,
+                140.44729614257813,
+                12460.1171875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Wreck_Mi8_Crashed",
+            "pos": [
+                12213.703125,
+                137.71604919433595,
+                12525.1708984375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Wreck_Mi8_Crashed",
+            "pos": [
+                12054.318359375,
+                151.61700439453126,
+                12583.71875
+            ],
+            "ypr": [
+                -51.13641357421875,
+                24.999393463134767,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Static_An2",
+            "pos": [
+                12186.63671875,
+                140.0772705078125,
+                12839.6015625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Static_An2",
+            "pos": [
+                12427.91796875,
+                140.84518432617188,
+                12391.4501953125
+            ],
+            "ypr": [
+                143.2393341064453,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Static_An2",
+            "pos": [
+                11995.7099609375,
+                140.01487731933595,
+                12595.3623046875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Radome_Big",
+            "pos": [
+                12306.001953125,
+                139.8734893798828,
+                12545.744140625
+            ],
+            "ypr": [
+                168.01998901367188,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999926686286926,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Radome_Big",
+            "pos": [
+                12335.5859375,
+                139.8734893798828,
+                12505.701171875
+            ],
+            "ypr": [
+                -66.89252471923828,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999954700469971,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Radome_Big",
+            "pos": [
+                12362.6796875,
+                139.8734893798828,
+                12468.34765625
+            ],
+            "ypr": [
+                19.051172256469728,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999942183494568,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num0",
+            "pos": [
+                12432.92578125,
+                141.51895141601563,
+                12426.8369140625
+            ],
+            "ypr": [
+                -31.01189422607422,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num0",
+            "pos": [
+                12435.9189453125,
+                141.5189971923828,
+                12428.583984375
+            ],
+            "ypr": [
+                -31.01192855834961,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num3",
+            "pos": [
+                12430.0146484375,
+                143.0387725830078,
+                12424.86328125
+            ],
+            "ypr": [
+                -31.01189422607422,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num1",
+            "pos": [
+                12428.2333984375,
+                142.799072265625,
+                12423.75
+            ],
+            "ypr": [
+                -31.01189422607422,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num3",
+            "pos": [
+                12439.9443359375,
+                143.0387420654297,
+                12430.92578125
+            ],
+            "ypr": [
+                -31.01189422607422,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num1",
+            "pos": [
+                12438.28125,
+                142.79905700683595,
+                12429.8955078125
+            ],
+            "ypr": [
+                -31.01189422607422,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Decal_Runway_Num5",
+            "pos": [
+                12442.8837890625,
+                141.51979064941407,
+                12432.609375
+            ],
+            "ypr": [
+                -30.011980056762697,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_ConcretePipe",
+            "pos": [
+                12263.0419921875,
+                141.40707397460938,
+                12779.611328125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_GContainer_Big",
+            "pos": [
+                12239.759765625,
+                140.908447265625,
+                12815.14453125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_BoardsPack3",
+            "pos": [
+                12232.7265625,
+                141.69166564941407,
+                12608.970703125
+            ],
+            "ypr": [
+                32.94503402709961,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers1",
+            "pos": [
+                12207.3232421875,
+                140.80552673339845,
+                12549.7734375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_BlastCover1",
+            "pos": [
+                12419.4541015625,
+                141.7055206298828,
+                12367.2958984375
+            ],
+            "ypr": [
+                21.682119369506837,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_BlastCover1",
+            "pos": [
+                12251.693359375,
+                141.99085998535157,
+                12497.642578125
+            ],
+            "ypr": [
+                21.682144165039064,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_DragonTeeth",
+            "pos": [
+                12196.2421875,
+                140.87130737304688,
+                12515.16015625
+            ],
+            "ypr": [
+                113.61448669433594,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks1",
+            "pos": [
+                12070.8349609375,
+                141.96176147460938,
+                12625.822265625
+            ],
+            "ypr": [
+                -160.3619384765625,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks2",
+            "pos": [
+                12055.349609375,
+                141.35272216796876,
+                12632.7216796875
+            ],
+            "ypr": [
+                -69.93499755859375,
+                2.866025447845459,
+                1.048258900642395
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks2",
+            "pos": [
+                12079.78515625,
+                141.25628662109376,
+                12661.8662109375
+            ],
+            "ypr": [
+                109.50997924804688,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks1",
+            "pos": [
+                12060.234375,
+                141.9961395263672,
+                12665.822265625
+            ],
+            "ypr": [
+                -160.3619384765625,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks3",
+            "pos": [
+                12030.3330078125,
+                142.10919189453126,
+                12644.7294921875
+            ],
+            "ypr": [
+                -69.93498992919922,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Coil",
+            "pos": [
+                12024.4501953125,
+                141.07025146484376,
+                12662.3154296875
+            ],
+            "ypr": [
+                -69.93498992919922,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container",
+            "pos": [
+                12036.3251953125,
+                140.54238891601563,
+                12676.2607421875
+            ],
+            "ypr": [
+                -69.93498992919922,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Workshop2",
+            "pos": [
+                12033.056640625,
+                141.27452087402345,
+                12672.1826171875
+            ],
+            "ypr": [
+                -159.3489532470703,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Container_1Mo",
+            "pos": [
+                12040.7666015625,
+                141.1785430908203,
+                12666.4033203125
+            ],
+            "ypr": [
+                -158.54200744628907,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_wreck_truck01_aban2_blue",
+            "pos": [
+                12047.4951171875,
+                139.99647521972657,
+                12654.6806640625
+            ],
+            "ypr": [
+                -127.00933074951172,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container",
+            "pos": [
+                12052.8564453125,
+                140.6091766357422,
+                12683.056640625
+            ],
+            "ypr": [
+                -69.9349365234375,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Outdoor",
+            "pos": [
+                12059.232421875,
+                140.49000549316407,
+                12675.7138671875
+            ],
+            "ypr": [
+                -69.93498992919922,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Outdoor",
+            "pos": [
+                12056.6357421875,
+                140.4589385986328,
+                12676.56640625
+            ],
+            "ypr": [
+                -69.93498992919922,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Outdoor",
+            "pos": [
+                12067.0458984375,
+                140.49000549316407,
+                12672.3359375
+            ],
+            "ypr": [
+                -157.37997436523438,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodTable_Outdoor",
+            "pos": [
+                12064.4248046875,
+                140.49000549316407,
+                12673.072265625
+            ],
+            "ypr": [
+                -157.37997436523438,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Range_Roof",
+            "pos": [
+                12061.3017578125,
+                141.4739227294922,
+                12682.07421875
+            ],
+            "ypr": [
+                19.092164993286134,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Range_Roof",
+            "pos": [
+                12068.5224609375,
+                141.4689178466797,
+                12679.4462890625
+            ],
+            "ypr": [
+                19.092164993286134,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                12048.9970703125,
+                144.19256591796876,
+                12644.125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Hotel_Damaged_Airplane_Back",
+            "pos": [
+                12006.9521484375,
+                139.3109130859375,
+                12542.3701171875
+            ],
+            "ypr": [
+                0.0,
+                -14.9999418258667,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_ConcretePipe",
+            "pos": [
+                12073.8203125,
+                141.1092987060547,
+                12642.4150390625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pipes_2",
+            "pos": [
+                12069.35546875,
+                140.175048828125,
+                12642.7490234375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_TirePile",
+            "pos": [
+                12071.6005859375,
+                144.2610321044922,
+                12644.7255859375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Pallets1",
+            "pos": [
+                12071.8037109375,
+                140.25587463378907,
+                12641.0546875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile6",
+            "pos": [
+                12068.9697265625,
+                140.30149841308595,
+                12645.80859375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Bin",
+            "pos": [
+                12242.8095703125,
+                140.55252075195313,
+                12494.8818359375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container_Paper",
+            "pos": [
+                12242.6015625,
+                140.8174591064453,
+                12493.53515625
+            ],
+            "ypr": [
+                21.485191345214845,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Container_Glass",
+            "pos": [
+                12244.3720703125,
+                140.8148956298828,
+                12497.9970703125
+            ],
+            "ypr": [
+                21.48518180847168,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Garbage_Pile5",
+            "pos": [
+                12256.6962890625,
+                140.47698974609376,
+                12496.31640625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Row_Small",
+            "pos": [
+                12293.099609375,
+                141.6193084716797,
+                12715.0
+            ],
+            "ypr": [
+                -122.09996795654297,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Row_Small",
+            "pos": [
+                12301.3291015625,
+                141.5833740234375,
+                12701.9287109375
+            ],
+            "ypr": [
+                -122.09996795654297,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_CementWorks_Hall2_Brick",
+            "pos": [
+                12390.88671875,
+                145.06393432617188,
+                12586.3896484375
+            ],
+            "ypr": [
+                -31.834014892578126,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Construction_House2",
+            "pos": [
+                12449.38671875,
+                144.54721069335938,
+                12477.3251953125
+            ],
+            "ypr": [
+                146.07981872558595,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Shed_Closed",
+            "pos": [
+                12473.0,
+                145.492919921875,
+                12429.400390625
+            ],
+            "ypr": [
+                150.0189971923828,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12183.216796875,
+                140.29107666015626,
+                12754.990234375
+            ],
+            "ypr": [
+                -121.77422332763672,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12130.7998046875,
+                140.32931518554688,
+                12789.8642578125
+            ],
+            "ypr": [
+                124.28497314453125,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12216.599609375,
+                140.33148193359376,
+                12700.7998046875
+            ],
+            "ypr": [
+                -121.77422332763672,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12086.833984375,
+                140.2382354736328,
+                12726.4033203125
+            ],
+            "ypr": [
+                124.28497314453125,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_C130J",
+            "pos": [
+                11807.5732421875,
+                145.58090209960938,
+                12705.7431640625
+            ],
+            "ypr": [
+                -118.8599853515625,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_C130J",
+            "pos": [
+                12143.0478515625,
+                145.11965942382813,
+                12871.439453125
+            ],
+            "ypr": [
+                65.30961608886719,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Radio_PanelPAS",
+            "pos": [
+                12220.546875,
+                160.2270050048828,
+                12517.384765625
+            ],
+            "ypr": [
+                21.999996185302736,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                11828.662109375,
+                144.51541137695313,
+                12669.5986328125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                12096.21484375,
+                144.5153350830078,
+                12774.9580078125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                12306.154296875,
+                144.23016357421876,
+                12690.4892578125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                12211.26171875,
+                144.51535034179688,
+                12421.3056640625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                12354.8486328125,
+                144.23013305664063,
+                12361.7265625
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Power_Pole_Conc1_Amp",
+            "pos": [
+                12448.0615234375,
+                144.23011779785157,
+                12464.6875
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_wreck_truck01_aban2_orange",
+            "pos": [
+                12233.7998046875,
+                139.90548706054688,
+                12610.7001953125
+            ],
+            "ypr": [
+                -146.99400329589845,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_AircraftShelter",
+            "pos": [
+                12097.099609375,
+                140.081787109375,
+                12450.2001953125
+            ],
+            "ypr": [
+                -158.99998474121095,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12099.9365234375,
+                140.5140838623047,
+                12472.041015625
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12099.9365234375,
+                142.69580078125,
+                12472.041015625
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12099.9365234375,
+                144.10769653320313,
+                12472.041015625
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12102.73046875,
+                140.51258850097657,
+                12471.09375
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12102.73046875,
+                142.69430541992188,
+                12471.09375
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12102.73046875,
+                144.106201171875,
+                12471.09375
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12106.984375,
+                140.5150146484375,
+                12469.4384765625
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12106.984375,
+                142.6967315673828,
+                12469.4384765625
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12106.984375,
+                144.10862731933595,
+                12469.4384765625
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12109.7783203125,
+                140.51351928710938,
+                12468.4912109375
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12109.7783203125,
+                142.6952362060547,
+                12468.4912109375
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12109.7783203125,
+                144.1071319580078,
+                12468.4912109375
+            ],
+            "ypr": [
+                109.12651062011719,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Well_Pump_Blue",
+            "pos": [
+                12162.220703125,
+                140.45651245117188,
+                12820.80859375
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12198.552734375,
+                139.85226440429688,
+                12770.267578125
+            ],
+            "ypr": [
+                -29.8145809173584,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12198.552734375,
+                142.04135131835938,
+                12770.267578125
+            ],
+            "ypr": [
+                -29.814546585083009,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999520182609558,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12198.6279296875,
+                143.899658203125,
+                12770.384765625
+            ],
+            "ypr": [
+                -29.814586639404298,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12200.130859375,
+                139.8504180908203,
+                12767.5595703125
+            ],
+            "ypr": [
+                -29.8145809173584,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12200.130859375,
+                142.03921508789063,
+                12767.5595703125
+            ],
+            "ypr": [
+                -29.814531326293947,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.99994295835495,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12200.2001953125,
+                143.89797973632813,
+                12767.6728515625
+            ],
+            "ypr": [
+                -29.814546585083009,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999520182609558,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12202.4619140625,
+                140.0414581298828,
+                12764.0986328125
+            ],
+            "ypr": [
+                -31.724117279052736,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12202.4619140625,
+                142.2303009033203,
+                12764.0986328125
+            ],
+            "ypr": [
+                -31.724105834960939,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9998652935028076,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12202.5263671875,
+                144.0889892578125,
+                12764.21484375
+            ],
+            "ypr": [
+                -31.724117279052736,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9998745322227478,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12204.12109375,
+                140.0397491455078,
+                12761.4423828125
+            ],
+            "ypr": [
+                -31.724136352539064,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999025464057922,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12204.12109375,
+                142.2284393310547,
+                12761.4423828125
+            ],
+            "ypr": [
+                -31.724105834960939,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9998652935028076,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roadblock_Bags_Long",
+            "pos": [
+                12204.1904296875,
+                144.087158203125,
+                12761.5634765625
+            ],
+            "ypr": [
+                -31.724102020263673,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9998639225959778,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Roads_Partrunway_main_40",
+            "pos": [
+                12340.30078125,
+                159.71456909179688,
+                12585.150390625
+            ],
+            "ypr": [
+                148.29489135742188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_CementWorks_SiloBig1B",
+            "pos": [
+                12376.6435546875,
+                150.47244262695313,
+                12339.50390625
+            ],
+            "ypr": [
+                -159.13783264160157,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_CementWorks_SiloBig1Bridge",
+            "pos": [
+                12400.8828125,
+                166.63278198242188,
+                12330.05078125
+            ],
+            "ypr": [
+                19.623676300048829,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_CementWorks_SiloBig2",
+            "pos": [
+                12416.8515625,
+                155.20472717285157,
+                12326.33203125
+            ],
+            "ypr": [
+                19.766958236694337,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Tent_Big3",
+            "pos": [
+                12255.7587890625,
+                141.10140991210938,
+                12394.2080078125
+            ],
+            "ypr": [
+                -159.17799377441407,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Tent_Big3",
+            "pos": [
+                12273.9873046875,
+                141.10140991210938,
+                12387.8330078125
+            ],
+            "ypr": [
+                20.197145462036134,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Tent_Big3",
+            "pos": [
+                12245.9970703125,
+                141.10140991210938,
+                12368.5087890625
+            ],
+            "ypr": [
+                -159.17799377441407,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Tent_Big3",
+            "pos": [
+                12264.2255859375,
+                141.10140991210938,
+                12362.1337890625
+            ],
+            "ypr": [
+                20.197145462036134,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Barracks5",
+            "pos": [
+                12158.5009765625,
+                145.7596893310547,
+                12564.4814453125
+            ],
+            "ypr": [
+                -68.0752944946289,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Tisy_Barracks",
+            "pos": [
+                12217.1552734375,
+                144.13941955566407,
+                12391.7919921875
+            ],
+            "ypr": [
+                -158.85107421875,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Fortified_Nest_Small",
+            "pos": [
+                12210.1689453125,
+                150.8434600830078,
+                12503.3671875
+            ],
+            "ypr": [
+                22.918195724487306,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ControlTower",
+            "pos": [
+                12054.2763671875,
+                156.04591369628907,
+                12570.1162109375
+            ],
+            "ypr": [
+                22.20186424255371,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_C130J",
+            "pos": [
+                12085.6396484375,
+                145.12103271484376,
+                12531.1650390625
+            ],
+            "ypr": [
+                -100.99519348144531,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_Radar_Mobile1",
+            "pos": [
+                12022.5380859375,
+                140.0787811279297,
+                12586.4267578125
+            ],
+            "ypr": [
+                90.09765625,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_CamoNet_Side_east",
+            "pos": [
+                12215.3359375,
+                142.11651611328126,
+                12401.3857421875
+            ],
+            "ypr": [
+                76.09970092773438,
+                -0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Container_1Mo",
+            "pos": [
+                12177.017578125,
+                141.2143096923828,
+                12421.2939453125
+            ],
+            "ypr": [
+                -34.804954528808597,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Container_1Mo",
+            "pos": [
+                12183.890625,
+                141.2143096923828,
+                12422.3896484375
+            ],
+            "ypr": [
+                0.000008106228051474318,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Container_1Mo",
+            "pos": [
+                12190.46484375,
+                141.2143096923828,
+                12420.7958984375
+            ],
+            "ypr": [
+                17.18878746032715,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airfield_ServiceHangar_R",
+            "pos": [
+                12003.97265625,
+                139.99998474121095,
+                12721.138671875
+            ],
+            "ypr": [
+                35.01005554199219,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988079071045,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airfield_ServiceHangar_L",
+            "pos": [
+                11975.357421875,
+                140.0,
+                12680.306640625
+            ],
+            "ypr": [
+                35.009971618652347,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Airport_Small_Hangar2",
+            "pos": [
+                12180.34765625,
+                142.66629028320313,
+                12644.72265625
+            ],
+            "ypr": [
+                21.594030380249025,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Ruin_HouseSmall2_NoIvy",
+            "pos": [
+                12124.4755859375,
+                142.72312927246095,
+                12677.72265625
+            ],
+            "ypr": [
+                22.10331153869629,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999983310699463,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Mil_ReinforcedTank1",
+            "pos": [
+                12113.880859375,
+                140.00003051757813,
+                12652.9404296875
+            ],
+            "ypr": [
+                35.999977111816409,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Wreck_Ikarus",
+            "pos": [
+                12148.431640625,
+                141.43751525878907,
+                12650.7373046875
+            ],
+            "ypr": [
+                -18.000003814697267,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wreck_BMP1",
+            "pos": [
+                12136.2578125,
+                141.16156005859376,
+                12652.228515625
+            ],
+            "ypr": [
+                71.99996948242188,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wreck_Digger",
+            "pos": [
+                12140.0390625,
+                143.14869689941407,
+                12673.51171875
+            ],
+            "ypr": [
+                -134.99986267089845,
+                0.0,
+                -0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wreck_Trailer_Cistern",
+            "pos": [
+                12157.1923828125,
+                140.00006103515626,
+                12664.0283203125
+            ],
+            "ypr": [
+                0.0,
+                -0.0,
+                -0.0
+            ],
+            "scale": 0.9999999403953552,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}

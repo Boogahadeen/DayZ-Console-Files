@@ -1,0 +1,137 @@
+{
+  "version" : 123,
+  "GeneralData" : {
+    "disableBaseDamage" : false,
+    "disableContainerDamage" : false,
+    "disableRespawnDialog" : false,
+    "disableRespawnInUnconsciousness" : false
+  },
+  "PlayerData" : {
+    "disablePersonalLight" : true,
+    "spawnGearPresetFiles" : [ "custom/BoogieNightsLoadout.json" ],
+    "StaminaData" : {
+      "sprintStaminaModifierErc": 0,
+      "sprintStaminaModifierCro": 0,
+      "staminaWeightLimitThreshold": 6000.0,
+      "staminaMax": 100.0,
+      "staminaKgToStaminaPercentPenalty": 0,
+      "staminaMinCap": 5.0,
+      "sprintSwimmingStaminaModifier": 0,
+      "sprintLadderStaminaModifier": 0,
+      "meleeStaminaModifier": 0,
+      "obstacleTraversalStaminaModifier": 0,
+      "holdBreathStaminaModifier": 0
+    },
+    "ShockHandlingData" : {
+      "shockRefillSpeedConscious" : 5.0,
+      "shockRefillSpeedUnconscious" : 1.0,
+      "allowRefillSpeedModifier" : true
+    },
+    "MovementData" : {
+      "timeToStrafeJog" : 0.1,
+      "rotationSpeedJog" : 0.3,
+      "timeToSprint" : 0.45,
+      "timeToStrafeSprint" : 0.3,
+      "rotationSpeedSprint" : 0.15,
+      "allowStaminaAffectInertia" : true
+    },
+    "DrowningData" : {
+      "staminaDepletionSpeed" : 10.0,
+      "healthDepletionSpeed" : 10.0,
+      "shockDepletionSpeed" : 10.0
+    },
+    "WeaponObstructionData" : {
+      "staticMode" : 1,
+      "dynamicMode" : 1
+    }
+  },
+  "WorldsData" : {
+    "lightingConfig" : 1,
+    "objectSpawnersArr" : [ "custom/PartyPoliceLightsChern.json",
+                            "custom/Stores_Chernarus_Lights.json",
+                            "custom/PlayerItemSpawns.json",
+                            "custom/BoogasChernoOvergrown.json",
+                            "custom/BoogasBalotaMili.json",
+                            "custom/BoogasTisy(Large).json",
+                            "custom/BoogieNightsTrader2025(smaller)_split_1.json",
+                            "custom/BoogieNightsTrader2025(smaller)_split_2.json",
+                            "custom/BoogasNewNWAF2024(LARGE).json",
+                            "custom/PrisonBridge.json",
+                            "custom/Cherno Military Base json.json",
+                            "custom/DBbiwopapocalypse.json",
+                            "custom/spawn_0.json",
+                            "custom/converted-overgrownaddon_split_1.json",
+                            "custom/converted-overgrownaddon_split_2.json",
+                            "custom/BoogasApartments1.json",
+                            "custom/BoogasCarPileUp.json",
+                            "custom/WindFarmOutlawBase.json",
+                            "custom/BoogasSkalistySetup.json",
+                            "custom/BoogasSkalistyBridge.json",
+                            "custom/taters_growop.json", 
+                            "custom/BennettsSpawnSelector.json",
+                            "custom/NEAFairdrop(blue).json",
+                            "custom/NWAFairdrop(orange).json",
+                            "custom/BoogasKrasnoPvP.json",
+                            "custom/SeverogradOverhaul.json",
+                            "custom/BoogasSafeZoneWalls.json",
+                            "custom/BoogasContainers.json",
+                            "custom/panda.json",
+                            "custom/MMRCynicalBase.json",
+                            "custom/TatersBase.json",
+                            "custom/BoogasCoastalCheckpoints.json",
+                            "custom/BoogasCoastalCheckpointsSouth.json",
+                            "custom/BoogasBlackLakeBunker.json",
+                            "custom/BoogasBerenzinoOverhaul.json",
+                            "custom/BoogasSpawnSelector.json",
+                            "custom/KabaninoOverhaul.json",
+                            "custom/BoogasNEAF2025.json",
+                            "custom/MapsAtWellPump.json"],
+    "environmentMinTemps" : [ 2, 2, 2, 4, 5, 6, 7, 7, 6, 4, 3, 2 ],
+    "environmentMaxTemps" : [ 5, 6, 8, 12, 15, 17, 19, 18, 15, 10, 7, 5 ],
+    "wetnessWeightModifiers" : [ 1.0, 1.0, 1.33, 1.66, 2.0 ],
+    "playerRestrictedAreaFiles" : [ "./custom/BoogasStarySpawn.json", "./custom/Trader2Coast.json", "./custom/fast-travel-bolataAF.json", "./custom/fast-travel-NWAF.json", "./custom/fast-travel-NEAF.json", "./custom/ChernoSpawnSelector.json", "./custom/HobarSpawnSelector.json", "./custom/ZenitSpawnSelector.json" ]
+  },
+  "BaseBuildingData" : {
+    "HologramData" : {
+      "disableIsCollidingBBoxCheck" : true,
+      "disableIsCollidingPlayerCheck" : true,
+      "disableIsClippingRoofCheck" : true,
+      "disableIsBaseViableCheck" : true,
+      "disableIsCollidingGPlotCheck" : false,
+      "disableIsCollidingAngleCheck" : true,
+      "disableIsPlacementPermittedCheck" : true,
+      "disableHeightPlacementCheck" : true,
+      "disableIsUnderwaterCheck" : true,
+      "disableIsInTerrainCheck" : true,
+      "disableColdAreaPlacementCheck" : true,
+      "disallowedTypesInUnderground" : [ "FenceKit", "TerritoryFlagKit", "WatchtowerKit" ]
+    },
+    "ConstructionData" : {
+      "disablePerformRoofCheck" : true,
+      "disableIsCollidingCheck" : true,
+      "disableDistanceCheck" : true
+    }
+  },
+  "UIData" : {
+    "use3DMap" : false,
+    "HitIndicationData" : {
+      "hitDirectionOverrideEnabled" : true,
+      "hitDirectionBehaviour" : 2,
+      "hitDirectionStyle" : 0,
+      "hitDirectionIndicatorColorStr" : "0xff880808",
+      "hitDirectionMaxDuration" : 4.0,
+      "hitDirectionBreakPointRelative" : 0.8,
+      "hitDirectionScatter" : 10.0,
+      "hitIndicationPostProcessEnabled" : false
+    }
+  },
+  "MapData" : {
+    "ignoreMapOwnership" : true,
+    "ignoreNavItemsOwnership" : true,
+    "displayPlayerPosition" : true,
+    "displayNavInfo" : true
+  },
+  "VehicleData" : {
+    "boatDecayMultiplier" : 1
+  }
+}
